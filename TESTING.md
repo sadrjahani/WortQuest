@@ -29,3 +29,6 @@ Dark category colors; expanded local curated verb bank. No external dataset impo
 
 ## Exam beta
 Check first-use guide, language switching, dismissal persistence, sample game and mobile layout.
+
+### 1.6.1
+Check fresh English/light defaults, toggle both ways, reload preferences, switch FA/DE, verify footer links.

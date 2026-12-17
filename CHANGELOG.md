@@ -40,3 +40,6 @@ Dark category colors; expanded local curated verb bank. No external dataset impo
 ## 1.6.0-beta — Exam Edition
 - Added reopenable three-language first-use guide.
 - Preserved existing local data and games.
+
+## 1.6.1-beta
+- English default for new users; saved preferences preserved. Header theme toggle and localized project links.

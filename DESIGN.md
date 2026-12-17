@@ -26,3 +26,6 @@ Dark category colors; expanded local curated verb bank. No external dataset impo
 
 ## First-use guide
 Three short steps, dismissible and reopenable; no mandatory tour.
+
+### 1.6.1
+Keep Botanical product identity, use system typography and link to creator portfolio. Theme control is visible in header. Exact portfolio CSS matching remains pending.

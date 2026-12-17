@@ -1,0 +1,14 @@
+.venv/
+__pycache__/
+*.xlsx
+*backup.json
+.env
+.env.*
+node_modules/
+dist/
+coverage/
+*.xls
+*.xlsm
+*.csv
+*.backup.json
+.DS_Store

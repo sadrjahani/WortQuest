@@ -1,0 +1,40 @@
+{
+  "version": 1,
+  "lessons": [
+    {
+      "id": "nvv",
+      "path": "B2/L09/nvv.json",
+      "count": 26
+    },
+    {
+      "id": "kollokationen",
+      "path": "B2/L09/kollokationen.json",
+      "count": 44
+    },
+    {
+      "id": "lesen-1",
+      "path": "B2/L09/lesen-1.json",
+      "count": 15
+    },
+    {
+      "id": "studium",
+      "path": "B2/L09/studium.json",
+      "count": 73
+    },
+    {
+      "id": "unterricht",
+      "path": "B2/L09/unterricht.json",
+      "count": 63
+    },
+    {
+      "id": "grundwortschatz",
+      "path": "B2/L09/grundwortschatz.json",
+      "count": 98
+    },
+    {
+      "id": "erweitert",
+      "path": "B2/L09/erweitert.json",
+      "count": 569
+    }
+  ]
+}

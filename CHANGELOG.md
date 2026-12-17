@@ -43,3 +43,14 @@ Dark category colors; expanded local curated verb bank. No external dataset impo
 
 ## 1.6.1-beta
 - English default for new users; saved preferences preserved. Header theme toggle and localized project links.
+
+## 1.6.2 — Learning Library
+- 30 original B2-oriented entries in three thematic sets; no textbook reproduction.
+- Ready-to-use library available without uploads; personal and practice collections remain separate.
+
+## 1.6.3
+- Add B2 lesson 9 vocabulary packs and manifest loading with offline fallback.
+
+## 1.6.4
+- Display concise personal lesson labels without exposing imported filenames in lesson lists.
+- Keep original lesson keys and progress; store custom labels separately.

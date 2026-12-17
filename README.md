@@ -2,6 +2,12 @@
 
 A calm, multilingual German vocabulary learning game. **Pre-refactoring package v1.5.4** — engineering migration planned, not yet implemented.
 
+[![Live Demo](https://img.shields.io/badge/Live_Demo-WortQuest-176B70?style=for-the-badge)](https://sadrjahani.github.io/WortQuest/)
+
+**[Play WortQuest Online](https://sadrjahani.github.io/WortQuest/)**
+
+No installation or registration required.
+Available on desktop and mobile.
 ## Run locally
 Open `index.html` in a modern browser, or use one of:
 

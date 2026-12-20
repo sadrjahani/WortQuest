@@ -54,3 +54,56 @@ Dark category colors; expanded local curated verb bank. No external dataset impo
 ## 1.6.4
 - Display concise personal lesson labels without exposing imported filenames in lesson lists.
 - Keep original lesson keys and progress; store custom labels separately.
+
+## 1.6.5 — Study sessions
+- Restore the visible, remembered session length (5–100); matching and memory rounds are capped at eight pairs. The start button reflects eligible questions after filters.
+- Add an independent, unscored flashcard study session with German pronunciation, available Persian and English meanings, definition, synonyms, example, navigation, and session-only marked-card review.
+- Keep the existing flashcard quiz and all other games; study does not modify quiz scores, scheduling, or mistake history.
+- Avoid repeatedly saving bundled vocabulary to local storage and rebuilding entire lesson lists after each answer. Deduplicate Excel imports in one pass.
+- Recognize Starten wir! and Sicher! (including B1+) in personal lesson labels when identifiable. No new publisher content bundled.
+- Update Docker assets and development guidance. Browser verification remains pending; see TESTING.md for executed checks.
+
+## 1.7.0 — Navigation & Learning Experience
+- Add Home, Library, Activities, Learn, Practice, focused sessions, separate result views and Progress.
+- Preserve the existing 24 games, flashcard study, local library, imports, progress and settings. Explicitly cleared lesson selections now survive reloads.
+- Hide unrelated controls and the main navigation during active sessions. Return to results on explicit session end; protect active sessions against accidental browser Back.
+- Use client-side hash navigation without server routing or new framework dependencies. Direct links to transient sessions restore setup, not an expired round.
+- Keep marked-card study and retry-mistakes actions inside their respective result views. Separate progress and journal from session setup.
+- Retain the existing brand and semantic design tokens; localize new navigation labels in English, German and Persian.
+- Add navigation-policy/controller tests, and update the optional browser smoke test. Real browser execution and deployment verification are pending.
+
+## 1.7.1 — English vocabulary practice
+- Add an independent, persistent Meaning language selector (English or Persian) to Learn and Practice setup. New users default to English unless the interface is Persian; existing learners retain Persian as the initial preference.
+- Support German → English and English → German, with the same translation preference in typing, matching, memory, speed, flashcards and scheduled review. German-only activities are unchanged.
+- English rounds use English meaning fields; missing translations are excluded from translation quizzes, not replaced with Persian or guessed. Study can still display German definitions and examples.
+- Keep the session language fixed for retries; tag new mistake-journal records with their translation language, and interpret older untagged records as Persian. Historical progress remains shared at word level.
+- Add English translations to the small original practice demo and keep existing B2 library files unchanged. Add six translation tests and extend the optional browser smoke test.
+
+## 1.7.2 — Thematic vocabulary catalog
+- Present the seven existing B2 sets by level and topic instead of book/lesson numbers, including in the mistake journal.
+- Add version 2 catalog metadata with separate stable lesson keys, level, title, and content-rights review status. Keep all existing pack records and internal keys unchanged to preserve saved selections and history.
+- Personal imports show the detected level and a generic editable label rather than a textbook name or lesson number; existing custom labels are preserved.
+- Use matching embedded metadata for standalone HTML and validate it against the JSON catalog. No additional content is bundled or declared cleared for publication.
+
+## 1.7.4 — Quick start and flashcard review (combined 1.7.3/1.7.4)
+- Rename the seven B2 catalog labels using the shared theme An der Uni and a short subtopic. Keep the pack bytes, stable keys, source metadata, count and rights-review status unchanged.
+- Make Quick start the primary home action: a bounded ten-card study round; existing selection takes priority, with ready-made fallback if needed. Provide direct flashcard, library, practice and progress shortcuts. Collapse the optional getting-started guide and remove the duplicate library shortcut.
+- Add a persistent card-direction selector, reveal-first self-assessment (did not know / not sure / knew it), optional detail disclosure, skip and previous controls, rating keyboard shortcuts, and a difficult-card retry.
+- Track flashcard recall decisions separately from game scores, mistake journal and XP. Save review dates by meaning language and direction; schedule simple interval-based review, prioritize due cards and offer due-only rounds. Show rated/due counts on Progress. Early successful repeats do not postpone an already scheduled review.
+- Extend local backup/restore with validated flashcard review records; older backups without that field remain readable. Preserve existing games, settings, logo and the standalone HTML workflow. No FSRS claim or new dependencies.
+
+## 1.7.5 — Public beta / private vocabulary import
+- Separate the public starter catalogue (56 freshly authored records in seven B2 topic sets) from the former personal 888-record course collection. Replace every previous bundled pack at its existing path and update the standalone fallback. Assign new demo keys so the original keys can be used by a private import.
+- Accept a versioned private vocabulary JSON via the existing library file chooser, alongside Excel. Validate fields and reserved keys; merge only identified personal sets, retaining unrelated sets and existing progress. Keep game behavior, flashcards, settings and the logo unchanged.
+- Strengthen the public-catalog check, ignore conventional private-library files, document provenance and the limitation of updating existing repository history.
+
+## 1.7.6 — Local content-review candidate
+- Replace the seven bundled 1.7.5 demo packs and offline vocabulary with the 266-row editorial Public subset; retain all seven input fields, stable catalogue keys, thematic labels and exercise modes.
+- Add explicit phrase splits, contextual preposition gaps and curated-bank verb lookup metadata where applicable; keep the existing three-tenses engine.
+- Record review-only provenance and require public-release clearance in CI. The reviewed full workbook and audit files are not distributed. No visual or navigation changes, new dependencies, or storage migration.
+
+## 1.7.7 — Public beta and import template
+- Ship the independent 1.7.5 starter catalogue with the latest 1.7.6 interface, study settings and game engine. Keep the reviewed candidate separate as a local-use import.
+- Add an original five-row example workbook, document all seven core columns and optional exercise fields, and clarify local import and repository update instructions.
+- Permit the existing verbLemma lookup in private JSON imports; guard curated verb lookup against inherited object keys.
+- Retain the public content gate and allowlist only the specific example workbook.

@@ -4,3 +4,7 @@ node_modules
 *.xlsx
 *backup.json
 .env*
+
+*.private-library.json
+private/
+!/examples/WortQuest-Vocabulary-Template.xlsx

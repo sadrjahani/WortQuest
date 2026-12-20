@@ -12,3 +12,10 @@ coverage/
 *.csv
 *.backup.json
 .DS_Store
+
+# Local-only personal vocabulary
+*.private-library.json
+private/
+
+# Reviewed, project-authored import template only
+!/examples/WortQuest-Vocabulary-Template.xlsx

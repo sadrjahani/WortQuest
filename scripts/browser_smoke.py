@@ -1,0 +1,240 @@
+"""Optional Chromium smoke test using only synthetic learner vocabulary.
+
+Run from repository root after installing Playwright and its Chromium:
+    uv run --with playwright python -m playwright install chromium
+    uv run --with playwright python scripts/browser_smoke.py
+Set CHROMIUM_EXECUTABLE for an existing browser.
+"""
+from functools import partial
+from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+import os
+from pathlib import Path
+from threading import Thread
+
+from playwright.sync_api import sync_playwright, expect
+
+ROOT = Path(__file__).resolve().parents[1]
+LESSON = 'Starten wir B1+ L02 · Synthetic'
+EN_ONLY = 'Synthetic English vocabulary'
+WORDS = [
+    dict(w=f'der Test {i}', fa=f'معنی {i}', en=f'Test {i}',
+         def_=f'Eine Übung {i}', ex=f'Das ist Test {i}.', l=LESSON,
+         sourceType='personal')
+    for i in range(1, 26)
+]
+for word in WORDS:
+    word['def'] = word.pop('def_')
+WORDS.append(dict(w='die Brücke',en='bridge',fa='',l=EN_ONLY,sourceType='personal'))
+
+
+def main():
+    server = ThreadingHTTPServer(('127.0.0.1', 0),
+                                 partial(SimpleHTTPRequestHandler, directory=str(ROOT)))
+    Thread(target=server.serve_forever, daemon=True).start()
+    try:
+        with sync_playwright() as playwright:
+            kwargs = {'headless': True}
+            if os.environ.get('CHROMIUM_EXECUTABLE'):
+                kwargs['executable_path'] = os.environ['CHROMIUM_EXECUTABLE']
+            browser = playwright.chromium.launch(**kwargs)
+            page = browser.new_page(viewport={'width': 390, 'height': 844})
+            errors = []
+            page.on('pageerror', lambda error: errors.append(str(error)))
+            url = f'http://127.0.0.1:{server.server_port}/'
+            page.goto(url)
+            page.evaluate("""({words,lesson})=>{
+                localStorage.clear();
+                localStorage.setItem('wq_words', JSON.stringify(words));
+                localStorage.setItem('wq_source', JSON.stringify('personal'));
+                localStorage.setItem('wq_selected', JSON.stringify([lesson]));
+                localStorage.setItem('wq_guide_seen','true');
+            }""", {'words': WORDS, 'lesson': LESSON})
+            page.reload()
+            expect(page.locator('html')).to_have_attribute('lang','en')
+            expect(page.locator('#homeView')).to_be_visible()
+            expect(page.locator('#setup')).to_be_hidden()
+            expect(page.locator('#welcomeGuide')).to_be_hidden()
+            page.locator('#homeQuick').click()
+            expect(page.locator('#learnPanel')).to_be_visible()
+            expect(page.locator('#learnMeta')).to_contain_text('1 / 10')
+            expect(page.locator('#studyRating')).to_be_hidden()
+            page.locator('#studyFlip').click()
+            expect(page.locator('#studyRating')).to_be_visible()
+            page.locator('#rateGood').click()
+            expect(page.locator('#learnMeta')).to_contain_text('2 / 10')
+            assert page.evaluate("Object.keys(JSON.parse(localStorage.getItem('wq_study_reviews_v1')||'{}')).length") == 1
+            assert page.evaluate("JSON.parse(localStorage.getItem('wq_hist')||'{}')") == {}
+            page.locator('#studyClose').click()
+            page.locator('#navHome').click()
+            page.locator('#homeChoose').click()
+            expect(page.locator('#setup')).to_be_visible()
+            expect(page.locator('#gamePicker')).to_be_hidden()
+            expect(page.locator('#lessonList')).to_contain_text('B1+ · Vocabulary 1')
+            page.locator('#libraryContinue').click()
+            expect(page.locator('#activityChoice')).to_be_visible()
+            expect(page.locator('#setup')).to_be_hidden()
+            page.locator('#chooseLearn').click()
+            expect(page.locator('#gamePicker')).to_be_visible()
+            expect(page.locator('#practiceConfig')).to_be_hidden()
+            page.locator('#translationLanguage').select_option('fa')
+            page.locator('#count').select_option('5')
+            expect(page.locator('#learnStart')).to_have_text('Start studying (5)')
+            page.locator('#learnStart').click()
+            expect(page.locator('#learnPanel')).to_be_visible()
+            expect(page.locator('#mainNav')).to_be_hidden()
+            expect(page.locator('#gamePicker')).to_be_hidden()
+            expect(page.locator('#studyFields')).to_be_hidden()
+            page.locator('#studyFlip').click()
+            expect(page.locator('#studyFields')).to_be_visible()
+            expect(page.locator('#studyFields')).to_contain_text('English')
+            expect(page.locator('#studyFields')).to_contain_text('فارسی')
+            page.locator('#studyMark').click()
+            expect(page.locator('#studyMark')).to_have_attribute('aria-pressed','true')
+            page.locator('#studyNext').click()
+            expect(page.locator('#studyFields')).to_be_hidden()
+            page.locator('#studyPrev').click()
+            expect(page.locator('#studyMark')).to_have_attribute('aria-pressed','true')
+            page.locator('#language').select_option('fa')
+            expect(page.locator('html')).to_have_attribute('dir','rtl')
+            expect(page.locator('#studyMark')).to_have_attribute('aria-pressed','true')
+            page.locator('#theme').click()
+            expect(page.locator('body')).to_have_class('dark')
+            page.locator('#language').select_option('en')
+            for _ in range(5):
+                page.locator('#studyNext').click()
+            expect(page.locator('#studyDone')).to_be_visible()
+            expect(page.locator('#learnPanel')).to_be_hidden()
+            expect(page.locator('#mainNav')).to_be_visible()
+            page.locator('#studyRetry').click()
+            expect(page.locator('#learnMeta')).to_contain_text('1 / 1')
+            assert page.evaluate("JSON.parse(localStorage.getItem('wq_hist')||'{}')") == {}
+            assert page.evaluate("JSON.parse(localStorage.getItem('wq_journal_v1')||'[]')") == []
+            page.locator('#studyClose').click()
+            expect(page.locator('#studyDone')).to_be_visible()
+            page.locator('#studyToPractice').click()
+            expect(page.locator('#learnLaunch')).to_be_hidden()
+            expect(page.locator('#practiceConfig')).to_be_visible()
+            page.locator('#count').select_option('100')
+            page.locator('#categories [data-group=memory]').click()
+            page.locator('#menu [data-mode=memory]').click()
+            expect(page.locator('#start')).to_have_text('Start game (8)')
+            page.locator('#start').click()
+            expect(page.locator('#game')).to_be_visible()
+            expect(page.locator('#mainNav')).to_be_hidden()
+            expect(page.locator('.pair-grid button')).to_have_count(16)
+            # Browser Back should not silently abandon a session if canceled.
+            page.once('dialog',lambda dialog:dialog.dismiss())
+            page.go_back()
+            expect(page.locator('#game')).to_be_visible()
+            page.locator('#stop').click()
+            expect(page.locator('#resultsView')).to_be_visible()
+            expect(page.locator('#game')).to_be_hidden()
+            page.locator('#resultBack').click()
+            page.locator('#categories [data-group=vocab]').click()
+            page.locator('#menu [data-mode=fa]').click()
+            expect(page.locator('#start')).to_have_text('Start game (25)')
+            page.locator('#start').click()
+            page.locator('#options .option').first.click()
+            assert page.evaluate("Object.keys(JSON.parse(localStorage.getItem('wq_hist')||'{}')).length") == 1
+            page.locator('#stop').click()
+            expect(page.locator('#resultsView')).to_be_visible()
+            page.locator('#resultToggle').click()
+            expect(page.locator('#resultList .review-card')).to_have_count(1)
+            page.locator('#resultBack').click()
+            expect(page.locator('#count')).to_have_value('100')
+            page.locator('#navProgress').click()
+            expect(page.locator('#progressView')).to_be_visible()
+            expect(page.locator('#gamePicker')).to_be_hidden()
+            page.locator('#navLibrary').click()
+            expect(page.locator('#lessonList')).to_contain_text('B1+ · Vocabulary 1')
+            page.locator('#noLessons').click()
+            expect(page.locator('#libraryContinue')).to_be_disabled()
+            page.reload()
+            expect(page.locator('#libraryContinue')).to_be_disabled()
+            page.locator('#navLearn').click()
+            expect(page.locator('#setup')).to_be_visible()
+            page.locator('#allLessons').click()
+            page.locator('#libraryContinue').click()
+            expect(page.locator('#gamePicker')).to_be_visible()
+            expect(page.locator('#learnLaunch')).to_be_visible()
+            expect(page.locator('#count')).to_have_value('100')
+            assert page.evaluate("JSON.parse(localStorage.getItem('wq_words')).every(w=>w.sourceType!=='library')")
+            assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth + 1')
+            # A reload/deep link never tries to restore an in-memory game.
+            page.goto(url+'#game')
+            page.reload()
+            expect(page.locator('#game')).to_be_hidden()
+            expect(page.locator('#gamePicker')).to_be_visible()
+            expect(page.locator('#practiceConfig')).to_be_visible()
+            # Select an English-only lesson and verify both directions and no Persian dependency.
+            page.locator('#navLibrary').click()
+            page.locator('#noLessons').click()
+            page.locator('#lessonList .lessonRow').filter(has_text='Vocabulary 2').locator('input').check()
+            page.locator('#libraryContinue').click()
+            page.locator('#choosePractice').click()
+            page.locator('#translationLanguage').select_option('fa')
+            if not page.locator('#menu [data-mode=fa]').is_visible():
+                page.locator('#categories [data-group=vocab]').click()
+            page.locator('#menu [data-mode=fa]').click()
+            expect(page.locator('#start')).to_be_disabled()
+            page.locator('#translationLanguage').select_option('en')
+            expect(page.locator('#chosenGame')).to_contain_text('German → English')
+            expect(page.locator('#start')).to_have_text('Start game (1)')
+            page.locator('#start').click()
+            expect(page.locator('#question')).to_have_text('die Brücke')
+            page.locator('#options input').fill('bridge')
+            page.locator('#options input').press('Enter')
+            expect(page.locator('#feedback')).to_contain_text('Correct')
+            page.locator('#stop').click()
+            page.locator('#resultBack').click()
+            page.locator('#menu [data-mode=de]').click()
+            expect(page.locator('#chosenGame')).to_contain_text('English → German')
+            page.locator('#start').click()
+            expect(page.locator('#question')).to_have_text('bridge')
+            page.locator('#options input').fill('die Brücke')
+            page.locator('#options input').press('Enter')
+            page.locator('#stop').click()
+            page.locator('#navLearn').click()
+            page.locator('#learnStart').click()
+            page.locator('#studyFlip').click()
+            expect(page.locator('#studyFields')).to_contain_text('bridge')
+            expect(page.locator('#studyFields')).not_to_contain_text('فارسی')
+            page.locator('#studyClose').click()
+            page.locator('#studyResultBack').click()
+            page.locator('#studyDirection').select_option('reverse')
+            page.locator('#learnStart').click()
+            expect(page.locator('#studyTerm')).to_have_text('bridge')
+            expect(page.locator('#studySpeak')).to_be_hidden()
+            page.locator('#studyFlip').click()
+            expect(page.locator('#studyFields')).to_contain_text('die Brücke')
+            expect(page.locator('#studySpeak')).to_be_visible()
+            page.locator('#rateHard').click()
+            expect(page.locator('#studyDone')).to_be_visible()
+            expect(page.locator('#studyRetry')).to_be_visible()
+            page.locator('#studyResultBack').click()
+            page.locator('#language').select_option('de')
+            expect(page.locator('#translationLanguage')).to_have_value('en')
+            page.reload()
+            expect(page.locator('#translationLanguage')).to_have_value('en')
+            expect(page.locator('#studyDirection')).to_have_value('reverse')
+            assert page.evaluate("Object.keys(JSON.parse(localStorage.getItem('wq_study_reviews_v1')||'{}')).length") >= 2
+            # Data-only import: no history replacement, reserved demo IDs untouched.
+            page.locator('#navLibrary').click()
+            previous_hist = page.evaluate("localStorage.getItem('wq_hist')")
+            payload = '{"format":"wortquest-private-library-v1","labels":{"synthetic-private":"B2 · Synthetic private set"},"words":[{"w":"die Probe","l":"synthetic-private","en":"sample"}]}'
+            page.once('dialog', lambda dialog: dialog.accept())
+            page.locator('#file').set_input_files({'name':'test.private-library.json','mimeType':'application/json','buffer':payload.encode()})
+            expect(page.locator('#lessonList')).to_contain_text('B2 · Synthetic private set')
+            assert page.evaluate("localStorage.getItem('wq_hist')") == previous_hist
+            page.reload()
+            expect(page.locator('#lessonList')).to_contain_text('B2 · Synthetic private set')
+            assert not errors, errors
+            browser.close()
+            print('PASS: Chromium mobile smoke test')
+    finally:
+        server.shutdown()
+        server.server_close()
+
+
+if __name__ == '__main__':
+    main()

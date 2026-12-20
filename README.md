@@ -1,15 +1,67 @@
 # WortQuest
 
-A calm, multilingual German vocabulary learning game. **Pre-refactoring package v1.5.4** — engineering migration planned, not yet implemented.
+WortQuest is a local-first German vocabulary learning game with flashcards, quizzes and grammar practice, designed for short, focused study sessions.
+
+**Version 1.7.7 — Public beta**
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-WortQuest-176B70?style=for-the-badge)](https://sadrjahani.github.io/WortQuest/)
 
-**[Play WortQuest Online](https://sadrjahani.github.io/WortQuest/)**
+## Get started
 
-No installation or registration required.
-Available on desktop and mobile.
+1. Open [WortQuest online](https://sadrjahani.github.io/WortQuest/).
+2. Choose **Quick start** for ten flashcards, or open **Library** to choose a topic or add your own vocabulary.
+3. Choose **Flashcards** or **Practice**. Set your meaning language and number of words, then start.
+
+The built-in library contains 56 independently authored starter records across seven B2 university-themed sets. Additional practice examples are available for grammar activities. No account is needed.
+
+## Add your own vocabulary
+
+[Download the Excel template](examples/WortQuest-Vocabulary-Template.xlsx?raw=true) and replace the example rows with your own words. Keep the column headers in the first row and save the file as `.xlsx`.
+
+| Column | Contents |
+| --- | --- |
+| Deutsch Wort | German word or expression; include the article for nouns |
+| Definition | German explanation |
+| Synonym | German synonym or equivalent |
+| Beispiel | German example sentence |
+| معنی فارسی | Persian meaning |
+| English | English meaning |
+| Tag | Optional topic or level label |
+
+Only **Deutsch Wort** is required for importing a row. Include at least the meaning or context needed for useful flashcards; translation activities require a meaning in the selected language. Leave unavailable fields blank. You can use one worksheet per lesson. The application creates separate imported sets by worksheet; rename sets under My lessons if desired.
+
+Choose **Library → Add vocabulary file**, select the Excel file, confirm the preview and select the imported set under **My lessons**. Your file is processed in the browser. You do not need to publish it to GitHub.
+
+Optional columns for advanced exercises:
+
+| Header | Example value |
+| --- | --- |
+| Kollokation | eine Frist \| einhalten |
+| Nomen-Verb-Verbindung | eine Frage \| stellen |
+| Präposition | Ich warte _____ den Bus. \| auf |
+| Plural | die Termine (when Deutsch Wort is der Termin) |
+| Antonym | unzuverlässig |
+| Wortfamilie | die Zuverlässigkeit |
+| Fehler | Ich warte für dich. |
+| Korrektur | Ich warte auf dich. |
+
+Use the vertical bar to separate the two parts of a construction or a preposition question and its answer. The games display only records with the required data. You can also use built-in practice examples.
+
+The same file chooser accepts WortQuest's `*.private-library.json` format for previously prepared personal sets. This is separate from progress backup/restore. Do not commit personal workbooks, private JSON, backups, textbook assets or course handouts.
+
+## Features
+
+- 24 learning games, plus a separate unscored flashcard mode.
+- German ↔ English and German ↔ Persian vocabulary activities; German definitions and examples.
+- Separate library, activities, focused session and result screens.
+- Choose 5, 10, 20, 30, 50 or 100 cards or questions. Matching and memory use at most eight pairs.
+- German-first or meaning-first flashcards, reveal, three recall ratings and optional due-card review. Review scheduling uses a simple heuristic, not FSRS.
+- Game results, targeted mistake journal, local progress and backup/restore.
+- Light/dark themes, partial English/German/Persian UI localization and responsive layouts.
+
 ## Run locally
-Open `index.html` in a modern browser, or use one of:
+
+Open `index.html` in a modern browser, or use one of the following from the project directory:
 
 ```sh
 uv run python -m http.server 8501 --bind 127.0.0.1
@@ -17,40 +69,23 @@ uv run python -m http.server 8501 --bind 127.0.0.1
 docker compose up --build
 ```
 
-Visit http://localhost:8501. Use the built-in examples or import your own workbook. No personal vocabulary is included.
+Open [localhost:8501](http://localhost:8501).
 
-## Features
-23 learning modes, memory cards, vocabulary quizzes, collocations, noun–verb connections, preposition practice, local progress, backup/restore, light/dark themes and partial German/English/Persian UI localization. Advanced modes require eligible data. Review scheduling is heuristic, not FSRS.
+## Development and deployment
 
-## Import schema
-`Deutsch Wort | Definition | Synonym | Beispiel | معنی فارسی | English | Tag / بخش کتاب`
+Run `python scripts/check.py --require-public` with Python 3.10+ and Node.js 22+ for the static, policy, content and release checks. Browser testing is separate; see [TESTING.md](TESTING.md).
 
-## Development
-Run `python scripts/check.py` with Python 3.10+ and Node.js 22+. See [roadmap](ROADMAP.md), [architecture](ARCHITECTURE.md), [system design](docs/SYSTEM_DESIGN.md), [design](DESIGN.md), [pedagogy](PEDAGOGY.md), [testing](TESTING.md) and [contributing](CONTRIBUTING.md).
+GitHub Pages: Settings → Pages → Deploy from a branch → main / root. Check the deployed page and import flow after pushing. The online version may still be on an earlier revision.
 
-## Deployment
-GitHub Pages: Settings → Pages → Deploy from a branch → main / root. This package has not been published. Review security and browser QA before public release.
+- [Roadmap](ROADMAP.md)
+- [Architecture](ARCHITECTURE.md) and [system design](docs/SYSTEM_DESIGN.md)
+- [Design](DESIGN.md) and [pedagogy](PEDAGOGY.md)
+- [Contributing](CONTRIBUTING.md) and [changelog](CHANGELOG.md)
 
 ## Privacy and license
-Data is stored in the browser, not synchronized. Export a backup before moving origins. Speech synthesis depends on browser/OS voices; offline processing is not guaranteed. MIT license; confirm copyright attribution before public release.
 
-See [Persian engineering guide](docs/ENGINEERING_GUIDE_FA.md). Grammar example buttons load separate lessons; press Start after loading.
+Progress and imported vocabulary are stored locally in the browser. There is no account, backend or synchronization. Export a backup before moving browsers or devices. Speech synthesis depends on browser/OS voices; offline processing is not guaranteed.
 
+The [MIT license](LICENSE) covers the project code and independently authored starter content, including the example workbook. It does not license private imports or external teaching materials. The separate class-derived review candidate is not distributed in this package. See [content provenance](docs/LIBRARY.md) for the public/private content policy.
 
-## 1.5.5
-Choose personal or practice library, select lessons, then choose a game. Import preview requires confirmation. XLSX only; CSV/JSON vocabulary import remains planned.
-
-
-## V1.5.7
-Session review and retry mistakes. Session detail is temporary; existing progress remains local.
-
-### Mistake journal
-Stores the latest 2,000 incorrect attempts locally. Filter by lesson/game, retry an exact question, or clear the journal. JSON backups include the journal.
-
-
-## V1.5.10 — Exam preview
-Dark category colors; expanded local curated verb bank. No external dataset imported. Motion verbs use intransitive motion context; modal perfect forms are standalone, not Ersatzinfinitiv. Browser QA pending.
-
-
-## Exam Edition beta
-Open index.html in a modern browser or deploy the repository root using GitHub Pages (Settings → Pages → Deploy from a branch → main / root). No server required. Progress is local; export backups. Do not commit private lesson files.
+The current tree replaces older bundled materials, but a normal Git update does not remove older commits, releases, copies or forks. Review the history separately if old content rights are unclear.

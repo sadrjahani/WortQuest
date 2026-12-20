@@ -1,6 +1,6 @@
 from pathlib import Path
 from html.parser import HTMLParser
-import subprocess, tempfile
+import subprocess, tempfile, json, re, sys, hashlib, zipfile
 class Parser(HTMLParser):
     def __init__(self):
         super().__init__(); self.ids=[]; self.scripts=[]; self.active=False
@@ -21,3 +21,56 @@ with tempfile.TemporaryDirectory() as d:
     for i, script in enumerate(p.scripts):
         path=Path(d)/f'{i}.js'; path.write_text(script,encoding='utf-8'); subprocess.run(['node','--check',str(path)],check=True)
 print('PASS: unique HTML IDs, required controls, inline JS syntax (not browser tests)')
+subprocess.run(['node', '--test', str(root/'scripts/session.test.cjs'), str(root/'scripts/navigation.test.cjs'), str(root/'scripts/study.test.cjs'), str(root/'scripts/private_import.test.cjs')], check=True)
+
+# Validate presentation metadata against every pack and the standalone fallback.
+html=(root/'index.html').read_text(encoding='utf-8')
+library=root/'data/library'
+manifest=json.loads((library/'manifest.json').read_text(encoding='utf-8'))
+assert manifest['version']==2
+review_candidate=manifest.get('releaseStatus')=='local-review-candidate' and manifest.get('reviewRequired') is True
+expected_status='reviewed-candidate' if review_candidate else 'original-demo'
+if '--require-public' in sys.argv and review_candidate:
+    raise SystemExit('PUBLIC RELEASE BLOCKED: catalogue rights review is pending.')
+embedded=json.loads(re.search(r'^const bundledCatalog=(.*);$',html,re.M)[1])
+catalog=[]; entries=[]
+for pack in manifest['lessons']:
+    data=json.loads((library/pack['path']).read_text(encoding='utf-8'))
+    assert len(data)==pack['count'] and data
+    assert all(w['l']==pack['lessonKey'] and w['sourceType']=='library' for w in data)
+    assert re.fullmatch(r'[ABC][12]\+?',pack['level'])
+    assert pack['title'].strip() and pack['rightsStatus']==expected_status and pack['provenance'].strip()
+    catalog.append({key:pack[key] for key in ('lessonKey','level','title')})
+    entries.extend(data)
+assert len({p['id'] for p in manifest['lessons']})==len(catalog)
+assert len({p['lessonKey'] for p in catalog})==len(catalog)
+assert len({(p['level'],p['title']) for p in catalog})==len(catalog)
+assert embedded==catalog, 'Standalone catalog must match manifest'
+fallback=json.loads(re.search(r'^let readyWords=(\[.*?\]);',html,re.M)[1])
+assert fallback==entries, 'Standalone vocabulary must match library packs'
+print(f'PASS: thematic catalog, {len(catalog)} packs, {len(entries)} entries, offline parity')
+
+# Explicit publication boundary: no extra unreviewed vocabulary files or private import payloads.
+paths={str((library/pack['path']).resolve()) for pack in manifest['lessons']}
+actual={str(file.resolve()) for file in library.rglob('*.json') if file.name!='manifest.json'}
+assert actual==paths, 'Unexpected library packs outside the public catalog'
+for file in root.rglob('*.private-library.json'):
+    if not any(part in ('.git','.venv','node_modules') for part in file.relative_to(root).parts):
+        raise AssertionError(f'Private library file inside public project: {file.name}')
+print('PASS: catalog provenance status and private-file exclusion')
+if review_candidate:
+    assert manifest.get('sourceDigest') and manifest.get('reviewSummary')
+    print('REVIEW ONLY: public redistribution clearance pending; do not deploy.')
+
+# The only spreadsheet allowed in a public release is the project-authored template.
+template = root / 'examples/WortQuest-Vocabulary-Template.xlsx'
+assert template.is_file() and hashlib.sha256(template.read_bytes()).hexdigest() == 'a2aa3ebe6f7150306b6def8e772e61a3c49a38923216afa40df7661a4f5dd2a8', 'Template missing or changed; review its provenance'
+with zipfile.ZipFile(template) as workbook:
+    assert workbook.testzip() is None and 'xl/workbook.xml' in workbook.namelist()
+for file in root.rglob('*'):
+    if not file.is_file() or any(part in ('.git','.venv','node_modules','__pycache__') for part in file.relative_to(root).parts):
+        continue
+    if file.suffix.lower() in ('.xlsx','.xls','.xlsm','.csv','.pdf'):
+        assert file == template, f'Unexpected document or vocabulary file: {file.relative_to(root)}'
+    assert not file.name.lower().endswith(('.private-library.json','backup.json')), f'Private data inside public project: {file.relative_to(root)}'
+print('PASS: starter workbook allowlist and private-document exclusion')

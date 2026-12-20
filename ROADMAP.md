@@ -12,3 +12,26 @@
 | 2.0 | Multiplayer | Separate architecture decision for backend, auth and synchronization |
 
 Only the prototype and repository packaging are delivered here. Later rows are planned. Use semantic versioning for releases; roadmap numbers are provisional.
+
+## Near-term release plan (updated for 1.7.0)
+| Release | Product | Engineering |
+|---|---|---|
+| 1.6.5 | Visible session size, independent study cards | Bounded rounds, lighter persistence, session-policy tests |
+| 1.7.0 | Separate library, activities, focused session, result and progress views | Lightweight client-side navigation, history guards, navigation tests |
+| 1.8 | Multi-level thematic catalog (A1–C2) and set creation | Versioned pack metadata, provenance and licensed/original content workflow, incremental loading |
+| 1.9 | Focused review and cross-session study preferences | Measured performance, browser regression, storage migration |
+| 2.x | Further personalization, optional sync | Incremental modular migration; separate backend decision if needed |
+
+The 1.7.0 package supersedes 1.6.5 and incorporates its features. Planned additional levels and topics are not bundled. Existing B2 packs are unchanged. Complete browser QA before promotion.
+
+Maintenance release 1.7.1 adds independent English/Persian translation practice before further catalog expansion (1.8).
+
+Maintenance release 1.7.2 separates level/topic titles from stable keys, records rights-review status and prepares the catalog for additional sources. Existing vocabulary remains unchanged; public redistribution review is pending.
+
+The combined 1.7.4 beta includes the proposed 1.7.3 quick-start UX and 1.7.4 flashcard review. It adds direction-aware self-assessment, a heuristic review queue and the thematic B2 · An der Uni naming. Next: learner usability tests, browser QA, content rights clearance and additional topic/level sets; FSRS evaluation is still a separate future task.
+
+Before 1.8, the 1.7.5 public beta separates demo content from personal course imports while retaining the current UX. Future additional public datasets require documented origin and permission or independent authorship. Confirm real-device/browser QA and review any previous public copies before promotion.
+
+1.7.6 is a local content-review candidate with 266 provided entries. Verify the catalogue's remaining rights issues and review earlier published history before promoting it; public release remains blocked. Continue the product-polish track separately after the content gate.
+
+1.7.7 restores the independent starter catalogue for public use and documents personal vocabulary import with an example workbook. The 1.7.6 review candidate is kept local, not bundled. Continue 1.8 product improvements independently; previous public history review and browser/device testing remain separate tasks.

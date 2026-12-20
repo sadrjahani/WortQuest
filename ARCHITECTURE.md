@@ -7,3 +7,24 @@ Feature-based modular frontend: React, TypeScript, Vite. Separate presentation, 
 Suggested modules: app, features/{games,vocabulary,learning,progress,settings}, domain, infrastructure, locales, design-system. Migrate one vertical slice at a time; preserve backup compatibility and verify parity before retiring legacy code.
 
 Principles: SOLID where useful, DRY without premature abstraction, KISS, YAGNI, cohesion, low coupling, separation of concerns, fail gracefully, testability. Record tradeoffs in ADRs.
+
+## 1.6.5 session boundaries
+Study sessions use a snapshot of eligible words, card index, revealed/viewed state and session-only review marks. They do not write game answer events. Shared session-size policy bounds the number of questions and pair tiles. The built-in library is reconstructed from bundled data on page load or backup restore; only personal and practice words are persisted in `wq_words`. Legacy backups remain readable. See ADR 0003.
+
+## 1.7.0 — Navigation layer
+The existing single-file application now has a view controller with a pure route policy, UI activation, hash history adapter and an in-memory session lifecycle. Exactly one view panel is active; the learn/practice configuration shares the existing count selector. Setup state remains independent of the view. Session completion produces an in-memory result snapshot; score and journal persistence remain owned by the game layer. Transient routes do not restore a game after reload. See ADR 0004.
+
+## 1.7.1 — Translation policy
+The meaning-language preference is separate from interface localization, stored under `wq_translation`. A pure field-selection function supplies the selected translation to the question pool and pair-card engine; the round captures its language on start and result retry. Existing mode identifiers are retained, and new journal events include translation language to distinguish historical directions without breaking older backups. Word-level progress is intentionally shared between languages.
+
+## 1.7.4 — Flashcard review boundary
+Flashcard study uses a separate versioned localStorage record (`wq_study_reviews_v1`) keyed by normalized German term, answer context, meaning language, and direction. Equivalent cards can share a record across sets; directions and distinct meanings remain independent. Domain helpers validate records, calculate the next date and rank eligible study cards. The record limit is 8,000 latest updates. Only a revealed-card rating writes a record (or explicit backup restore); skip, reveal, manual marks and speech never mutate game statistics. Session state still lives in memory; review decisions persist independently. Backup includes the new record collection and legacy backups with no review field leave it intact. See ADR 0006.
+
+## 1.7.5 — Public/private content boundary
+The public bundle contains independently authored starter records with separate demo identifiers. A versioned personal JSON vocabulary import validates fields and reserved identifiers, retains user-supplied topical labels and replaces only matching personal sets. The operation has no authority over game history, review records, or public data. It is not the progress-restore format. The existing XLSX workflow remains supported. Local-only content stays outside repository and Docker build contexts.
+
+## 1.7.6 — Reviewed content candidate
+The version 2 catalog can load a review-only manifest when all packs explicitly have reviewed-candidate status. Stable keys and existing storage contracts are unchanged. Optional verbLemma lets annotated study headwords use the existing curated verb bank without exposing the answer in a conjugation quiz. No new game state or dependency. Public CI checks reject review-only catalogues.
+
+## 1.7.7 — Public catalogue and learner-owned inputs
+The public release contains independent original-demo data only. The project-authored template is a static example in examples/. The separate personal JSON format allows the optional curated verb lookup string; it remains a local-only import. Stable keys, preferences, scoring and review stores are unchanged.

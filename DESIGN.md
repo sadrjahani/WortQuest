@@ -29,3 +29,15 @@ Three short steps, dismissible and reopenable; no mandatory tour.
 
 ### 1.6.1
 Keep Botanical product identity, use system typography and link to creator portfolio. Theme control is visible in header. Exact portfolio CSS matching remains pending.
+
+## 1.6.5 — Learn or practice
+Expose session size immediately before the activity choice; show the actual round size (and the eight-pair limit for memory/matching). The focused study surface uses the existing face, ink and border tokens with no flipping animation, timer, error indicator or score. Show optional language and example fields only when available, and offer labeled navigation and temporary review marks.
+
+## 1.7.0 — Focused navigation
+Use a five-item labeled main navigation (Home, Library, Learn, Practice, Progress), with an activity chooser after lesson selection. Keep the existing logo, rounded line icons and semantic colors. Display a compact selection summary in setup views, and use an explicit Continue action. In focused sessions, remove the main navigation, unrelated settings, and footer; provide a visible End session action. Results are distinct views, with retry actions and a route back to learning or practice. Move focus to the new heading and keep dark/light and RTL/LTR support. The new flow is designed for low cognitive load; accessibility and actual-device validation are pending.
+
+## 1.7.1 — Meaning language
+Place the English/Persian meaning-language selector beside session length on Learn/Practice setup, separate from the header's interface-language selector. Show actual translation direction on vocabulary game buttons. English rounds omit Persian-only context; Persian study retains both available translations. Offer a specific empty-state message when the selected language has no eligible translations.
+
+## 1.7.4 — Start simply, recall actively
+Home's primary action starts at most ten flashcards without more choices. Four direct shortcuts support learners who already know what they want to do. The instructional guide is optional and collapsed. The ready-made library presents a consistent level · theme · subtopic title. The study setup exposes the meaning language and direction; the session initially displays one prompt, then reveals the answer and three clearly labeled self-assessment choices. Optional details are collapsed unless they are the only available answer context. Manual marks apply to the current session; the rating records review dates locally without affecting scores. Text labels accompany semantic colors, with the established light/dark palette and responsive layout. Keys 1/2/3 select a rating only after revealing the answer; Space reveals it outside interactive controls. Actual browser, contrast and learner testing remain required.

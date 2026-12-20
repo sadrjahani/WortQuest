@@ -1,5 +1,5 @@
 [project]
 name = "wortquest"
-version = "1.5.3"
+version = "1.7.7"
 requires-python = ">=3.10"
 dependencies = []

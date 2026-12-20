@@ -1,40 +1,75 @@
 {
-  "version": 1,
+  "version": 2,
   "lessons": [
     {
       "id": "nvv",
       "path": "B2/L09/nvv.json",
-      "count": 26
+      "count": 8,
+      "lessonKey": "demo-b2-uni-nvv",
+      "level": "B2",
+      "title": "An der Uni · Nomen-Verb-Verbindungen",
+      "rightsStatus": "original-demo",
+      "provenance": "Independently composed WortQuest sample content; no textbook list used."
     },
     {
       "id": "kollokationen",
       "path": "B2/L09/kollokationen.json",
-      "count": 44
+      "count": 8,
+      "lessonKey": "demo-b2-uni-kollokationen",
+      "level": "B2",
+      "title": "An der Uni · Kollokationen",
+      "rightsStatus": "original-demo",
+      "provenance": "Independently composed WortQuest sample content; no textbook list used."
     },
     {
       "id": "lesen-1",
       "path": "B2/L09/lesen-1.json",
-      "count": 15
+      "count": 8,
+      "lessonKey": "demo-b2-uni-lesen-1",
+      "level": "B2",
+      "title": "An der Uni · Lesewortschatz",
+      "rightsStatus": "original-demo",
+      "provenance": "Independently composed WortQuest sample content; no textbook list used."
     },
     {
       "id": "studium",
       "path": "B2/L09/studium.json",
-      "count": 73
+      "count": 8,
+      "lessonKey": "demo-b2-uni-studium",
+      "level": "B2",
+      "title": "An der Uni · Studienalltag",
+      "rightsStatus": "original-demo",
+      "provenance": "Independently composed WortQuest sample content; no textbook list used."
     },
     {
       "id": "unterricht",
       "path": "B2/L09/unterricht.json",
-      "count": 63
+      "count": 8,
+      "lessonKey": "demo-b2-uni-unterricht",
+      "level": "B2",
+      "title": "An der Uni · Kommunikation & Redemittel",
+      "rightsStatus": "original-demo",
+      "provenance": "Independently composed WortQuest sample content; no textbook list used."
     },
     {
       "id": "grundwortschatz",
       "path": "B2/L09/grundwortschatz.json",
-      "count": 98
+      "count": 8,
+      "lessonKey": "demo-b2-uni-grundwortschatz",
+      "level": "B2",
+      "title": "An der Uni · Grundwortschatz",
+      "rightsStatus": "original-demo",
+      "provenance": "Independently composed WortQuest sample content; no textbook list used."
     },
     {
       "id": "erweitert",
       "path": "B2/L09/erweitert.json",
-      "count": 569
+      "count": 8,
+      "lessonKey": "demo-b2-uni-erweitert",
+      "level": "B2",
+      "title": "An der Uni · Erweiterter Wortschatz",
+      "rightsStatus": "original-demo",
+      "provenance": "Independently composed WortQuest sample content; no textbook list used."
     }
   ]
 }

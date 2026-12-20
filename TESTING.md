@@ -32,3 +32,67 @@ Check first-use guide, language switching, dismissal persistence, sample game an
 
 ### 1.6.1
 Check fresh English/light defaults, toggle both ways, reload preferences, switch FA/DE, verify footer links.
+
+## 1.6.5 — Session controls and study
+Executed on 2026-12-19 with Python 3.12 and Node 24:
+- `python scripts/check.py`: passed HTML ID and JavaScript syntax checks, plus seven Node session-policy tests.
+- Synthetic policy tests cover accepted session lengths, pair caps, study-card eligibility and deduplication, navigation and review marks, filtered game pools, safe book labels and a synthetic 40,000-row input (20,000 distinct records). This is not a browser latency benchmark.
+- `scripts/browser_smoke.py`: prepared for mobile viewport, language/theme switching, study navigation and marks, non-scoring behavior, count persistence, and game smoke coverage. Attempted locally; Chromium could not start because its executable was missing. No browser assertions executed.
+- Docker build and real-device QA not run. Existing broader regression checklist still applies.
+
+To run the optional browser smoke test:
+```sh
+uv run --with playwright python -m playwright install chromium
+uv run --with playwright python scripts/browser_smoke.py
+```
+
+## 1.7.0 — Navigation & Learning Experience
+Executed on 2026-12-20:
+- `python scripts/check.py`: passed HTML ID checks, inline JavaScript syntax, seven existing session-policy tests and six navigation tests (13 total).
+- Navigation tests execute the route policy and view controller with synthetic DOM/history adapters; cover exclusive view activation, empty-selection guards, transient deep-link recovery, browser Back confirmation/cancel logic, progress route refresh, and document structure. They do not execute in a real browser.
+- Updated `scripts/browser_smoke.py` for the actual new route flow, independent study and result screens, preserved marks and count, game results, back navigation, language/theme and mobile viewport. Attempted Chromium launch; browser executable was missing (exit 127), so browser assertions did not run.
+- Existing B2 JSON library and W logo checked byte-for-byte against the previous package. No new textbook assets. Docker build and real-device QA not run.
+
+## 1.7.1 — English vocabulary practice
+Executed on 2026-12-20:
+- `python scripts/check.py`: passed HTML IDs and JavaScript syntax, plus all 19 session/navigation tests.
+- Six new tests cover both directions with English-only/Persian-only words, pair deduplication in English, language-aware eligibility, flashcard content, legacy journal compatibility, and the actual question generator for translation and German-only games.
+- Expanded the optional browser smoke test to cover the meaning-language selector, English-only lesson, both translation directions and independent interface/translation persistence. Chromium launch failed because its executable was missing; no real-browser assertions ran.
+- Existing bundled B2 library is unchanged (888 records, 876 with nonempty English fields, including any repeated vocabulary across packs). Full linguistic verification, device tests and Docker build are pending.
+
+## 1.7.2 — Thematic vocabulary catalog
+Executed on 2026-12-20:
+- `python scripts/check.py`: passed HTML IDs and JavaScript syntax, plus all 21 session/navigation tests. Catalog tests use synthetic labels and verify stable-key display, custom labels, level detection and valid/invalid manifest loading.
+- Cross-checked all seven manifest packs (888 records) against the offline HTML fallback; verified titles, levels, unique keys, counts and review-status metadata.
+- Compared existing B2 pack files byte-for-byte with 1.7.1; unchanged. No new vocabulary or learning modes.
+- Updated the browser smoke test for the new personal labels. Launch attempted with both the default Playwright browser and system Chromium; both were missing the actual browser executable, so no browser assertions ran. Real-browser QA, Docker build, linguistic review and public content-rights review remain pending.
+
+## 1.7.4 — Quick start and flashcard review
+Executed on 2026-12-20:
+- `python scripts/check.py`: passed HTML IDs and inline JavaScript syntax, plus all 29 Node tests. New coverage: reverse eligibility, separate review identity, intervals and early-repeat policy, reveal-gated rating, re-rating, due-only queue order, invalid-record filtering, retention cap, JSON roundtrip, quick-start cap/fallback, and the actual study controller using synthetic DOM adapters.
+- Manifest and standalone fallback agree for all seven catalog packs, 888 records. Verified earlier pack data and logo are byte-for-byte unchanged.
+- Updated the optional Chromium smoke test with first-use quick start, rating persistence, reverse recall, language/theme and reload assertions. Attempted browser launch, but no Chromium executable was available; no real-browser assertions ran. Existing browser/device, all-game, accessibility, Docker and content-rights reviews remain pending.
+
+## 1.7.5 — Public beta / private vocabulary import
+Executed on 2026-12-20:
+- `python scripts/check.py`: passed HTML IDs and inline JavaScript syntax, plus all 33 Node tests (four new safe private import and merge tests). Public sample/manifest/fallback check: seven packs and 56 records, all explicitly tagged original-demo.
+- Ran actual private companion validation against the shipped import and merge policies outside the public directory: 888 records accepted, seven labels, 888 personal records preserved alongside 56 public demo records. Confirmed all original personal record fields were retained except the public-only sourceType, which is deliberately set to personal on import.
+- Checked all previous pack paths are reused, demo identifiers do not collide with previous lesson keys, no exact full definition or example matches between the two data collections, and the logo is unchanged. No private import file is packaged in the public archive.
+- Updated the optional Chromium smoke test with a synthetic private JSON import and reload. Browser launch failed because its executable was unavailable; actual browser assertions, real-device QA and a full legal/linguistic review remain pending.
+
+## 1.7.6 — Content-review candidate
+Executed on 2026-12-20:
+- All 35 Node policy tests, HTML ID and inline-JS syntax checks passed.
+- Compared every Public workbook row to the supplied Reviewed workbook and internal ID map; 266 selected rows and 609 withheld. Verified all seven fields of each selected row against its source, all 7 pack counts, manifest/embedded parity, and absence of workbooks, PDFs and private import payloads from the delivered package.
+- Validated actual bundled question eligibility using extracted JavaScript functions (not browser tests): both meaning languages and both flashcard directions have 266 eligible records; 27 NVV, 74 collocation (including NVV), 34 preposition gaps, 19 plurals, 106 articles and 6 entries linked to the existing verb bank in all three tenses. The separate practice examples remain available for other data-dependent games.
+- The previous markup and stylesheet are unchanged except the version label; storage keys, existing session/game settings and seven catalog lesson keys are unchanged. Only the candidate manifest loader and annotated-headword verb lookup differ in runtime logic.
+- The public release gate deliberately exits with a failure for the review-only manifest. Source/selection rights and earlier public history are still pending review.
+- Playwright launch attempted, but Chromium executable unavailable; no browser assertions executed. Real device, accessibility, Docker and full linguistic QA remain pending.
+
+## 1.7.7 — Public beta / workbook import handoff
+Executed on 2026-12-20:
+- Public release check passed: 37 Node policy tests, static HTML/JavaScript checks, seven original-demo packs (56 records) and exact embedded fallback parity, with the template hash allowlist and private-document exclusion.
+- Checked the actual five-row workbook with an Excel reader; the seven headers and all values survived export. Workbook typography and formula checks passed; the rendered sheet was inspected.
+- Executed the actual XLSX parser in Node with a lightweight XML DOM adapter, using the shipped sample workbook; all five records including Persian and English meanings imported correctly. This is not a real-browser test.
+- Validated the separate 266-row private library against the actual import/merge policies outside the public directory: seven distinct personal sets, 266 accepted records, six verb lookup fields retained, and all 56 original public rows kept. The private payload is deliberately excluded from the archive.
+- Confirmed the public library is byte-for-byte identical to 1.7.5 and UI markup/CSS identical to 1.7.6 except version. No changes to saved selection, review or game keys. Actual browser, device, accessibility and Docker QA remain pending; Chromium executable was unavailable in the preceding attempt.

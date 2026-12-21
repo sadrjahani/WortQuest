@@ -35,3 +35,7 @@ Before 1.8, the 1.7.5 public beta separates demo content from personal course im
 1.7.6 is a local content-review candidate with 266 provided entries. Verify the catalogue's remaining rights issues and review earlier published history before promoting it; public release remains blocked. Continue the product-polish track separately after the content gate.
 
 1.7.7 restores the independent starter catalogue for public use and documents personal vocabulary import with an example workbook. The 1.7.6 review candidate is kept local, not bundled. Continue 1.8 product improvements independently; previous public history review and browser/device testing remain separate tasks.
+
+1.8.0 adds collapsible thematic groups and whole-topic selection for existing library data, retaining the current public starter content and private import workflow. The next product step is to add new independently authored or permission-verified level/topic packs, using the existing label convention. Broader multi-level coverage, incremental loading and real-device QA are still pending.
+
+1.8.1 adds learner-facing workbook preparation and localized prompts as a small usability release. Independent topic expansion remains a separate content track; no new catalogue data is included.

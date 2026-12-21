@@ -42,6 +42,54 @@ def main():
             page.on('pageerror', lambda error: errors.append(str(error)))
             url = f'http://127.0.0.1:{server.server_port}/'
             page.goto(url)
+            # The bundled starter sets share one collapsed topic; selection is independent of disclosure.
+            page.locator('#navLibrary').click()
+            # Guide must remain optional and usable at a mobile viewport.
+            expect(page.locator('#importGuideTitle')).to_have_text('Create your own vocabulary file')
+            expect(page.locator('#importGuideBody')).to_be_hidden()
+            page.locator('#importGuideTitle').click()
+            expect(page.locator('#importGuideBody')).to_be_visible()
+            assert 'Deutsch Wort | Definition | Synonym' in page.locator('#importPrompt').input_value()
+            with page.expect_download() as template_download:
+                page.locator('#downloadVocabularyTemplate').click()
+            assert template_download.value.suggested_filename == 'WortQuest-Vocabulary-Template.xlsx'
+            assert Path(template_download.value.path()).read_bytes() == (ROOT/'examples/WortQuest-Vocabulary-Template.xlsx').read_bytes()
+            page.locator('#language').select_option('fa')
+            expect(page.locator('#importPrompt')).to_have_attribute('dir','rtl')
+            assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth + 1')
+            page.locator('#language').select_option('de')
+            expect(page.locator('#importGuideTitle')).to_have_text('Eigene Wortschatzdatei erstellen')
+            with page.expect_download() as prompt_download:
+                page.locator('#downloadImportPrompt').click()
+            assert prompt_download.value.suggested_filename == 'WortQuest-Excel-Prompt-de.txt'
+            page.locator('#language').select_option('en')
+            page.locator('#importGuideTitle').click()
+            expect(page.locator('#importGuideBody')).to_be_hidden()
+            topic = page.locator('#lessonList .lessonTopic')
+            expect(topic).to_have_count(1)
+            expect(topic.locator('.topicTitle')).to_have_text('B2 · An der Uni')
+            expect(topic.locator('.topicChildren')).to_be_hidden()
+            whole = topic.locator('.topicSelect input')
+            assert whole.evaluate('(el) => el.indeterminate')
+            whole.click()
+            expect(whole).to_be_checked()
+            expect(topic.locator('.topicMeta')).to_contain_text('56 / 56')
+            topic.locator('.topicToggle').click()
+            expect(topic.locator('.topicChildren')).to_be_visible()
+            expect(topic.locator('.lessonRow')).to_have_count(7)
+            topic.locator('.lessonRow input').first.uncheck()
+            assert whole.evaluate('(el) => el.indeterminate')
+            expect(topic.locator('.topicMeta')).to_contain_text('48 / 56')
+            expect(page.locator('#selection')).to_contain_text('48')
+            topic.locator('.topicToggle').click()
+            expect(topic.locator('.topicChildren')).to_be_hidden()
+            whole.click()
+            expect(whole).to_be_checked()
+            page.locator('#language').select_option('fa')
+            expect(topic.locator('.topicSelect')).to_contain_text('کل مبحث')
+            expect(page.locator('html')).to_have_attribute('dir','rtl')
+            page.locator('#theme').click()
+            assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth + 1')
             page.evaluate("""({words,lesson})=>{
                 localStorage.clear();
                 localStorage.setItem('wq_words', JSON.stringify(words));

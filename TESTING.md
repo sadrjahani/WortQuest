@@ -96,3 +96,16 @@ Executed on 2026-12-20:
 - Executed the actual XLSX parser in Node with a lightweight XML DOM adapter, using the shipped sample workbook; all five records including Persian and English meanings imported correctly. This is not a real-browser test.
 - Validated the separate 266-row private library against the actual import/merge policies outside the public directory: seven distinct personal sets, 266 accepted records, six verb lookup fields retained, and all 56 original public rows kept. The private payload is deliberately excluded from the archive.
 - Confirmed the public library is byte-for-byte identical to 1.7.5 and UI markup/CSS identical to 1.7.6 except version. No changes to saved selection, review or game keys. Actual browser, device, accessibility and Docker QA remain pending; Chromium executable was unavailable in the preceding attempt.
+
+## 1.8.0 — Thematic library groups
+Executed:
+- `python scripts/check.py --require-public`: 42 Node tests passed (including five new group-policy/renderer tests), static markup and JavaScript syntax, catalog parity (7 original-demo packs, 56 entries), publication gate and sample workbook allowlist.
+- Group tests use synthetic entries and a lightweight DOM adapter, covering source/level isolation, full/mixed/empty selection, unchanged leaf keys, collapsed disclosure, counts, and localized parent labels.
+- Chromium smoke test extended for whole-topic/individual selection, collapsed details, RTL and dark theme. Launch was attempted, but the Chromium executable was missing; browser assertions and real-device visual QA are pending. Full accessibility compliance and deployment are not verified.
+
+## 1.8.1 — Import guide
+Executed:
+- `python scripts/check.py --require-public`: all 48 Node tests passed, including six guide tests (localized prompt/header contract, exact embedded workbook bytes, language switching, download names/chooser delegation, successful and failed clipboard paths, and collapsed default markup). Static HTML/inline JS checks and public catalogue gate passed.
+- Verified the public catalogue files and starter workbook are byte-for-byte unchanged from 1.8.0. No new vocabulary or storage changes.
+- Extended browser smoke assertions for mobile guide disclosure, download bytes, prompt localization and width. Attempted Chromium launch; browser executable missing (exit 127), so browser assertions were not executed. Device/visual/accessibility QA remains pending.
+- Re-ran the public release gate after the contributor-guide update: all 48 tests and static/content checks passed; application code, template and public catalogue unchanged.

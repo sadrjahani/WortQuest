@@ -2,7 +2,7 @@
 
 WortQuest is a local-first German vocabulary learning game with flashcards, quizzes and grammar practice, designed for short, focused study sessions.
 
-**Version 1.7.7 — Public beta**
+**Version 1.8.1 — Public beta**
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-WortQuest-176B70?style=for-the-badge)](https://sadrjahani.github.io/WortQuest/)
 
@@ -12,9 +12,11 @@ WortQuest is a local-first German vocabulary learning game with flashcards, quiz
 2. Choose **Quick start** for ten flashcards, or open **Library** to choose a topic or add your own vocabulary.
 3. Choose **Flashcards** or **Practice**. Set your meaning language and number of words, then start.
 
-The built-in library contains 56 independently authored starter records across seven B2 university-themed sets. Additional practice examples are available for grammar activities. No account is needed.
+The built-in library contains 56 independently authored starter records grouped under **B2 · An der Uni**. Open the topic to select any of its seven subtopics, or tick **Select topic** to select all seven at once. A mixed checkbox means only some sections are selected. Additional practice examples are available for grammar activities. No account is needed.
 
 ## Add your own vocabulary
+
+Open **Library → Create your own vocabulary file** for the seven-column example, optional exercise fields, the downloadable Excel template, and a copyable AI prompt in English, German or Persian. The guide works in the standalone HTML without an internet connection. You can also use the [English prompt](docs/EXCEL_PROMPT.md) with your own notes, vocabulary lists or permitted book extracts. WortQuest imports Excel; it does not convert books or call an AI service.
 
 [Download the Excel template](examples/WortQuest-Vocabulary-Template.xlsx?raw=true) and replace the example rows with your own words. Keep the column headers in the first row and save the file as `.xlsx`.
 
@@ -28,7 +30,7 @@ The built-in library contains 56 independently authored starter records across s
 | English | English meaning |
 | Tag | Optional topic or level label |
 
-Only **Deutsch Wort** is required for importing a row. Include at least the meaning or context needed for useful flashcards; translation activities require a meaning in the selected language. Leave unavailable fields blank. You can use one worksheet per lesson. The application creates separate imported sets by worksheet; rename sets under My lessons if desired.
+Only **Deutsch Wort** is required for importing a row. Include at least the meaning or context needed for useful flashcards; translation activities require a meaning in the selected language. Leave unavailable fields blank. You can use one worksheet per lesson. The application creates separate imported sets by worksheet; rename sets under **My lessons** to group them. Use the label pattern `Level · Topic · Subtopic` (for example, `B2 · An der Uni · Kollokationen` and `B2 · An der Uni · Studium`). Named private JSON imports with this pattern group automatically. Ordinary labels still work as individual sets.
 
 Choose **Library → Add vocabulary file**, select the Excel file, confirm the preview and select the imported set under **My lessons**. Your file is processed in the browser. You do not need to publish it to GitHub.
 
@@ -45,7 +47,7 @@ Optional columns for advanced exercises:
 | Fehler | Ich warte für dich. |
 | Korrektur | Ich warte auf dich. |
 
-Use the vertical bar to separate the two parts of a construction or a preposition question and its answer. The games display only records with the required data. You can also use built-in practice examples.
+Use the vertical bar to separate the two parts of a construction or a preposition question and its answer. Tag is descriptive and does not automatically group worksheets. Verb conjugation uses the existing verb bank; headword annotations do not add new verbs. The games display only records with the required data. You can also use built-in practice examples.
 
 The same file chooser accepts WortQuest's `*.private-library.json` format for previously prepared personal sets. This is separate from progress backup/restore. Do not commit personal workbooks, private JSON, backups, textbook assets or course handouts.
 

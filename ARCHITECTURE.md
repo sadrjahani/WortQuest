@@ -28,3 +28,9 @@ The version 2 catalog can load a review-only manifest when all packs explicitly 
 
 ## 1.7.7 — Public catalogue and learner-owned inputs
 The public release contains independent original-demo data only. The project-authored template is a static example in examples/. The separate personal JSON format allows the optional curated verb lookup string; it remains a local-only import. Stable keys, preferences, scoring and review stores are unchanged.
+
+### Thematic library presentation
+`lessonGroups(entries, source)` creates a transient view model of either a single lesson or a topic containing leaf entries. Only explicit three-part level/topic/subtopic labels qualify; grouping is source-scoped. `topicSelection` derives state from the existing selected-key set; `setTopicSelection` updates leaf keys only. Disclosure state lives in memory and never changes the selected vocabulary. No persisted data or game contract changes.
+
+### Import help (1.8.1)
+A presentation-only guide describes the existing XLSX schema and optional fields. Its localized prompt strings and a byte-identical base64 copy of the allowlisted example workbook support download from standalone HTML as well as hosted pages. The guide reuses the current file input; it does not parse books, contact external AI providers, migrate storage or change import contracts. Clipboard failure selects text for manual copying.

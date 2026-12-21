@@ -41,3 +41,9 @@ The 266-row shortlist flows through existing JSON and offline fallback paths. Pu
 
 ## 1.7.7 — Import handoff
 An allowlisted project-authored example workbook illustrates the existing data contract, while private candidate data stays outside the public tree. The standalone fallback and manifest stay in sync; the release gate rejects candidate status.
+
+### Topic selection (1.8.0)
+Catalog or personal label → group by source + level + normalized topic → topic card with member lesson keys. The parent selection writes the same original lesson keys as individual selection. The existing session pool still filters by source and selected keys. Group names are presentation metadata, not record IDs; new data does not require changes to the game engine. The file-based public catalog and local personal-data storage remain separate.
+
+### Import assistance (1.8.1)
+Optional help → template download or prompt copy/download → learner prepares XLSX outside WortQuest → existing file chooser and local import pipeline. The app has no AI conversion service or external upload integration. No new persistence or runtime dependency.

@@ -107,3 +107,15 @@ Dark category colors; expanded local curated verb bank. No external dataset impo
 - Add an original five-row example workbook, document all seven core columns and optional exercise fields, and clarify local import and repository update instructions.
 - Permit the existing verbLemma lookup in private JSON imports; guard curated verb lookup against inherited object keys.
 - Retain the public content gate and allowlist only the specific example workbook.
+
+## 1.8.0 — Thematic library groups
+- Organize existing vocabulary sets into collapsible level/topic cards in the ready-made and personal libraries, with a separate whole-topic checkbox and mixed selection state.
+- Show selected and total sections/words; allow individual selection without closing the topic or rebuilding the page. Keep ordinary single-set labels and the practice library unchanged.
+- Derive groups from explicit `Level · Topic · Subtopic` labels, preserving stable leaf keys, selected lessons, local progress and public/private separation. No new vocabulary or dependencies.
+- Add grouping, selection and rendering regression checks; extend the optional mobile Chromium smoke test.
+
+## 1.8.1 — Vocabulary import guide
+- Add a collapsed, three-language guide beside the library import controls, with the seven-column Excel contract, a sample row, optional game fields, and import/grouping instructions.
+- Provide a copyable and downloadable localized AI prompt for learner-supplied material, including original examples, quality checks and personal-use boundaries.
+- Embed the existing allowlisted Excel template for offline downloads; no AI API, network upload, parser changes or new vocabulary. Preserve the prior import format and storage keys.
+- Expanded the contributor guide to capture current UI, pedagogical, import, thematic catalogue and release invariants.

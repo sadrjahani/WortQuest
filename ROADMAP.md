@@ -39,3 +39,7 @@ Before 1.8, the 1.7.5 public beta separates demo content from personal course im
 1.8.0 adds collapsible thematic groups and whole-topic selection for existing library data, retaining the current public starter content and private import workflow. The next product step is to add new independently authored or permission-verified level/topic packs, using the existing label convention. Broader multi-level coverage, incremental loading and real-device QA are still pending.
 
 1.8.1 adds learner-facing workbook preparation and localized prompts as a small usability release. Independent topic expansion remains a separate content track; no new catalogue data is included.
+
+1.8.2 expands the B2 catalogue with 189 friendship/social-contact records in five semantic subtopics. Additional themes and levels remain separate content releases; no platform migration is required.
+
+1.8.3 adds a stable display sequence for ready-made topics so subsequent topics can follow the planned study order without changing persisted selection.

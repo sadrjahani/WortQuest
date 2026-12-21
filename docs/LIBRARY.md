@@ -6,15 +6,33 @@ Version 1.7.7 uses the original-demo catalogue from 1.7.5: 56 independently comp
 
 The 1.7.6 editorial shortlist remains available as a separate user-local import: 266 records in seven sets, with fresh examples according to the accompanying internal review. That review did not establish redistribution permission. The candidate, full course workbooks, source materials and audits are not part of this package. Do not commit the personal import or copy from a third-party shared deck without verifying its redistribution permissions.
 
+## B2 · Freundschaft & soziale Kontakte (1.8.2)
+
+The user supplied a dedicated App workbook for this topic, following the independent-content master prompt (fresh definitions and examples, independent thematic ordering, no source passages or answer keys). Its SHA-256 digest is recorded in the five manifest entries; the original workbook is not distributed. The seven supplied fields are preserved, with blank synonyms retained. The fourth Tag segment retains the learning area, while the third segment determines the five selectable thematic packs. Explicit gap fields for the 14 noun–verb constructions and 26 collocations are derived by separating the final infinitive from the supplied phrase. No new verb forms or invented optional fields are added.
+
+| Subtopic | Records |
+|---|---:|
+| Freundschaft & Bekanntschaften | 36 |
+| Vertrauen & Persönlichkeit | 44 |
+| Beziehungen & Lebensphasen | 37 |
+| Konflikte & Kommunikation | 44 |
+| Soziale Netzwerke | 28 |
+| Total | 189 |
+
+The App workbook is designated for the independent catalogue by the preparation workflow and user request. This is a provenance record rather than an independent source-by-source or legal audit. Keep the separate personal workbook and reference materials out of the repository. If any item is later identified as copied protected content, remove or independently replace it. The seven existing university starter packs remain byte-for-byte unchanged.
+
 ## Import personal vocabulary
 
 Download the public Excel template from the README and save a personal copy outside the repository. Use Library → Add vocabulary file and confirm the preview. Each worksheet becomes an imported set. A compatible private-library JSON import can preserve topical set names and exercise metadata without publishing the source. It only replaces matching personal sets and leaves other local game/review history untouched.
 
 ## Release policy
 
-The current manifest marks only independently authored original-demo packs. Run `python scripts/check.py --require-public` and review `git status` before committing. The check confirms the explicit status, manifest/standalone parity, and exclusion of private workbooks, PDFs and private import payloads; it is not legal certification. The template is explicitly allowlisted by path and digest.
+The manifest uses the existing original-demo status for independent WortQuest content; new packs require documented provenance. Run `python scripts/check.py --require-public` and review `git status` before committing. The check confirms the explicit status, manifest/standalone parity, and exclusion of private workbooks, PDFs and private import payloads; it is not legal certification. The template is explicitly allowlisted by path and digest.
 
 The MIT software and original-demo license does not grant rights to external teaching materials or personal imports. Provide original or appropriately licensed content for future public packs, and record its provenance. Ordinary common vocabulary is distinct from protected source wording and compilations. Replacing the current tree does not erase previously published history or downstream copies. Review old public commits separately; do not rewrite shared history without a coordinated plan.
 
 ## In-app file preparation (1.8.1)
 The optional Library guide describes the seven columns and optional game fields, offers the existing starter workbook as an offline download, and provides localized prompts for preparing a personal workbook with an external tool. The prompt distinguishes independent wording and private study from publication permission. A Tag provides descriptive metadata; rename imported sets to the three-part topic pattern for grouping. There is no automatic AI conversion in WortQuest.
+
+### Topic display order (1.8.3)
+The manifest and bundled catalogue use a nonnegative integer topicOrder shared by all subtopic packs of a topic. It determines display order for the ready-made library only, independent of vocabulary array order, saved selection and initial selection. Friendship is first (1), university is ninth (9); assign the planned sequence to later topics. This number is internal metadata, not a lesson number in the learner-facing label.

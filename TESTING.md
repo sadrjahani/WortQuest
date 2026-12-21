@@ -109,3 +109,16 @@ Executed:
 - Verified the public catalogue files and starter workbook are byte-for-byte unchanged from 1.8.0. No new vocabulary or storage changes.
 - Extended browser smoke assertions for mobile guide disclosure, download bytes, prompt localization and width. Attempted Chromium launch; browser executable missing (exit 127), so browser assertions were not executed. Device/visual/accessibility QA remains pending.
 - Re-ran the public release gate after the contributor-guide update: all 48 tests and static/content checks passed; application code, template and public catalogue unchanged.
+
+## 1.8.2 — B2 friendship vocabulary
+Executed:
+- `python scripts/check.py --require-public`: 48 Node tests passed, static markup and JavaScript syntax, catalogue parity (12 packs, 245 records), provenance status and starter-workbook/private-file exclusion passed.
+- Validated the supplied App workbook directly: exact seven headers, 189 distinct headwords with both translations, 5 subtopics and 8 learning areas. Compared the seven supplied fields for every row to the new JSON packs; all matched (blank cells represented as empty strings). Confirmed 14 explicit noun–verb pairs and 26 explicit collocation pairs, and byte-for-byte preservation of every university starter pack.
+- Executed the existing grouping, selection and phrase eligibility functions in Node against the delivered catalogue: two topics, five friendship sections, 189 selected records, 189 eligible for either meaning language, 14 for noun–verb practice and 40 for collocation practice (includes NVV). These are data-integrity checks, not interactive browser tests.
+- Compared the HTML with 1.8.1: aside from data, the version label and topic-neutral Quick start fallback text, all code and markup were identical.
+- Extended optional browser smoke assertions for both topic cards, selection counts and collapse state. Attempted system Chromium launch; its actual executable was missing (exit 127), so no browser assertions executed. Real-device, accessibility and Docker checks are pending. Source-by-source linguistic and legal review is not claimed.
+
+## 1.8.3 — Topic display order
+- Executed the public release check: all 50 Node tests passed (including two new synthetic ordering and selection-preservation tests); markup, JavaScript syntax, catalogue metadata and offline parity, and private-file exclusion passed.
+- Evaluated the actual catalogue with the grouping policy: friendship is the first topic (189 entries), university second (56). All pack JSON files, the standalone vocabulary array and default-selection initialization are identical to 1.8.2.
+- Updated the browser smoke assertion for the first topic. Browser launch was still blocked by the missing Chromium executable; no browser assertions executed.

@@ -40,11 +40,16 @@ for pack in manifest['lessons']:
     assert all(w['l']==pack['lessonKey'] and w['sourceType']=='library' for w in data)
     assert re.fullmatch(r'[ABC][12]\+?',pack['level'])
     assert pack['title'].strip() and pack['rightsStatus']==expected_status and pack['provenance'].strip()
-    catalog.append({key:pack[key] for key in ('lessonKey','level','title')})
+    assert type(pack.get('topicOrder')) is int and 0 <= pack['topicOrder'] <= 2**53-1, 'Invalid topic display order'
+    catalog.append({key:pack[key] for key in ('lessonKey','level','title','topicOrder')})
     entries.extend(data)
 assert len({p['id'] for p in manifest['lessons']})==len(catalog)
 assert len({p['lessonKey'] for p in catalog})==len(catalog)
 assert len({(p['level'],p['title']) for p in catalog})==len(catalog)
+topic_ranks={}
+for pack in catalog:
+    topic=(pack['level'],pack['title'].split(' · ',1)[0].strip().casefold())
+    assert topic_ranks.setdefault(topic,pack['topicOrder'])==pack['topicOrder'], 'Inconsistent topic order within a group'
 assert embedded==catalog, 'Standalone catalog must match manifest'
 fallback=json.loads(re.search(r'^let readyWords=(\[.*?\]);',html,re.M)[1])
 assert fallback==entries, 'Standalone vocabulary must match library packs'

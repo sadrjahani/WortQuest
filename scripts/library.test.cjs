@@ -16,7 +16,7 @@ const entries=[
  {key:'plain',label:'Vocabulary 1',count:2},
  {key:'four',label:'B2 · New topic · Phrases · Advanced',count:5}
 ];
-const openLessonGroups=new Set();
+const openLessonGroups=new Set(),libraryCatalog=new Map();
 class El {
  constructor(tag){this.tag=tag;this.children=[];this.attrs={};this.dataset={};this.checked=false;this.indeterminate=false;this.hidden=false;this.textContent='';}
  append(...children){this.children.push(...children)}
@@ -88,4 +88,19 @@ test('source changes do not merge same-key vocabulary; localized controls remain
  assert.equal(run("$('selection').textContent"),'0 lessons · 0 words');
  run("source='library';lang='fa';libraryUI()");
  assert.equal(run("$('lessonList').children[0].children[0].children[1].children[1].textContent"),'کل مبحث');
+});
+
+test('catalogue order is stable, display-only and leaves personal order unchanged',()=>{
+ const result=plain(run("(()=>{const input=entries.map(e=>({...e,topicOrder:e.key==='four'?1:['one','two'].includes(e.key)?9:undefined}));const library=lessonGroups(input,'library');return {order:library.map(b=>b.title||b.entry.key),personal:lessonGroups(input,'personal').map(b=>b.title||b.entry.key),input:input.map(e=>e.key),leaves:library[1].entries.map(e=>e.key)}})()"));
+ assert.deepEqual(result.order,['B2 · New topic','B2 · Synthetic topic','B1+ · Synthetic topic','plain']);
+ assert.deepEqual(result.personal,['B2 · Synthetic topic','B1+ · Synthetic topic','plain','B2 · New topic']);
+ assert.deepEqual(result.input,['one','two','three','plain','four']);
+ assert.deepEqual(result.leaves,['one','two']);
+});
+test('renderer uses catalogue rank but preserves existing selection',()=>{
+ run("source='library';lang='en';selected=new Set(['two']);libraryCatalog.set('four',{topicOrder:1});libraryCatalog.set('one',{topicOrder:9});libraryCatalog.set('two',{topicOrder:9});libraryUI()");
+ assert.equal(run("$('lessonList').children[0].children[0].children[0].children[1].children[0].textContent"),'B2 · New topic');
+ assert.deepEqual(plain(run('persisted.wq_selected')),['two']);
+ assert.equal(run("$('lessonList').children[0].children[0].children[1].children[0].checked"),false);
+ assert.equal(run("$('lessonList').children[1].children[0].children[1].children[0].indeterminate"),true);
 });

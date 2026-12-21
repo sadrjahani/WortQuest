@@ -34,3 +34,6 @@ The public release contains independent original-demo data only. The project-aut
 
 ### Import help (1.8.1)
 A presentation-only guide describes the existing XLSX schema and optional fields. Its localized prompt strings and a byte-identical base64 copy of the allowlisted example workbook support download from standalone HTML as well as hosted pages. The guide reuses the current file input; it does not parse books, contact external AI providers, migrate storage or change import contracts. Clipboard failure selects text for manual copying.
+
+### Catalogue display order (1.8.3)
+Topic order is presentation-only metadata shared by a topic’s packs. The ready-made library stably sorts a copy of its entries before grouping; unknown ranks sort last. Personal/practice views, original word arrays, default selections and storage contracts are unchanged. Manifest/embedded metadata parity and consistent group ranks are checked at packaging time.

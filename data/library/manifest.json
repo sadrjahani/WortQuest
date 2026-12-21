@@ -9,7 +9,8 @@
       "level": "B2",
       "title": "An der Uni · Nomen-Verb-Verbindungen",
       "rightsStatus": "original-demo",
-      "provenance": "Independently composed WortQuest sample content; no textbook list used."
+      "provenance": "Independently composed WortQuest sample content; no textbook list used.",
+      "topicOrder": 9
     },
     {
       "id": "kollokationen",
@@ -19,7 +20,8 @@
       "level": "B2",
       "title": "An der Uni · Kollokationen",
       "rightsStatus": "original-demo",
-      "provenance": "Independently composed WortQuest sample content; no textbook list used."
+      "provenance": "Independently composed WortQuest sample content; no textbook list used.",
+      "topicOrder": 9
     },
     {
       "id": "lesen-1",
@@ -29,7 +31,8 @@
       "level": "B2",
       "title": "An der Uni · Lesewortschatz",
       "rightsStatus": "original-demo",
-      "provenance": "Independently composed WortQuest sample content; no textbook list used."
+      "provenance": "Independently composed WortQuest sample content; no textbook list used.",
+      "topicOrder": 9
     },
     {
       "id": "studium",
@@ -39,7 +42,8 @@
       "level": "B2",
       "title": "An der Uni · Studienalltag",
       "rightsStatus": "original-demo",
-      "provenance": "Independently composed WortQuest sample content; no textbook list used."
+      "provenance": "Independently composed WortQuest sample content; no textbook list used.",
+      "topicOrder": 9
     },
     {
       "id": "unterricht",
@@ -49,7 +53,8 @@
       "level": "B2",
       "title": "An der Uni · Kommunikation & Redemittel",
       "rightsStatus": "original-demo",
-      "provenance": "Independently composed WortQuest sample content; no textbook list used."
+      "provenance": "Independently composed WortQuest sample content; no textbook list used.",
+      "topicOrder": 9
     },
     {
       "id": "grundwortschatz",
@@ -59,7 +64,8 @@
       "level": "B2",
       "title": "An der Uni · Grundwortschatz",
       "rightsStatus": "original-demo",
-      "provenance": "Independently composed WortQuest sample content; no textbook list used."
+      "provenance": "Independently composed WortQuest sample content; no textbook list used.",
+      "topicOrder": 9
     },
     {
       "id": "erweitert",
@@ -69,7 +75,68 @@
       "level": "B2",
       "title": "An der Uni · Erweiterter Wortschatz",
       "rightsStatus": "original-demo",
-      "provenance": "Independently composed WortQuest sample content; no textbook list used."
+      "provenance": "Independently composed WortQuest sample content; no textbook list used.",
+      "topicOrder": 9
+    },
+    {
+      "id": "b2-freundschaft-bekanntschaften",
+      "path": "B2/freundschaft/bekanntschaften.json",
+      "count": 36,
+      "lessonKey": "b2-freundschaft-bekanntschaften",
+      "level": "B2",
+      "title": "Freundschaft & soziale Kontakte · Freundschaft & Bekanntschaften",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook, prepared for the independent thematic catalogue under the Lektion 01 master prompt; original-content designation relies on that preparation workflow, not on a legal or publisher audit.",
+      "sourceDigest": "sha256:a1fe4ae785799d2957c83584254a4267ffa390f55cad2d9c5fccac52b118cc62",
+      "topicOrder": 1
+    },
+    {
+      "id": "b2-freundschaft-vertrauen",
+      "path": "B2/freundschaft/vertrauen.json",
+      "count": 44,
+      "lessonKey": "b2-freundschaft-vertrauen",
+      "level": "B2",
+      "title": "Freundschaft & soziale Kontakte · Vertrauen & Persönlichkeit",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook, prepared for the independent thematic catalogue under the Lektion 01 master prompt; original-content designation relies on that preparation workflow, not on a legal or publisher audit.",
+      "sourceDigest": "sha256:a1fe4ae785799d2957c83584254a4267ffa390f55cad2d9c5fccac52b118cc62",
+      "topicOrder": 1
+    },
+    {
+      "id": "b2-freundschaft-lebensphasen",
+      "path": "B2/freundschaft/lebensphasen.json",
+      "count": 37,
+      "lessonKey": "b2-freundschaft-lebensphasen",
+      "level": "B2",
+      "title": "Freundschaft & soziale Kontakte · Beziehungen & Lebensphasen",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook, prepared for the independent thematic catalogue under the Lektion 01 master prompt; original-content designation relies on that preparation workflow, not on a legal or publisher audit.",
+      "sourceDigest": "sha256:a1fe4ae785799d2957c83584254a4267ffa390f55cad2d9c5fccac52b118cc62",
+      "topicOrder": 1
+    },
+    {
+      "id": "b2-freundschaft-kommunikation",
+      "path": "B2/freundschaft/kommunikation.json",
+      "count": 44,
+      "lessonKey": "b2-freundschaft-kommunikation",
+      "level": "B2",
+      "title": "Freundschaft & soziale Kontakte · Konflikte & Kommunikation",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook, prepared for the independent thematic catalogue under the Lektion 01 master prompt; original-content designation relies on that preparation workflow, not on a legal or publisher audit.",
+      "sourceDigest": "sha256:a1fe4ae785799d2957c83584254a4267ffa390f55cad2d9c5fccac52b118cc62",
+      "topicOrder": 1
+    },
+    {
+      "id": "b2-freundschaft-netzwerke",
+      "path": "B2/freundschaft/netzwerke.json",
+      "count": 28,
+      "lessonKey": "b2-freundschaft-netzwerke",
+      "level": "B2",
+      "title": "Freundschaft & soziale Kontakte · Soziale Netzwerke",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook, prepared for the independent thematic catalogue under the Lektion 01 master prompt; original-content designation relies on that preparation workflow, not on a legal or publisher audit.",
+      "sourceDigest": "sha256:a1fe4ae785799d2957c83584254a4267ffa390f55cad2d9c5fccac52b118cc62",
+      "topicOrder": 1
     }
   ]
 }

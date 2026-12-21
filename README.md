@@ -2,7 +2,7 @@
 
 WortQuest is a local-first German vocabulary learning game with flashcards, quizzes and grammar practice, designed for short, focused study sessions.
 
-**Version 1.8.1 — Public beta**
+**Version 1.8.3 — Public beta**
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-WortQuest-176B70?style=for-the-badge)](https://sadrjahani.github.io/WortQuest/)
 
@@ -12,7 +12,7 @@ WortQuest is a local-first German vocabulary learning game with flashcards, quiz
 2. Choose **Quick start** for ten flashcards, or open **Library** to choose a topic or add your own vocabulary.
 3. Choose **Flashcards** or **Practice**. Set your meaning language and number of words, then start.
 
-The built-in library contains 56 independently authored starter records grouped under **B2 · An der Uni**. Open the topic to select any of its seven subtopics, or tick **Select topic** to select all seven at once. A mixed checkbox means only some sections are selected. Additional practice examples are available for grammar activities. No account is needed.
+The built-in library contains 245 records across two B2 topics: **Freundschaft & soziale Kontakte** (189 records, five subtopics) and the existing **An der Uni** starter set (56 records, seven sections). Open a topic to select individual sections, or tick **Select topic** to select the full topic. A mixed checkbox means only some sections are selected. Additional practice examples are available for grammar activities. No account is needed.
 
 ## Add your own vocabulary
 
@@ -88,6 +88,6 @@ GitHub Pages: Settings → Pages → Deploy from a branch → main / root. Check
 
 Progress and imported vocabulary are stored locally in the browser. There is no account, backend or synchronization. Export a backup before moving browsers or devices. Speech synthesis depends on browser/OS voices; offline processing is not guaranteed.
 
-The [MIT license](LICENSE) covers the project code and independently authored starter content, including the example workbook. It does not license private imports or external teaching materials. The separate class-derived review candidate is not distributed in this package. See [content provenance](docs/LIBRARY.md) for the public/private content policy.
+The [MIT license](LICENSE) covers the project code and independently authored starter content, including the example workbook. The friendship pack was supplied for the independent WortQuest App catalogue; its provenance and review limits are documented in [the library guide](docs/LIBRARY.md). It does not license private imports or external teaching materials. The separate class-derived review candidate is not distributed in this package. See [content provenance](docs/LIBRARY.md) for the public/private content policy.
 
 The current tree replaces older bundled materials, but a normal Git update does not remove older commits, releases, copies or forks. Review the history separately if old content rights are unclear.

@@ -119,3 +119,14 @@ Dark category colors; expanded local curated verb bank. No external dataset impo
 - Provide a copyable and downloadable localized AI prompt for learner-supplied material, including original examples, quality checks and personal-use boundaries.
 - Embed the existing allowlisted Excel template for offline downloads; no AI API, network upload, parser changes or new vocabulary. Preserve the prior import format and storage keys.
 - Expanded the contributor guide to capture current UI, pedagogical, import, thematic catalogue and release invariants.
+
+
+## 1.8.2 — B2 friendship vocabulary
+- Add 189 supplied app-ready vocabulary records in five selectable friendship/social-contact packs, preserving both meaning languages and the pedagogical tags.
+- Enable 14 noun–verb and 26 collocation gap entries from the explicitly classified phrases; retain the existing game eligibility and verb bank.
+- Keep seven university starter packs and stable earlier keys, existing layout, local preferences, review and game progress; make Quick start's fallback label topic-neutral for the expanded catalogue.
+- Synchronize the hosted manifest and offline HTML, record the workbook provenance without distributing the source, and update documentation and smoke assertions.
+
+## 1.8.3 — Topic display order
+- Display B2 friendship/social contacts first, then the existing university topic. Store the order in catalogue metadata to maintain a coherent topic sequence as new themes arrive.
+- Preserve all vocabulary records, stable keys, prior/default selection, sessions and progress. Add display-order regression tests.

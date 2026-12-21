@@ -122,3 +122,9 @@ Executed:
 - Executed the public release check: all 50 Node tests passed (including two new synthetic ordering and selection-preservation tests); markup, JavaScript syntax, catalogue metadata and offline parity, and private-file exclusion passed.
 - Evaluated the actual catalogue with the grouping policy: friendship is the first topic (189 entries), university second (56). All pack JSON files, the standalone vocabulary array and default-selection initialization are identical to 1.8.2.
 - Updated the browser smoke assertion for the first topic. Browser launch was still blocked by the missing Chromium executable; no browser assertions executed.
+
+## 1.8.4 — B2 professional life vocabulary
+- Executed the public release check: all 50 Node tests passed; unique markup IDs, JavaScript syntax, catalogue metadata and offline parity (17 packs, 454 records), and workbook/private-file exclusion passed.
+- Compared all seven input fields for all 209 source rows against their JSON records (empty cells become empty strings). All records matched. Confirmed five semantic subtopics, two meaning languages, 21 explicit collocation entries, 19 explicit noun–verb entries, and all 12 prior packs byte-for-byte unchanged. Four repeated headwords have distinct workplace examples. Aside from data and version label, HTML is unchanged.
+- Executed the existing grouping/selection and phrase policies in Node against the delivered catalogue. Display order is friendship (189), professional life (209), university (56); selecting the professional topic includes all 209, each with both translations. The phrase policies expose 19 NVV and 40 collocation items (including NVV).
+- Updated optional browser smoke assertions for professional-life order, five leaf sections, mixed selection and counts. System Chromium launch failed because its executable was missing (exit 127); no real-browser assertions ran. Independent source/rights and full linguistic audits remain unverified.

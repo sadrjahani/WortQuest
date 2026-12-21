@@ -36,3 +36,18 @@ The optional Library guide describes the seven columns and optional game fields,
 
 ### Topic display order (1.8.3)
 The manifest and bundled catalogue use a nonnegative integer topicOrder shared by all subtopic packs of a topic. It determines display order for the ready-made library only, independent of vocabulary array order, saved selection and initial selection. Friendship is first (1), university is ninth (9); assign the planned sequence to later topics. This number is internal metadata, not a lesson number in the learner-facing label.
+
+### B2 · Beruf & Arbeitswelt (1.8.4)
+
+This pack uses the user-supplied App workbook for the independent lesson-02 preparation workflow. The workbook digest is recorded in each new manifest entry; the input workbook itself is not shipped. The seven input fields are retained (empty synonyms stay empty). The semantic subtopic determines the selectable leaf; the learning area is retained in Tag. The 21 supplied collocations and 19 noun–verb constructions include explicit gap fields derived by separating the final infinitive. Four headwords also occur in the friendship pack but have distinct workplace examples; both thematic contexts are retained. No new verb forms are invented.
+
+| Subtopic | Records |
+|---|---:|
+| Berufe & Aufgabenbereiche | 50 |
+| Arbeitsalltag & Büroorganisation | 40 |
+| Zusammenarbeit & berufliche Kommunikation | 48 |
+| Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | 39 |
+| Arbeitsverhältnis & Kündigung | 32 |
+| Total | 209 |
+
+The App-workbook designation and supplied independent-content preparation prompt are the recorded basis for the catalogue classification, not a source-by-source or legal audit. The original source documents and private study workbook stay outside the package. Topic rank 2 puts this topic after friendship and before the existing university starter set.

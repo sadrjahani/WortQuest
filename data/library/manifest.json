@@ -137,6 +137,66 @@
       "provenance": "User-provided WortQuest App workbook, prepared for the independent thematic catalogue under the Lektion 01 master prompt; original-content designation relies on that preparation workflow, not on a legal or publisher audit.",
       "sourceDigest": "sha256:a1fe4ae785799d2957c83584254a4267ffa390f55cad2d9c5fccac52b118cc62",
       "topicOrder": 1
+    },
+    {
+      "id": "b2-arbeitswelt-aufgabenbereiche",
+      "path": "B2/arbeitswelt/aufgabenbereiche.json",
+      "count": 50,
+      "lessonKey": "b2-arbeitswelt-aufgabenbereiche",
+      "level": "B2",
+      "title": "Beruf & Arbeitswelt · Berufe & Aufgabenbereiche",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 02 master prompt (original wording and independent topic organization requested); not an independent source or legal audit.",
+      "sourceDigest": "sha256:e7cacc334b76d2b9ccc66db204b8811c3b2fcd7175cf08a4d45b5787e438c917",
+      "topicOrder": 2
+    },
+    {
+      "id": "b2-arbeitswelt-bueroorganisation",
+      "path": "B2/arbeitswelt/bueroorganisation.json",
+      "count": 40,
+      "lessonKey": "b2-arbeitswelt-bueroorganisation",
+      "level": "B2",
+      "title": "Beruf & Arbeitswelt · Arbeitsalltag & Büroorganisation",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 02 master prompt (original wording and independent topic organization requested); not an independent source or legal audit.",
+      "sourceDigest": "sha256:e7cacc334b76d2b9ccc66db204b8811c3b2fcd7175cf08a4d45b5787e438c917",
+      "topicOrder": 2
+    },
+    {
+      "id": "b2-arbeitswelt-kommunikation",
+      "path": "B2/arbeitswelt/kommunikation.json",
+      "count": 48,
+      "lessonKey": "b2-arbeitswelt-kommunikation",
+      "level": "B2",
+      "title": "Beruf & Arbeitswelt · Zusammenarbeit & berufliche Kommunikation",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 02 master prompt (original wording and independent topic organization requested); not an independent source or legal audit.",
+      "sourceDigest": "sha256:e7cacc334b76d2b9ccc66db204b8811c3b2fcd7175cf08a4d45b5787e438c917",
+      "topicOrder": 2
+    },
+    {
+      "id": "b2-arbeitswelt-arbeitsbedingungen",
+      "path": "B2/arbeitswelt/arbeitsbedingungen.json",
+      "count": 39,
+      "lessonKey": "b2-arbeitswelt-arbeitsbedingungen",
+      "level": "B2",
+      "title": "Beruf & Arbeitswelt · Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 02 master prompt (original wording and independent topic organization requested); not an independent source or legal audit.",
+      "sourceDigest": "sha256:e7cacc334b76d2b9ccc66db204b8811c3b2fcd7175cf08a4d45b5787e438c917",
+      "topicOrder": 2
+    },
+    {
+      "id": "b2-arbeitswelt-arbeitsverhaeltnis",
+      "path": "B2/arbeitswelt/arbeitsverhaeltnis.json",
+      "count": 32,
+      "lessonKey": "b2-arbeitswelt-arbeitsverhaeltnis",
+      "level": "B2",
+      "title": "Beruf & Arbeitswelt · Arbeitsverhältnis & Kündigung",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 02 master prompt (original wording and independent topic organization requested); not an independent source or legal audit.",
+      "sourceDigest": "sha256:e7cacc334b76d2b9ccc66db204b8811c3b2fcd7175cf08a4d45b5787e438c917",
+      "topicOrder": 2
     }
   ]
 }

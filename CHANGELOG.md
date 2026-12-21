@@ -130,3 +130,8 @@ Dark category colors; expanded local curated verb bank. No external dataset impo
 ## 1.8.3 — Topic display order
 - Display B2 friendship/social contacts first, then the existing university topic. Store the order in catalogue metadata to maintain a coherent topic sequence as new themes arrive.
 - Preserve all vocabulary records, stable keys, prior/default selection, sessions and progress. Add display-order regression tests.
+
+## 1.8.4 — B2 professional life vocabulary
+- Add 209 supplied App-workbook records in five professional-life subtopics (21 explicit collocation entries and 19 noun–verb entries).
+- Display Beruf & Arbeitswelt after the friendship topic and before university, using the existing topicOrder metadata.
+- Synchronize manifest and offline vocabulary, preserve all prior packs and game behavior, record provenance, and expand catalogue smoke assertions.

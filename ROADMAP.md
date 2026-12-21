@@ -43,3 +43,5 @@ Before 1.8, the 1.7.5 public beta separates demo content from personal course im
 1.8.2 expands the B2 catalogue with 189 friendship/social-contact records in five semantic subtopics. Additional themes and levels remain separate content releases; no platform migration is required.
 
 1.8.3 adds a stable display sequence for ready-made topics so subsequent topics can follow the planned study order without changing persisted selection.
+
+1.8.4 expands the independent B2 catalogue with professional life (209 records, five subtopics), positioned second in the planned topic sequence.

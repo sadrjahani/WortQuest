@@ -45,3 +45,5 @@ Before 1.8, the 1.7.5 public beta separates demo content from personal course im
 1.8.3 adds a stable display sequence for ready-made topics so subsequent topics can follow the planned study order without changing persisted selection.
 
 1.8.4 expands the independent B2 catalogue with professional life (209 records, five subtopics), positioned second in the planned topic sequence.
+
+1.8.5 adds two independent B2 themes, media and communication and education and career orientation (307 records in ten subtopics), third and fourth in the sequence.

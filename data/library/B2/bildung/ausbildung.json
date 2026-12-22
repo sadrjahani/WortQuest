@@ -1,0 +1,170 @@
+[
+  {
+    "w": "die duale Ausbildung, duale Ausbildungen",
+    "def": "Berufsausbildung im Betrieb und an der Berufsschule",
+    "syn": "",
+    "ex": "In ihrer dualen Ausbildung lernt Pia auch im Labor.",
+    "fa": "آموزش حرفه‌ای دوگانه",
+    "en": "dual vocational training",
+    "tag": "B2 | Bildung & Berufsorientierung | Ausbildung & berufliche Qualifizierung | Grundwortschatz",
+    "l": "b2-bildung-ausbildung",
+    "sourceType": "library"
+  },
+  {
+    "w": "die Berufsschule, Berufsschulen",
+    "def": "Schule für den Unterricht während einer Berufsausbildung",
+    "syn": "",
+    "ex": "In der Berufsschule berechnen wir Materialkosten.",
+    "fa": "مدرسهٔ حرفه‌ای",
+    "en": "vocational school",
+    "tag": "B2 | Bildung & Berufsorientierung | Ausbildung & berufliche Qualifizierung | Grundwortschatz",
+    "l": "b2-bildung-ausbildung",
+    "sourceType": "library"
+  },
+  {
+    "w": "die Weiterbildung, Weiterbildungen",
+    "def": "Kurs oder Maßnahme zum Ausbau vorhandener Kenntnisse",
+    "syn": "",
+    "ex": "Nach drei Berufsjahren begann ich eine Weiterbildung.",
+    "fa": "آموزش تکمیلی",
+    "en": "further training",
+    "tag": "B2 | Bildung & Berufsorientierung | Ausbildung & berufliche Qualifizierung | Grundwortschatz",
+    "l": "b2-bildung-ausbildung",
+    "sourceType": "library"
+  },
+  {
+    "w": "die Ausbildungsvergütung, Ausbildungsvergütungen",
+    "def": "Geld, das Auszubildende für ihre Ausbildung im Betrieb erhalten",
+    "syn": "",
+    "ex": "Reicht die Ausbildungsvergütung für ein Zimmer?",
+    "fa": "دستمزد دورهٔ آموزش حرفه‌ای",
+    "en": "apprentice pay",
+    "tag": "B2 | Bildung & Berufsorientierung | Ausbildung & berufliche Qualifizierung | Grundwortschatz",
+    "l": "b2-bildung-ausbildung",
+    "sourceType": "library"
+  },
+  {
+    "w": "zu + Dat. berechtigt sein",
+    "def": "das Recht haben, etwas zu tun",
+    "syn": "",
+    "ex": "Wer ist zur Teilnahme am Kurs berechtigt?",
+    "fa": "حق داشتن، مجاز بودن",
+    "en": "to be entitled",
+    "tag": "B2 | Bildung & Berufsorientierung | Ausbildung & berufliche Qualifizierung | Erweiterter Wortschatz",
+    "l": "b2-bildung-ausbildung",
+    "sourceType": "library"
+  },
+  {
+    "w": "der Ausbildungsbetrieb, Ausbildungsbetriebe",
+    "def": "Unternehmen, das praktische Berufsausbildung anbietet",
+    "syn": "",
+    "ex": "Mein Ausbildungsbetrieb übernimmt die Fahrtkosten.",
+    "fa": "بنگاه ارائه‌دهندهٔ آموزش عملی",
+    "en": "training company",
+    "tag": "B2 | Bildung & Berufsorientierung | Ausbildung & berufliche Qualifizierung | Wortfamilien",
+    "l": "b2-bildung-ausbildung",
+    "sourceType": "library"
+  },
+  {
+    "w": "der Auszubildende / die Auszubildende, die Auszubildenden",
+    "def": "Person, die einen Beruf in einer Ausbildung erlernt",
+    "syn": "der Azubi / die Azubine",
+    "ex": "Die Auszubildenden wechseln jeden Monat die Abteilung.",
+    "fa": "کارآموز دورهٔ حرفه‌ای",
+    "en": "apprentice",
+    "tag": "B2 | Bildung & Berufsorientierung | Ausbildung & berufliche Qualifizierung | Wortfamilien",
+    "l": "b2-bildung-ausbildung",
+    "sourceType": "library"
+  },
+  {
+    "w": "der Ausbilder, Ausbilder / die Ausbilderin, Ausbilderinnen",
+    "def": "Person, die anderen einen Beruf praktisch vermittelt",
+    "syn": "",
+    "ex": "Meine Ausbilderin zeigt mir die neue Maschine.",
+    "fa": "مربی آموزش حرفه‌ای",
+    "en": "vocational trainer",
+    "tag": "B2 | Bildung & Berufsorientierung | Ausbildung & berufliche Qualifizierung | Wortfamilien",
+    "l": "b2-bildung-ausbildung",
+    "sourceType": "library"
+  },
+  {
+    "w": "jdn. zu + Dat. ausbilden",
+    "def": "jemandem die Fähigkeiten für einen Beruf vermitteln",
+    "syn": "",
+    "ex": "Die Klinik bildet Sam zur Pflegefachkraft aus.",
+    "fa": "کسی را برای حرفه‌ای آموزش دادن",
+    "en": "train someone as",
+    "tag": "B2 | Bildung & Berufsorientierung | Ausbildung & berufliche Qualifizierung | Wortfamilien",
+    "l": "b2-bildung-ausbildung",
+    "sourceType": "library"
+  },
+  {
+    "w": "Kenntnisse anwenden",
+    "def": "das Gelernte praktisch nutzen",
+    "syn": "Kenntnisse einsetzen",
+    "ex": "Im Labor konnte ich meine Kenntnisse in Chemie anwenden.",
+    "fa": "به کار بستن دانش",
+    "en": "to apply knowledge",
+    "tag": "B2 | Bildung & Berufsorientierung | Ausbildung & berufliche Qualifizierung | Kollokationen",
+    "l": "b2-bildung-ausbildung",
+    "sourceType": "library",
+    "coll": "Kenntnisse|anwenden"
+  },
+  {
+    "w": "Wissen erwerben",
+    "def": "durch Lernen neue Inhalte verstehen und behalten",
+    "syn": "sich Wissen aneignen",
+    "ex": "Im Kurs erwarb ich Wissen über Holzarten.",
+    "fa": "دانش کسب کردن",
+    "en": "acquire knowledge",
+    "tag": "B2 | Bildung & Berufsorientierung | Ausbildung & berufliche Qualifizierung | Kollokationen",
+    "l": "b2-bildung-ausbildung",
+    "sourceType": "library",
+    "coll": "Wissen|erwerben"
+  },
+  {
+    "w": "eine Ausbildung absolvieren",
+    "def": "eine Berufsausbildung vollständig durchlaufen",
+    "syn": "",
+    "ex": "Ali hat in Bonn eine Ausbildung zum Koch absolviert.",
+    "fa": "دورهٔ حرفه‌ای را گذراندن",
+    "en": "complete vocational training",
+    "tag": "B2 | Bildung & Berufsorientierung | Ausbildung & berufliche Qualifizierung | Kollokationen",
+    "l": "b2-bildung-ausbildung",
+    "sourceType": "library",
+    "coll": "eine Ausbildung|absolvieren"
+  },
+  {
+    "w": "vergleichsweise",
+    "def": "im Vergleich zu anderen Fällen",
+    "syn": "verhältnismäßig",
+    "ex": "Die Fahrt zur Berufsschule ist vergleichsweise kurz.",
+    "fa": "به‌طور نسبی، نسبتاً",
+    "en": "comparatively/relatively",
+    "tag": "B2 | Bildung & Berufsorientierung | Ausbildung & berufliche Qualifizierung | Wortbildung",
+    "l": "b2-bildung-ausbildung",
+    "sourceType": "library"
+  },
+  {
+    "w": "während + Nebensatz",
+    "def": "verbindet zeitlich parallele Vorgänge",
+    "syn": "",
+    "ex": "Während ich das Gerät prüfte, notierte Ben die Werte.",
+    "fa": "در حالی که",
+    "en": "while",
+    "tag": "B2 | Bildung & Berufsorientierung | Ausbildung & berufliche Qualifizierung | Grammatik im Kontext",
+    "l": "b2-bildung-ausbildung",
+    "sourceType": "library"
+  },
+  {
+    "w": "bevor + Nebensatz",
+    "def": "zeigt, welche Handlung später folgt",
+    "syn": "ehe",
+    "ex": "Bevor ich die Maschine starte, prüfe ich den Schutzschalter.",
+    "fa": "پیش از اینکه",
+    "en": "before",
+    "tag": "B2 | Bildung & Berufsorientierung | Ausbildung & berufliche Qualifizierung | Grammatik im Kontext",
+    "l": "b2-bildung-ausbildung",
+    "sourceType": "library"
+  }
+]

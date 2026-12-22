@@ -197,6 +197,126 @@
       "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 02 master prompt (original wording and independent topic organization requested); not an independent source or legal audit.",
       "sourceDigest": "sha256:e7cacc334b76d2b9ccc66db204b8811c3b2fcd7175cf08a4d45b5787e438c917",
       "topicOrder": 2
+    },
+    {
+      "id": "b2-medien-mediennutzung",
+      "path": "B2/medien/mediennutzung.json",
+      "count": 33,
+      "lessonKey": "b2-medien-mediennutzung",
+      "level": "B2",
+      "title": "Medien & Kommunikation · Digitale Medien & Mediennutzung",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 03 master prompt (original wording and independent topic organization requested); not an independent source or legal audit.",
+      "sourceDigest": "sha256:e1c900709e6ca87ca9b5d5a1c0980e1dc1c029c71e429c695cb9789eb3c795c4",
+      "topicOrder": 3
+    },
+    {
+      "id": "b2-medien-nachrichten",
+      "path": "B2/medien/nachrichten.json",
+      "count": 44,
+      "lessonKey": "b2-medien-nachrichten",
+      "level": "B2",
+      "title": "Medien & Kommunikation · Nachrichten & Informationsquellen",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 03 master prompt (original wording and independent topic organization requested); not an independent source or legal audit.",
+      "sourceDigest": "sha256:e1c900709e6ca87ca9b5d5a1c0980e1dc1c029c71e429c695cb9789eb3c795c4",
+      "topicOrder": 3
+    },
+    {
+      "id": "b2-medien-lesen",
+      "path": "B2/medien/lesen.json",
+      "count": 41,
+      "lessonKey": "b2-medien-lesen",
+      "level": "B2",
+      "title": "Medien & Kommunikation · Bücher & Lesegewohnheiten",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 03 master prompt (original wording and independent topic organization requested); not an independent source or legal audit.",
+      "sourceDigest": "sha256:e1c900709e6ca87ca9b5d5a1c0980e1dc1c029c71e429c695cb9789eb3c795c4",
+      "topicOrder": 3
+    },
+    {
+      "id": "b2-medien-unterhaltung",
+      "path": "B2/medien/unterhaltung.json",
+      "count": 47,
+      "lessonKey": "b2-medien-unterhaltung",
+      "level": "B2",
+      "title": "Medien & Kommunikation · Film, Fernsehen & Unterhaltung",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 03 master prompt (original wording and independent topic organization requested); not an independent source or legal audit.",
+      "sourceDigest": "sha256:e1c900709e6ca87ca9b5d5a1c0980e1dc1c029c71e429c695cb9789eb3c795c4",
+      "topicOrder": 3
+    },
+    {
+      "id": "b2-medien-medienkompetenz",
+      "path": "B2/medien/medienkompetenz.json",
+      "count": 47,
+      "lessonKey": "b2-medien-medienkompetenz",
+      "level": "B2",
+      "title": "Medien & Kommunikation · Digitale Kommunikation & Medienkompetenz",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 03 master prompt (original wording and independent topic organization requested); not an independent source or legal audit.",
+      "sourceDigest": "sha256:e1c900709e6ca87ca9b5d5a1c0980e1dc1c029c71e429c695cb9789eb3c795c4",
+      "topicOrder": 3
+    },
+    {
+      "id": "b2-bildung-zukunftsplaene",
+      "path": "B2/bildung/zukunftsplaene.json",
+      "count": 19,
+      "lessonKey": "b2-bildung-zukunftsplaene",
+      "level": "B2",
+      "title": "Bildung & Berufsorientierung · Schulabschluss & Zukunftspläne",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 04 master prompt (original wording and independent topic organization requested); not an independent source or legal audit.",
+      "sourceDigest": "sha256:2e8ad7e5b1e0a883bfd1645f12f92cc97215cdcca3d7dc4bd5b368d75a43bfef",
+      "topicOrder": 4
+    },
+    {
+      "id": "b2-bildung-ausbildung",
+      "path": "B2/bildung/ausbildung.json",
+      "count": 15,
+      "lessonKey": "b2-bildung-ausbildung",
+      "level": "B2",
+      "title": "Bildung & Berufsorientierung · Ausbildung & berufliche Qualifizierung",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 04 master prompt (original wording and independent topic organization requested); not an independent source or legal audit.",
+      "sourceDigest": "sha256:2e8ad7e5b1e0a883bfd1645f12f92cc97215cdcca3d7dc4bd5b368d75a43bfef",
+      "topicOrder": 4
+    },
+    {
+      "id": "b2-bildung-berufswahl",
+      "path": "B2/bildung/berufswahl.json",
+      "count": 23,
+      "lessonKey": "b2-bildung-berufswahl",
+      "level": "B2",
+      "title": "Bildung & Berufsorientierung · Berufswahl & Einstieg ins Berufsleben",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 04 master prompt (original wording and independent topic organization requested); not an independent source or legal audit.",
+      "sourceDigest": "sha256:2e8ad7e5b1e0a883bfd1645f12f92cc97215cdcca3d7dc4bd5b368d75a43bfef",
+      "topicOrder": 4
+    },
+    {
+      "id": "b2-bildung-auslandserfahrungen",
+      "path": "B2/bildung/auslandserfahrungen.json",
+      "count": 21,
+      "lessonKey": "b2-bildung-auslandserfahrungen",
+      "level": "B2",
+      "title": "Bildung & Berufsorientierung · Auslandserfahrungen & Reisen",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 04 master prompt (original wording and independent topic organization requested); not an independent source or legal audit.",
+      "sourceDigest": "sha256:2e8ad7e5b1e0a883bfd1645f12f92cc97215cdcca3d7dc4bd5b368d75a43bfef",
+      "topicOrder": 4
+    },
+    {
+      "id": "b2-bildung-persoenliche-entwicklung",
+      "path": "B2/bildung/persoenliche-entwicklung.json",
+      "count": 17,
+      "lessonKey": "b2-bildung-persoenliche-entwicklung",
+      "level": "B2",
+      "title": "Bildung & Berufsorientierung · Freiwilligenarbeit & persönliche Entwicklung",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 04 master prompt (original wording and independent topic organization requested); not an independent source or legal audit.",
+      "sourceDigest": "sha256:2e8ad7e5b1e0a883bfd1645f12f92cc97215cdcca3d7dc4bd5b368d75a43bfef",
+      "topicOrder": 4
     }
   ]
 }

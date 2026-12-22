@@ -135,3 +135,8 @@ Dark category colors; expanded local curated verb bank. No external dataset impo
 - Add 209 supplied App-workbook records in five professional-life subtopics (21 explicit collocation entries and 19 noun–verb entries).
 - Display Beruf & Arbeitswelt after the friendship topic and before university, using the existing topicOrder metadata.
 - Synchronize manifest and offline vocabulary, preserve all prior packs and game behavior, record provenance, and expand catalogue smoke assertions.
+
+## 1.8.5 — B2 media and education vocabulary
+- Add 307 supplied App-workbook records: media and communication (212) plus education and career orientation (95), each in five selectable subtopics.
+- Add 62 explicit phrase gap fields from the supplied collocations and noun–verb constructions; retain one sense-annotated reflexive verb without a gap field.
+- Position the two topics after professional life and before university. Preserve all prior packs, keys, progress, settings and game behavior. Update release documentation and browser smoke assertions.

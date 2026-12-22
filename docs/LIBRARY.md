@@ -51,3 +51,24 @@ This pack uses the user-supplied App workbook for the independent lesson-02 prep
 | Total | 209 |
 
 The App-workbook designation and supplied independent-content preparation prompt are the recorded basis for the catalogue classification, not a source-by-source or legal audit. The original source documents and private study workbook stay outside the package. Topic rank 2 puts this topic after friendship and before the existing university starter set.
+
+### B2 · Medien & Kommunikation and Bildung & Berufsorientierung (1.8.5)
+
+The two user-supplied App workbooks are designated for the independent lesson-03 and lesson-04 preparation workflows. Each new manifest entry includes its workbook SHA-256 digest. The source workbooks are not shipped. Exact seven-column values and the learning-area tags are preserved; empty synonyms remain empty. The explicit gap fields are based on the supplied classification and final-infinitive split: 24 collocations and 19 noun–verb connections for media, 13 collocations and 6 noun–verb connections for education. One sense-annotated reflexive verb (sich erfüllen (Wunsch)) is retained without an explicit phrase gap. Eleven headwords shared with preceding topics have different examples; the thematic contexts are retained.
+
+| Topic / subtopic | Records |
+|---|---:|
+| Medien & Kommunikation | 212 |
+| Digitale Medien & Mediennutzung | 33 |
+| Nachrichten & Informationsquellen | 44 |
+| Bücher & Lesegewohnheiten | 41 |
+| Film, Fernsehen & Unterhaltung | 47 |
+| Digitale Kommunikation & Medienkompetenz | 47 |
+| Bildung & Berufsorientierung | 95 |
+| Schulabschluss & Zukunftspläne | 19 |
+| Ausbildung & berufliche Qualifizierung | 15 |
+| Berufswahl & Einstieg ins Berufsleben | 23 |
+| Auslandserfahrungen & Reisen | 21 |
+| Freiwilligenarbeit & persönliche Entwicklung | 17 |
+
+The App designations and independent-content preparation prompts are the basis of the provenance classification, not independent source-by-source or legal clearance. No private workbook or source documents are distributed. Topic ranks 3 and 4 preserve the planned study order.

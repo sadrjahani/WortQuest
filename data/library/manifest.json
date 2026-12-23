@@ -437,6 +437,126 @@
       "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 06 preparation workflow; not an independent source or legal audit.",
       "sourceDigest": "sha256:f38c8391d143eaf4d624b85018328b43ccce031fcd75780d98ce0cff62350b01",
       "topicOrder": 6
+    },
+    {
+      "id": "b2-partnerschaft-familie-partnerschaft-beziehungsformen",
+      "path": "B2/partnerschaft-familie/partnerschaft-beziehungsformen.json",
+      "count": 27,
+      "lessonKey": "b2-partnerschaft-familie-partnerschaft-beziehungsformen",
+      "level": "B2",
+      "title": "Partnerschaft & Familie · Partnerschaft & Beziehungsformen",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 07 preparation workflow; not an independent source or legal audit.",
+      "sourceDigest": "sha256:bbdd17c5964f6daf4d1448593ac6f1640656683019769c90b01070dbd1f209e2",
+      "topicOrder": 7
+    },
+    {
+      "id": "b2-partnerschaft-familie-familie-familienmodelle",
+      "path": "B2/partnerschaft-familie/familie-familienmodelle.json",
+      "count": 26,
+      "lessonKey": "b2-partnerschaft-familie-familie-familienmodelle",
+      "level": "B2",
+      "title": "Partnerschaft & Familie · Familie & Familienmodelle",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 07 preparation workflow; not an independent source or legal audit.",
+      "sourceDigest": "sha256:bbdd17c5964f6daf4d1448593ac6f1640656683019769c90b01070dbd1f209e2",
+      "topicOrder": 7
+    },
+    {
+      "id": "b2-partnerschaft-familie-zusammenleben-alltag",
+      "path": "B2/partnerschaft-familie/zusammenleben-alltag.json",
+      "count": 17,
+      "lessonKey": "b2-partnerschaft-familie-zusammenleben-alltag",
+      "level": "B2",
+      "title": "Partnerschaft & Familie · Zusammenleben & Alltagsorganisation",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 07 preparation workflow; not an independent source or legal audit.",
+      "sourceDigest": "sha256:bbdd17c5964f6daf4d1448593ac6f1640656683019769c90b01070dbd1f209e2",
+      "topicOrder": 7
+    },
+    {
+      "id": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
+      "path": "B2/partnerschaft-familie/gefuehle-beduerfnisse-konflikte.json",
+      "count": 32,
+      "lessonKey": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
+      "level": "B2",
+      "title": "Partnerschaft & Familie · Gefühle, Bedürfnisse & Konfliktlösung",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 07 preparation workflow; not an independent source or legal audit.",
+      "sourceDigest": "sha256:bbdd17c5964f6daf4d1448593ac6f1640656683019769c90b01070dbd1f209e2",
+      "topicOrder": 7
+    },
+    {
+      "id": "b2-partnerschaft-familie-fernbeziehungen-interkulturelle-familien",
+      "path": "B2/partnerschaft-familie/fernbeziehungen-interkulturelle-familien.json",
+      "count": 25,
+      "lessonKey": "b2-partnerschaft-familie-fernbeziehungen-interkulturelle-familien",
+      "level": "B2",
+      "title": "Partnerschaft & Familie · Fernbeziehungen & interkulturelle Familien",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 07 preparation workflow; not an independent source or legal audit.",
+      "sourceDigest": "sha256:bbdd17c5964f6daf4d1448593ac6f1640656683019769c90b01070dbd1f209e2",
+      "topicOrder": 7
+    },
+    {
+      "id": "b2-ernaehrung-lebensstil-lebensmittel-essgewohnheiten",
+      "path": "B2/ernaehrung-lebensstil/lebensmittel-essgewohnheiten.json",
+      "count": 23,
+      "lessonKey": "b2-ernaehrung-lebensstil-lebensmittel-essgewohnheiten",
+      "level": "B2",
+      "title": "Ernährung & Lebensstil · Lebensmittel & Essgewohnheiten",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 08 preparation workflow; not an independent source or legal audit.",
+      "sourceDigest": "sha256:ca0098eca6e5e6fee42f875b774a261e2809ca43300d481dc8109faa7e64bd93",
+      "topicOrder": 8
+    },
+    {
+      "id": "b2-ernaehrung-lebensstil-ernaehrungsformen",
+      "path": "B2/ernaehrung-lebensstil/ernaehrungsformen.json",
+      "count": 29,
+      "lessonKey": "b2-ernaehrung-lebensstil-ernaehrungsformen",
+      "level": "B2",
+      "title": "Ernährung & Lebensstil · Ernährungsformen & ausgewogene Ernährung",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 08 preparation workflow; not an independent source or legal audit.",
+      "sourceDigest": "sha256:ca0098eca6e5e6fee42f875b774a261e2809ca43300d481dc8109faa7e64bd93",
+      "topicOrder": 8
+    },
+    {
+      "id": "b2-ernaehrung-lebensstil-lebensmittelproduktion-herkunft",
+      "path": "B2/ernaehrung-lebensstil/lebensmittelproduktion-herkunft.json",
+      "count": 22,
+      "lessonKey": "b2-ernaehrung-lebensstil-lebensmittelproduktion-herkunft",
+      "level": "B2",
+      "title": "Ernährung & Lebensstil · Lebensmittelproduktion & Herkunft",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 08 preparation workflow; not an independent source or legal audit.",
+      "sourceDigest": "sha256:ca0098eca6e5e6fee42f875b774a261e2809ca43300d481dc8109faa7e64bd93",
+      "topicOrder": 8
+    },
+    {
+      "id": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
+      "path": "B2/ernaehrung-lebensstil/konsumverhalten-werbung.json",
+      "count": 35,
+      "lessonKey": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
+      "level": "B2",
+      "title": "Ernährung & Lebensstil · Konsumverhalten & Lebensmittelwerbung",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 08 preparation workflow; not an independent source or legal audit.",
+      "sourceDigest": "sha256:ca0098eca6e5e6fee42f875b774a261e2809ca43300d481dc8109faa7e64bd93",
+      "topicOrder": 8
+    },
+    {
+      "id": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
+      "path": "B2/ernaehrung-lebensstil/nachhaltigkeit-lebensmittelverschwendung.json",
+      "count": 35,
+      "lessonKey": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
+      "level": "B2",
+      "title": "Ernährung & Lebensstil · Nachhaltigkeit & Lebensmittelverschwendung",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 08 preparation workflow; not an independent source or legal audit.",
+      "sourceDigest": "sha256:ca0098eca6e5e6fee42f875b774a261e2809ca43300d481dc8109faa7e64bd93",
+      "topicOrder": 8
     }
   ]
 }

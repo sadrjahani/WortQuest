@@ -2,7 +2,7 @@
 
 WortQuest is a local-first German vocabulary learning game with flashcards, quizzes and grammar practice, designed for short, focused study sessions.
 
-**Version 1.8.6 — Public beta**
+**Version 1.8.7 — Public beta**
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-WortQuest-176B70?style=for-the-badge)](https://sadrjahani.github.io/WortQuest/)
 
@@ -12,7 +12,7 @@ WortQuest is a local-first German vocabulary learning game with flashcards, quiz
 2. Choose **Quick start** for ten flashcards, or open **Library** to choose a topic or add your own vocabulary.
 3. Choose **Flashcards** or **Practice**. Set your meaning language and number of words, then start.
 
-The built-in library contains 999 records across seven B2 topics: **Freundschaft & soziale Kontakte** (189 records), **Beruf & Arbeitswelt** (209), **Medien & Kommunikation** (212), **Bildung & Berufsorientierung** (95), **Körperbewusstsein & Wohlbefinden** (113), **Stadtleben & Mobilität** (125), and the existing **An der Uni** starter set (56). Open a topic to select individual sections, or tick **Select topic** to select the full topic. A mixed checkbox means only some sections are selected. Additional practice examples are available for grammar activities. No account is needed.
+The built-in library contains 1,270 records across nine B2 topics: **Freundschaft & soziale Kontakte** (189 records), **Beruf & Arbeitswelt** (209), **Medien & Kommunikation** (212), **Bildung & Berufsorientierung** (95), **Körperbewusstsein & Wohlbefinden** (113), **Stadtleben & Mobilität** (125), **Partnerschaft & Familie** (127), **Ernährung & Lebensstil** (144), and the existing **An der Uni** starter set (56). Open a topic to select individual sections, or tick **Select topic** to select the full topic. A mixed checkbox means only some sections are selected. Additional practice examples are available for grammar activities. No account is needed.
 
 ## Add your own vocabulary
 

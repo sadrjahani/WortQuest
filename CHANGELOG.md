@@ -145,3 +145,8 @@ Dark category colors; expanded local curated verb bank. No external dataset impo
 - Add 238 supplied App-workbook records: Körperbewusstsein & Wohlbefinden (113) and Stadtleben & Mobilität (125), each with five selectable subtopics.
 - Derive explicit phrase gaps for 30 suitable entries; retain three non-infinitive or annotation-heavy expressions in the vocabulary without forced gap fields.
 - Position the new topics fifth and sixth. Preserve all previous packs, lesson keys, progress, settings, and game behavior. Update catalogue, README and release checks.
+
+## 1.8.7 — B2 family and nutrition vocabulary
+- Add 271 supplied App-workbook records: Partnerschaft & Familie (127) and Ernährung & Lebensstil (144), each with five selectable subtopics.
+- Derive 32 explicit phrase gap fields from the supplied collocation and noun–verb entries.
+- Position the new topics seventh and eighth. Preserve all previous packs, lesson keys, progress, settings and game behavior. Update the catalogue, README and release checks.

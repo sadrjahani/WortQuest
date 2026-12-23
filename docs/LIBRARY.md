@@ -93,3 +93,24 @@ The supplied lesson-05 and lesson-06 App workbooks supply independent thematic v
 | Stadtentwicklung & Lebensqualität | 26 |
 
 Topic ranks 5 and 6 follow the planned sequence. The supplied App designation is the recorded basis for the content classification, not independent source-by-source or legal clearance. Source and private study workbooks are not bundled.
+
+### B2 · Partnerschaft & Familie and Ernährung & Lebensstil (1.8.7)
+
+The supplied lesson-07 and lesson-08 App workbooks supply independent thematic vocabulary packs. Only the transformed seven-column records are distributed; workbook digests and provenance are recorded in the manifest. The subtopic determines the selectable leaf; learning-area tags remain descriptive. All 271 entries have both meaning languages. The 23 shared headwords have distinct contextual examples and remain in their corresponding topics. The 32 explicit phrase fields are derived by splitting the final infinitive; no verb-bank forms are invented.
+
+| Topic / subtopic | Records |
+|---|---:|
+| Partnerschaft & Familie | 127 |
+| Partnerschaft & Beziehungsformen | 27 |
+| Familie & Familienmodelle | 26 |
+| Zusammenleben & Alltagsorganisation | 17 |
+| Gefühle, Bedürfnisse & Konfliktlösung | 32 |
+| Fernbeziehungen & interkulturelle Familien | 25 |
+| Ernährung & Lebensstil | 144 |
+| Lebensmittel & Essgewohnheiten | 23 |
+| Ernährungsformen & ausgewogene Ernährung | 29 |
+| Lebensmittelproduktion & Herkunft | 22 |
+| Konsumverhalten & Lebensmittelwerbung | 35 |
+| Nachhaltigkeit & Lebensmittelverschwendung | 35 |
+
+Topic ranks 7 and 8 follow the planned sequence. The supplied App designation is the recorded basis for the content classification, not independent source-by-source or legal clearance. Source and private study workbooks are not bundled.

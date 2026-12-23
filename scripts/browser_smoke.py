@@ -42,7 +42,7 @@ def main():
             page.on('pageerror', lambda error: errors.append(str(error)))
             url = f'http://127.0.0.1:{server.server_port}/'
             page.goto(url)
-            # Five ready-made topics; selection is independent of disclosure.
+            # Nine ready-made topics; selection is independent of disclosure.
             page.locator('#navLibrary').click()
             # Guide must remain optional and usable at a mobile viewport.
             expect(page.locator('#importGuideTitle')).to_have_text('Create your own vocabulary file')
@@ -66,14 +66,16 @@ def main():
             page.locator('#importGuideTitle').click()
             expect(page.locator('#importGuideBody')).to_be_hidden()
             topics = page.locator('#lessonList .lessonTopic')
-            expect(topics).to_have_count(7)
+            expect(topics).to_have_count(9)
             expect(topics.first.locator(".topicTitle")).to_have_text("B2 · Freundschaft & soziale Kontakte")
             expect(topics.nth(1).locator(".topicTitle")).to_have_text("B2 · Beruf & Arbeitswelt")
             expect(topics.nth(2).locator(".topicTitle")).to_have_text("B2 · Medien & Kommunikation")
             expect(topics.nth(3).locator(".topicTitle")).to_have_text("B2 · Bildung & Berufsorientierung")
             expect(topics.nth(4).locator(".topicTitle")).to_have_text("B2 · Körperbewusstsein & Wohlbefinden")
             expect(topics.nth(5).locator(".topicTitle")).to_have_text("B2 · Stadtleben & Mobilität")
-            expect(topics.nth(6).locator(".topicTitle")).to_have_text("B2 · An der Uni")
+            expect(topics.nth(6).locator(".topicTitle")).to_have_text("B2 · Partnerschaft & Familie")
+            expect(topics.nth(7).locator(".topicTitle")).to_have_text("B2 · Ernährung & Lebensstil")
+            expect(topics.nth(8).locator(".topicTitle")).to_have_text("B2 · An der Uni")
             topic = topics.filter(has=page.locator('.topicTitle', has_text='B2 · An der Uni'))
             expect(topic.locator('.topicTitle')).to_have_text('B2 · An der Uni')
             expect(topic.locator('.topicChildren')).to_be_hidden()
@@ -122,7 +124,7 @@ def main():
             work.locator('.topicToggle').click()
             work_select.check()
             expect(page.locator('#selection')).to_contain_text('454')
-            for index,total,remaining in [(2,212,179),(3,95,76),(4,113,96),(5,125,98)]:
+            for index,total,remaining in [(2,212,179),(3,95,76),(4,113,96),(5,125,98),(6,127,100),(7,144,121)]:
                 new_topic = topics.nth(index)
                 new_select = new_topic.locator('.topicSelect input')
                 expect(new_select).not_to_be_checked()
@@ -135,7 +137,7 @@ def main():
                 expect(new_topic.locator('.topicMeta')).to_contain_text(f'{remaining} / {total}')
                 new_topic.locator('.topicToggle').click()
                 new_select.check()
-            expect(page.locator('#selection')).to_contain_text('999')
+            expect(page.locator('#selection')).to_contain_text('1270')
             page.locator('#language').select_option('fa')
             expect(topic.locator('.topicSelect')).to_contain_text('کل مبحث')
             expect(page.locator('html')).to_have_attribute('dir','rtl')

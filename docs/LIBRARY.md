@@ -114,3 +114,24 @@ The supplied lesson-07 and lesson-08 App workbooks supply independent thematic v
 | Nachhaltigkeit & Lebensmittelverschwendung | 35 |
 
 Topic ranks 7 and 8 follow the planned sequence. The supplied App designation is the recorded basis for the content classification, not independent source-by-source or legal clearance. Source and private study workbooks are not bundled.
+
+### B2 · Studium & Hochschule and Service & Dienstleistungen (1.8.8)
+
+The supplied lesson-09 and lesson-10 App workbooks supply independent thematic vocabulary packs. Only the transformed seven-column records are distributed; workbook digests and provenance are recorded in the manifest. The subtopic determines the selectable leaf; learning-area tags remain descriptive. All 577 new entries have both meaning languages. The 42 shared headwords are retained in their thematic contexts, with different vocabulary fields (one shared example sentence is retained with distinct definition and translations). The 134 explicit phrase fields are derived from a single final infinitive, including one canonical spelling for the alternative spellings of infrage stellen. The 14 expressions with alternatives or trailing grammatical annotations remain intact without forced gap fields. Existing runtime fallback eligibility may still recognize some of these expressions. No verb-bank forms are invented.
+
+| Topic / subtopic | Records |
+|---|---:|
+| Studium & Hochschule | 436 |
+| Hochschulsystem & Studiengänge | 48 |
+| Studienwahl, Bewerbung & Zulassung | 93 |
+| Lehrveranstaltungen & Studienalltag | 138 |
+| Wissenschaftliches Arbeiten & Prüfungen | 88 |
+| Studienfinanzierung & studentisches Leben | 69 |
+| Service & Dienstleistungen | 141 |
+| Dienstleistungen & Serviceangebote | 36 |
+| Kundenberatung & Kundenzufriedenheit | 19 |
+| Bestellungen, Verträge & Bezahlung | 35 |
+| Beschwerden, Reklamationen & Rückgabe | 24 |
+| Informationsdienste & digitale Services | 27 |
+
+The 56 existing university starters are kept in seven supplementary sections (display prefix "Zusatz:") under Studium & Hochschule, together with the five new semantic sections. Their original keys, data, paths, order and provenance remain unchanged; only the displayed catalogue titles are updated. The unified university topic has 492 records. Topic ranks 9 and 10 follow the planned sequence. The supplied App designation is the recorded basis for the content classification, not independent source-by-source or legal clearance. Source and private study workbooks are not bundled.

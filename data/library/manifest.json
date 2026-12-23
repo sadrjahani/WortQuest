@@ -7,7 +7,7 @@
       "count": 8,
       "lessonKey": "demo-b2-uni-nvv",
       "level": "B2",
-      "title": "An der Uni · Nomen-Verb-Verbindungen",
+      "title": "Studium & Hochschule · Zusatz: Nomen-Verb-Verbindungen",
       "rightsStatus": "original-demo",
       "provenance": "Independently composed WortQuest sample content; no textbook list used.",
       "topicOrder": 9
@@ -18,7 +18,7 @@
       "count": 8,
       "lessonKey": "demo-b2-uni-kollokationen",
       "level": "B2",
-      "title": "An der Uni · Kollokationen",
+      "title": "Studium & Hochschule · Zusatz: Kollokationen",
       "rightsStatus": "original-demo",
       "provenance": "Independently composed WortQuest sample content; no textbook list used.",
       "topicOrder": 9
@@ -29,7 +29,7 @@
       "count": 8,
       "lessonKey": "demo-b2-uni-lesen-1",
       "level": "B2",
-      "title": "An der Uni · Lesewortschatz",
+      "title": "Studium & Hochschule · Zusatz: Lesewortschatz",
       "rightsStatus": "original-demo",
       "provenance": "Independently composed WortQuest sample content; no textbook list used.",
       "topicOrder": 9
@@ -40,7 +40,7 @@
       "count": 8,
       "lessonKey": "demo-b2-uni-studium",
       "level": "B2",
-      "title": "An der Uni · Studienalltag",
+      "title": "Studium & Hochschule · Zusatz: Studienalltag",
       "rightsStatus": "original-demo",
       "provenance": "Independently composed WortQuest sample content; no textbook list used.",
       "topicOrder": 9
@@ -51,7 +51,7 @@
       "count": 8,
       "lessonKey": "demo-b2-uni-unterricht",
       "level": "B2",
-      "title": "An der Uni · Kommunikation & Redemittel",
+      "title": "Studium & Hochschule · Zusatz: Kommunikation & Redemittel",
       "rightsStatus": "original-demo",
       "provenance": "Independently composed WortQuest sample content; no textbook list used.",
       "topicOrder": 9
@@ -62,7 +62,7 @@
       "count": 8,
       "lessonKey": "demo-b2-uni-grundwortschatz",
       "level": "B2",
-      "title": "An der Uni · Grundwortschatz",
+      "title": "Studium & Hochschule · Zusatz: Grundwortschatz",
       "rightsStatus": "original-demo",
       "provenance": "Independently composed WortQuest sample content; no textbook list used.",
       "topicOrder": 9
@@ -73,7 +73,7 @@
       "count": 8,
       "lessonKey": "demo-b2-uni-erweitert",
       "level": "B2",
-      "title": "An der Uni · Erweiterter Wortschatz",
+      "title": "Studium & Hochschule · Zusatz: Erweiterter Wortschatz",
       "rightsStatus": "original-demo",
       "provenance": "Independently composed WortQuest sample content; no textbook list used.",
       "topicOrder": 9
@@ -557,6 +557,126 @@
       "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 08 preparation workflow; not an independent source or legal audit.",
       "sourceDigest": "sha256:ca0098eca6e5e6fee42f875b774a261e2809ca43300d481dc8109faa7e64bd93",
       "topicOrder": 8
+    },
+    {
+      "id": "b2-studium-hochschule-hochschulsystem-studiengaenge",
+      "path": "B2/studium-hochschule/hochschulsystem-studiengaenge.json",
+      "count": 48,
+      "lessonKey": "b2-studium-hochschule-hochschulsystem-studiengaenge",
+      "level": "B2",
+      "title": "Studium & Hochschule · Hochschulsystem & Studiengänge",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 09 preparation workflow; not an independent source or legal audit.",
+      "sourceDigest": "sha256:64a75c1f5968a1d1e577fe23d355f3af27aa509f274897472b0b6a3f7e1c022e",
+      "topicOrder": 9
+    },
+    {
+      "id": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
+      "path": "B2/studium-hochschule/studienwahl-bewerbung-zulassung.json",
+      "count": 93,
+      "lessonKey": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
+      "level": "B2",
+      "title": "Studium & Hochschule · Studienwahl, Bewerbung & Zulassung",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 09 preparation workflow; not an independent source or legal audit.",
+      "sourceDigest": "sha256:64a75c1f5968a1d1e577fe23d355f3af27aa509f274897472b0b6a3f7e1c022e",
+      "topicOrder": 9
+    },
+    {
+      "id": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
+      "path": "B2/studium-hochschule/lehrveranstaltungen-studienalltag.json",
+      "count": 138,
+      "lessonKey": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
+      "level": "B2",
+      "title": "Studium & Hochschule · Lehrveranstaltungen & Studienalltag",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 09 preparation workflow; not an independent source or legal audit.",
+      "sourceDigest": "sha256:64a75c1f5968a1d1e577fe23d355f3af27aa509f274897472b0b6a3f7e1c022e",
+      "topicOrder": 9
+    },
+    {
+      "id": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
+      "path": "B2/studium-hochschule/wissenschaftliches-arbeiten-pruefungen.json",
+      "count": 88,
+      "lessonKey": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
+      "level": "B2",
+      "title": "Studium & Hochschule · Wissenschaftliches Arbeiten & Prüfungen",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 09 preparation workflow; not an independent source or legal audit.",
+      "sourceDigest": "sha256:64a75c1f5968a1d1e577fe23d355f3af27aa509f274897472b0b6a3f7e1c022e",
+      "topicOrder": 9
+    },
+    {
+      "id": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
+      "path": "B2/studium-hochschule/studienfinanzierung-studentisches-leben.json",
+      "count": 69,
+      "lessonKey": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
+      "level": "B2",
+      "title": "Studium & Hochschule · Studienfinanzierung & studentisches Leben",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 09 preparation workflow; not an independent source or legal audit.",
+      "sourceDigest": "sha256:64a75c1f5968a1d1e577fe23d355f3af27aa509f274897472b0b6a3f7e1c022e",
+      "topicOrder": 9
+    },
+    {
+      "id": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
+      "path": "B2/service-dienstleistungen/dienstleistungen-serviceangebote.json",
+      "count": 36,
+      "lessonKey": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
+      "level": "B2",
+      "title": "Service & Dienstleistungen · Dienstleistungen & Serviceangebote",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 10 preparation workflow; not an independent source or legal audit.",
+      "sourceDigest": "sha256:115bfac8f07aa5e0877e2eb4d2f9dba663a1fe480e4ab83e15a62579bdd55645",
+      "topicOrder": 10
+    },
+    {
+      "id": "b2-service-dienstleistungen-kundenberatung-kundenzufriedenheit",
+      "path": "B2/service-dienstleistungen/kundenberatung-kundenzufriedenheit.json",
+      "count": 19,
+      "lessonKey": "b2-service-dienstleistungen-kundenberatung-kundenzufriedenheit",
+      "level": "B2",
+      "title": "Service & Dienstleistungen · Kundenberatung & Kundenzufriedenheit",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 10 preparation workflow; not an independent source or legal audit.",
+      "sourceDigest": "sha256:115bfac8f07aa5e0877e2eb4d2f9dba663a1fe480e4ab83e15a62579bdd55645",
+      "topicOrder": 10
+    },
+    {
+      "id": "b2-service-dienstleistungen-bestellungen-vertraege-bezahlung",
+      "path": "B2/service-dienstleistungen/bestellungen-vertraege-bezahlung.json",
+      "count": 35,
+      "lessonKey": "b2-service-dienstleistungen-bestellungen-vertraege-bezahlung",
+      "level": "B2",
+      "title": "Service & Dienstleistungen · Bestellungen, Verträge & Bezahlung",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 10 preparation workflow; not an independent source or legal audit.",
+      "sourceDigest": "sha256:115bfac8f07aa5e0877e2eb4d2f9dba663a1fe480e4ab83e15a62579bdd55645",
+      "topicOrder": 10
+    },
+    {
+      "id": "b2-service-dienstleistungen-beschwerden-reklamationen-rueckgabe",
+      "path": "B2/service-dienstleistungen/beschwerden-reklamationen-rueckgabe.json",
+      "count": 24,
+      "lessonKey": "b2-service-dienstleistungen-beschwerden-reklamationen-rueckgabe",
+      "level": "B2",
+      "title": "Service & Dienstleistungen · Beschwerden, Reklamationen & Rückgabe",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 10 preparation workflow; not an independent source or legal audit.",
+      "sourceDigest": "sha256:115bfac8f07aa5e0877e2eb4d2f9dba663a1fe480e4ab83e15a62579bdd55645",
+      "topicOrder": 10
+    },
+    {
+      "id": "b2-service-dienstleistungen-informationsdienste-digitale-services",
+      "path": "B2/service-dienstleistungen/informationsdienste-digitale-services.json",
+      "count": 27,
+      "lessonKey": "b2-service-dienstleistungen-informationsdienste-digitale-services",
+      "level": "B2",
+      "title": "Service & Dienstleistungen · Informationsdienste & digitale Services",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 10 preparation workflow; not an independent source or legal audit.",
+      "sourceDigest": "sha256:115bfac8f07aa5e0877e2eb4d2f9dba663a1fe480e4ab83e15a62579bdd55645",
+      "topicOrder": 10
     }
   ]
 }

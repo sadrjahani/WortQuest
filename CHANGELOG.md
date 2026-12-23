@@ -150,3 +150,9 @@ Dark category colors; expanded local curated verb bank. No external dataset impo
 - Add 271 supplied App-workbook records: Partnerschaft & Familie (127) and Ernährung & Lebensstil (144), each with five selectable subtopics.
 - Derive 32 explicit phrase gap fields from the supplied collocation and noun–verb entries.
 - Position the new topics seventh and eighth. Preserve all previous packs, lesson keys, progress, settings and game behavior. Update the catalogue, README and release checks.
+
+## 1.8.8 — B2 university and services vocabulary
+- Add 577 supplied App-workbook records: Studium & Hochschule (436) and Service & Dienstleistungen (141), each with five thematic subtopics.
+- Add 134 explicit phrase gaps; retain 14 tagged expressions with alternatives or trailing annotations without forced gap fields.
+- Group the existing 56 university starter records under Studium & Hochschule as supplementary sections; keep all old identifiers, pack contents, saved selection and user progress unchanged.
+- Display the new topics ninth and tenth. Synchronize catalogue and standalone data, and update release checks and documentation.

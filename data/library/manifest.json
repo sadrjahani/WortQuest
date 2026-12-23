@@ -317,6 +317,126 @@
       "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 04 master prompt (original wording and independent topic organization requested); not an independent source or legal audit.",
       "sourceDigest": "sha256:2e8ad7e5b1e0a883bfd1645f12f92cc97215cdcca3d7dc4bd5b368d75a43bfef",
       "topicOrder": 4
+    },
+    {
+      "id": "b2-koerperbewusstsein-aussehen-koerperwahrnehmung",
+      "path": "B2/koerperbewusstsein/aussehen-koerperwahrnehmung.json",
+      "count": 17,
+      "lessonKey": "b2-koerperbewusstsein-aussehen-koerperwahrnehmung",
+      "level": "B2",
+      "title": "Körperbewusstsein & Wohlbefinden · Aussehen & Körperwahrnehmung",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 05 preparation workflow; not an independent source or legal audit.",
+      "sourceDigest": "sha256:a99ccfc8a76b4d9b68971b1db4a9eccf89d39f0742560354ad2b52d59b3245db",
+      "topicOrder": 5
+    },
+    {
+      "id": "b2-koerperbewusstsein-schoenheitsideale",
+      "path": "B2/koerperbewusstsein/schoenheitsideale.json",
+      "count": 24,
+      "lessonKey": "b2-koerperbewusstsein-schoenheitsideale",
+      "level": "B2",
+      "title": "Körperbewusstsein & Wohlbefinden · Schönheitsideale & gesellschaftliche Erwartungen",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 05 preparation workflow; not an independent source or legal audit.",
+      "sourceDigest": "sha256:a99ccfc8a76b4d9b68971b1db4a9eccf89d39f0742560354ad2b52d59b3245db",
+      "topicOrder": 5
+    },
+    {
+      "id": "b2-koerperbewusstsein-mode-stil",
+      "path": "B2/koerperbewusstsein/mode-stil.json",
+      "count": 19,
+      "lessonKey": "b2-koerperbewusstsein-mode-stil",
+      "level": "B2",
+      "title": "Körperbewusstsein & Wohlbefinden · Mode & persönliche Stilentscheidungen",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 05 preparation workflow; not an independent source or legal audit.",
+      "sourceDigest": "sha256:a99ccfc8a76b4d9b68971b1db4a9eccf89d39f0742560354ad2b52d59b3245db",
+      "topicOrder": 5
+    },
+    {
+      "id": "b2-koerperbewusstsein-bewegung-wohlbefinden",
+      "path": "B2/koerperbewusstsein/bewegung-wohlbefinden.json",
+      "count": 35,
+      "lessonKey": "b2-koerperbewusstsein-bewegung-wohlbefinden",
+      "level": "B2",
+      "title": "Körperbewusstsein & Wohlbefinden · Bewegung & körperliches Wohlbefinden",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 05 preparation workflow; not an independent source or legal audit.",
+      "sourceDigest": "sha256:a99ccfc8a76b4d9b68971b1db4a9eccf89d39f0742560354ad2b52d59b3245db",
+      "topicOrder": 5
+    },
+    {
+      "id": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
+      "path": "B2/koerperbewusstsein/selbstbild-selbstvertrauen.json",
+      "count": 18,
+      "lessonKey": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
+      "level": "B2",
+      "title": "Körperbewusstsein & Wohlbefinden · Selbstbild & Selbstvertrauen",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 05 preparation workflow; not an independent source or legal audit.",
+      "sourceDigest": "sha256:a99ccfc8a76b4d9b68971b1db4a9eccf89d39f0742560354ad2b52d59b3245db",
+      "topicOrder": 5
+    },
+    {
+      "id": "b2-stadtleben-stadtteile-wohnumfeld",
+      "path": "B2/stadtleben/stadtteile-wohnumfeld.json",
+      "count": 27,
+      "lessonKey": "b2-stadtleben-stadtteile-wohnumfeld",
+      "level": "B2",
+      "title": "Stadtleben & Mobilität · Stadtteile & Wohnumfeld",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 06 preparation workflow; not an independent source or legal audit.",
+      "sourceDigest": "sha256:f38c8391d143eaf4d624b85018328b43ccce031fcd75780d98ce0cff62350b01",
+      "topicOrder": 6
+    },
+    {
+      "id": "b2-stadtleben-staedtereisen-sehenswuerdigkeiten",
+      "path": "B2/stadtleben/staedtereisen-sehenswuerdigkeiten.json",
+      "count": 27,
+      "lessonKey": "b2-stadtleben-staedtereisen-sehenswuerdigkeiten",
+      "level": "B2",
+      "title": "Stadtleben & Mobilität · Städtereisen & Sehenswürdigkeiten",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 06 preparation workflow; not an independent source or legal audit.",
+      "sourceDigest": "sha256:f38c8391d143eaf4d624b85018328b43ccce031fcd75780d98ce0cff62350b01",
+      "topicOrder": 6
+    },
+    {
+      "id": "b2-stadtleben-verkehr-mobilitaet",
+      "path": "B2/stadtleben/verkehr-mobilitaet.json",
+      "count": 25,
+      "lessonKey": "b2-stadtleben-verkehr-mobilitaet",
+      "level": "B2",
+      "title": "Stadtleben & Mobilität · Verkehr & nachhaltige Mobilität",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 06 preparation workflow; not an independent source or legal audit.",
+      "sourceDigest": "sha256:f38c8391d143eaf4d624b85018328b43ccce031fcd75780d98ce0cff62350b01",
+      "topicOrder": 6
+    },
+    {
+      "id": "b2-stadtleben-kultur-freizeit",
+      "path": "B2/stadtleben/kultur-freizeit.json",
+      "count": 20,
+      "lessonKey": "b2-stadtleben-kultur-freizeit",
+      "level": "B2",
+      "title": "Stadtleben & Mobilität · Kultur & Freizeit in der Stadt",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 06 preparation workflow; not an independent source or legal audit.",
+      "sourceDigest": "sha256:f38c8391d143eaf4d624b85018328b43ccce031fcd75780d98ce0cff62350b01",
+      "topicOrder": 6
+    },
+    {
+      "id": "b2-stadtleben-stadtentwicklung-lebensqualitaet",
+      "path": "B2/stadtleben/stadtentwicklung-lebensqualitaet.json",
+      "count": 26,
+      "lessonKey": "b2-stadtleben-stadtentwicklung-lebensqualitaet",
+      "level": "B2",
+      "title": "Stadtleben & Mobilität · Stadtentwicklung & Lebensqualität",
+      "rightsStatus": "original-demo",
+      "provenance": "User-provided WortQuest App workbook designated for the independent thematic catalogue under the Lektion 06 preparation workflow; not an independent source or legal audit.",
+      "sourceDigest": "sha256:f38c8391d143eaf4d624b85018328b43ccce031fcd75780d98ce0cff62350b01",
+      "topicOrder": 6
     }
   ]
 }

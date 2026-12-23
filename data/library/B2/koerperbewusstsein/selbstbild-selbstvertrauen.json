@@ -1,0 +1,202 @@
+[
+  {
+    "w": "selbstbewusst",
+    "def": "von den eigenen Fähigkeiten überzeugt und sicher im Auftreten",
+    "syn": "selbstsicher",
+    "ex": "Beim zweiten Auftritt wirkte Kim selbstbewusst.",
+    "fa": "خودباور، مطمئن به خود",
+    "en": "self-confident",
+    "tag": "B2 | Körperbewusstsein & Wohlbefinden | Selbstbild & Selbstvertrauen | Grundwortschatz",
+    "l": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
+    "sourceType": "library"
+  },
+  {
+    "w": "das Selbstbild, Selbstbilder",
+    "def": "Vorstellung, die man von sich selbst hat",
+    "syn": "",
+    "ex": "Mein Selbstbild stimmt nicht immer mit dem Eindruck anderer überein.",
+    "fa": "خودانگاره",
+    "en": "self-image",
+    "tag": "B2 | Körperbewusstsein & Wohlbefinden | Selbstbild & Selbstvertrauen | Grundwortschatz",
+    "l": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
+    "sourceType": "library"
+  },
+  {
+    "w": "das Selbstwertgefühl (Sg.)",
+    "def": "Gefühl, als Person wertvoll zu sein",
+    "syn": "",
+    "ex": "Mein Selbstwertgefühl hängt nicht von Likes ab.",
+    "fa": "احساس ارزشمندی",
+    "en": "self-esteem",
+    "tag": "B2 | Körperbewusstsein & Wohlbefinden | Selbstbild & Selbstvertrauen | Grundwortschatz",
+    "l": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
+    "sourceType": "library"
+  },
+  {
+    "w": "das Selbstvertrauen (Sg.)",
+    "def": "Vertrauen in die eigenen Fähigkeiten",
+    "syn": "",
+    "ex": "Der erste Auftritt gab mir Selbstvertrauen.",
+    "fa": "اعتمادبه‌نفس",
+    "en": "self-confidence",
+    "tag": "B2 | Körperbewusstsein & Wohlbefinden | Selbstbild & Selbstvertrauen | Grundwortschatz",
+    "l": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
+    "sourceType": "library"
+  },
+  {
+    "w": "souverän",
+    "def": "auch unter Druck ruhig und sicher",
+    "syn": "selbstsicher",
+    "ex": "Auf die kritische Frage reagierte er souverän.",
+    "fa": "با اطمینان، با تسلط",
+    "en": "confident, assured",
+    "tag": "B2 | Körperbewusstsein & Wohlbefinden | Selbstbild & Selbstvertrauen | Erweiterter Wortschatz",
+    "l": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
+    "sourceType": "library"
+  },
+  {
+    "w": "einfühlsam",
+    "def": "aufmerksam für die Gefühle anderer",
+    "syn": "verständnisvoll",
+    "ex": "Ihre einfühlsame Antwort nahm mir die Angst.",
+    "fa": "دلسوز، با ملاحظه احساسات دیگران",
+    "en": "empathetic, compassionate",
+    "tag": "B2 | Körperbewusstsein & Wohlbefinden | Selbstbild & Selbstvertrauen | Erweiterter Wortschatz",
+    "l": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
+    "sourceType": "library"
+  },
+  {
+    "w": "sich (Dat.) etwas zutrauen",
+    "def": "glauben, eine Aufgabe schaffen zu können",
+    "syn": "",
+    "ex": "Inzwischen traue ich mir einen Solotanz zu.",
+    "fa": "خود را قادر به کاری دانستن",
+    "en": "feel capable of",
+    "tag": "B2 | Körperbewusstsein & Wohlbefinden | Selbstbild & Selbstvertrauen | Erweiterter Wortschatz",
+    "l": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
+    "sourceType": "library"
+  },
+  {
+    "w": "sich mit + Dat. vergleichen",
+    "def": "eigene Eigenschaften an denen anderer messen",
+    "syn": "",
+    "ex": "Seit dem Kurs vergleiche ich mich seltener mit anderen.",
+    "fa": "خود را با کسی مقایسه کردن",
+    "en": "compare oneself with",
+    "tag": "B2 | Körperbewusstsein & Wohlbefinden | Selbstbild & Selbstvertrauen | Erweiterter Wortschatz",
+    "l": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
+    "sourceType": "library"
+  },
+  {
+    "w": "auf + Akk. neidisch sein",
+    "def": "etwas haben wollen, das eine andere Person hat",
+    "syn": "",
+    "ex": "Früher war ich auf Leas Sicherheit vor Publikum neidisch.",
+    "fa": "به کسی یا چیزی حسادت کردن",
+    "en": "be envious of",
+    "tag": "B2 | Körperbewusstsein & Wohlbefinden | Selbstbild & Selbstvertrauen | Kollokationen",
+    "l": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
+    "sourceType": "library",
+    "coll": "auf + Akk. neidisch|sein"
+  },
+  {
+    "w": "Fortschritte machen",
+    "def": "allmählich besser werden",
+    "syn": "",
+    "ex": "Auch ohne Publikum mache ich beim Sprechen Fortschritte.",
+    "fa": "پیشرفت کردن",
+    "en": "make progress",
+    "tag": "B2 | Körperbewusstsein & Wohlbefinden | Selbstbild & Selbstvertrauen | Nomen-Verb-Verbindungen",
+    "l": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
+    "sourceType": "library",
+    "nvv": "Fortschritte|machen"
+  },
+  {
+    "w": "auf eigenen Füßen stehen",
+    "def": "ohne fremde Hilfe zurechtkommen",
+    "syn": "selbstständig sein",
+    "ex": "Nach dem Kurs wollte ich endlich auf eigenen Füßen stehen.",
+    "fa": "استقلال داشتن، روی پای خود ایستادن",
+    "en": "to stand on one's own feet",
+    "tag": "B2 | Körperbewusstsein & Wohlbefinden | Selbstbild & Selbstvertrauen | Redemittel",
+    "l": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
+    "sourceType": "library"
+  },
+  {
+    "w": "kalte Füße bekommen",
+    "def": "kurz vor einer Entscheidung plötzlich Angst bekommen",
+    "syn": "",
+    "ex": "Vor der Modenschau bekam ich kalte Füße.",
+    "fa": "در لحظهٔ آخر ترسیدن",
+    "en": "get cold feet",
+    "tag": "B2 | Körperbewusstsein & Wohlbefinden | Selbstbild & Selbstvertrauen | Redemittel",
+    "l": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
+    "sourceType": "library"
+  },
+  {
+    "w": "etwas selbst in die Hand nehmen",
+    "def": "selbst aktiv werden und etwas organisieren",
+    "syn": "",
+    "ex": "Die Planung des Auftritts nahm ich selbst in die Hand.",
+    "fa": "کار را دست گرفتن، مسئولیت چیزی را به عهده گرفتن",
+    "en": "to take something in hand",
+    "tag": "B2 | Körperbewusstsein & Wohlbefinden | Selbstbild & Selbstvertrauen | Redemittel",
+    "l": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
+    "sourceType": "library"
+  },
+  {
+    "w": "den Kopf verlieren",
+    "def": "in einer schwierigen Lage nicht mehr ruhig überlegen können",
+    "syn": "die Nerven verlieren",
+    "ex": "Trotz der Panne verlor sie nicht den Kopf.",
+    "fa": "خونسردی را از دست دادن",
+    "en": "to lose one's head",
+    "tag": "B2 | Körperbewusstsein & Wohlbefinden | Selbstbild & Selbstvertrauen | Redemittel",
+    "l": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
+    "sourceType": "library"
+  },
+  {
+    "w": "sich (Dat.) etwas durch den Kopf gehen lassen",
+    "def": "in Ruhe über etwas nachdenken",
+    "syn": "etwas überdenken",
+    "ex": "Ich lasse mir deinen Vorschlag noch durch den Kopf gehen.",
+    "fa": "موضوعی را سبک‌سنگین کردن",
+    "en": "think something over",
+    "tag": "B2 | Körperbewusstsein & Wohlbefinden | Selbstbild & Selbstvertrauen | Redemittel",
+    "l": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
+    "sourceType": "library"
+  },
+  {
+    "w": "etwas liegt jdm. (nicht)",
+    "def": "etwas passt (nicht) zu den eigenen Fähigkeiten",
+    "syn": "",
+    "ex": "Mir liegt das Tanzen mehr als das Turnen.",
+    "fa": "در کاری استعداد داشتن یا نداشتن",
+    "en": "be (un)suited to something",
+    "tag": "B2 | Körperbewusstsein & Wohlbefinden | Selbstbild & Selbstvertrauen | Redemittel",
+    "l": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
+    "sourceType": "library"
+  },
+  {
+    "w": "sich in seiner Haut wohlfühlen",
+    "def": "mit sich selbst zufrieden sein",
+    "syn": "",
+    "ex": "Auch ohne Make-up fühle ich mich in meiner Haut wohl.",
+    "fa": "با خود احساس راحتی داشتن",
+    "en": "feel comfortable in one’s own skin",
+    "tag": "B2 | Körperbewusstsein & Wohlbefinden | Selbstbild & Selbstvertrauen | Redemittel",
+    "l": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
+    "sourceType": "library"
+  },
+  {
+    "w": "den Kopf hängen lassen",
+    "def": "den Mut verlieren",
+    "syn": "den Mut verlieren",
+    "ex": "Lass nach einem Fehler nicht gleich den Kopf hängen.",
+    "fa": "روحیه را باختن",
+    "en": "lose heart",
+    "tag": "B2 | Körperbewusstsein & Wohlbefinden | Selbstbild & Selbstvertrauen | Redemittel",
+    "l": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
+    "sourceType": "library"
+  }
+]

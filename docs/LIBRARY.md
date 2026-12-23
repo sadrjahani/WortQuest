@@ -72,3 +72,24 @@ The two user-supplied App workbooks are designated for the independent lesson-03
 | Freiwilligenarbeit & persönliche Entwicklung | 17 |
 
 The App designations and independent-content preparation prompts are the basis of the provenance classification, not independent source-by-source or legal clearance. No private workbook or source documents are distributed. Topic ranks 3 and 4 preserve the planned study order.
+
+### B2 · Körperbewusstsein & Wohlbefinden and Stadtleben & Mobilität (1.8.6)
+
+The supplied lesson-05 and lesson-06 App workbooks supply independent thematic vocabulary packs. Only the transformed seven-column records are distributed; the workbook digests and provenance are recorded in the manifest. The subtopic determines the selectable leaf; learning-area tags remain descriptive. All 238 entries have both meaning languages. Twelve shared headwords have distinct contextual examples and both contexts are retained. Explicit phrase fields are provided for 30 suitable entries; three expressions without a usable final infinitive are retained without forced gaps. No verb-bank forms are invented.
+
+| Topic / subtopic | Records |
+|---|---:|
+| Körperbewusstsein & Wohlbefinden | 113 |
+| Aussehen & Körperwahrnehmung | 17 |
+| Schönheitsideale & gesellschaftliche Erwartungen | 24 |
+| Mode & persönliche Stilentscheidungen | 19 |
+| Bewegung & körperliches Wohlbefinden | 35 |
+| Selbstbild & Selbstvertrauen | 18 |
+| Stadtleben & Mobilität | 125 |
+| Stadtteile & Wohnumfeld | 27 |
+| Städtereisen & Sehenswürdigkeiten | 27 |
+| Verkehr & nachhaltige Mobilität | 25 |
+| Kultur & Freizeit in der Stadt | 20 |
+| Stadtentwicklung & Lebensqualität | 26 |
+
+Topic ranks 5 and 6 follow the planned sequence. The supplied App designation is the recorded basis for the content classification, not independent source-by-source or legal clearance. Source and private study workbooks are not bundled.

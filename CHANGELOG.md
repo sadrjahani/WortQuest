@@ -140,3 +140,8 @@ Dark category colors; expanded local curated verb bank. No external dataset impo
 - Add 307 supplied App-workbook records: media and communication (212) plus education and career orientation (95), each in five selectable subtopics.
 - Add 62 explicit phrase gap fields from the supplied collocations and noun–verb constructions; retain one sense-annotated reflexive verb without a gap field.
 - Position the two topics after professional life and before university. Preserve all prior packs, keys, progress, settings and game behavior. Update release documentation and browser smoke assertions.
+
+## 1.8.6 — B2 wellbeing and city-life vocabulary
+- Add 238 supplied App-workbook records: Körperbewusstsein & Wohlbefinden (113) and Stadtleben & Mobilität (125), each with five selectable subtopics.
+- Derive explicit phrase gaps for 30 suitable entries; retain three non-infinitive or annotation-heavy expressions in the vocabulary without forced gap fields.
+- Position the new topics fifth and sixth. Preserve all previous packs, lesson keys, progress, settings, and game behavior. Update catalogue, README and release checks.

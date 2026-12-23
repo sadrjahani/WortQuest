@@ -47,3 +47,5 @@ Before 1.8, the 1.7.5 public beta separates demo content from personal course im
 1.8.4 expands the independent B2 catalogue with professional life (209 records, five subtopics), positioned second in the planned topic sequence.
 
 1.8.5 adds two independent B2 themes, media and communication and education and career orientation (307 records in ten subtopics), third and fourth in the sequence.
+
+1.8.6 expands the B2 catalogue with wellbeing and city life (238 records across ten subtopics), bringing the overall public-beta catalogue to seven topics and 999 records. Content expansion remains separate from platform refactoring.

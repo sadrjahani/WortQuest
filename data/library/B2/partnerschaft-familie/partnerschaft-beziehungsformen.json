@@ -66,17 +66,6 @@
     "sourceType": "library"
   },
   {
-    "w": "die Partnerschaft, Partnerschaften",
-    "def": "enge Beziehung zwischen Menschen, die ihr Leben als Paar gestalten",
-    "syn": "",
-    "ex": "Offenheit ist mir in einer Partnerschaft wichtig.",
-    "fa": "رابطهٔ عاطفی زوجین",
-    "en": "romantic partnership",
-    "tag": "B2 | Partnerschaft & Familie | Partnerschaft & Beziehungsformen | Grundwortschatz",
-    "l": "b2-partnerschaft-familie-partnerschaft-beziehungsformen",
-    "sourceType": "library"
-  },
-  {
     "w": "die Ehe, Ehen",
     "def": "rechtlich anerkannte Verbindung durch Heirat",
     "syn": "",
@@ -154,17 +143,6 @@
     "sourceType": "library"
   },
   {
-    "w": "sich in + Akk. verlieben",
-    "def": "romantische Gefühle für jemanden entwickeln",
-    "syn": "",
-    "ex": "Im Urlaub verliebte sich Ela in eine Musikerin.",
-    "fa": "عاشق کسی شدن",
-    "en": "fall in love with",
-    "tag": "B2 | Partnerschaft & Familie | Partnerschaft & Beziehungsformen | Erweiterter Wortschatz",
-    "l": "b2-partnerschaft-familie-partnerschaft-beziehungsformen",
-    "sourceType": "library"
-  },
-  {
     "w": "mit + Dat. zusammenziehen",
     "def": "als Paar eine gemeinsame Wohnung beziehen",
     "syn": "",
@@ -172,17 +150,6 @@
     "fa": "زندگی زیر یک سقف را با کسی آغاز کردن",
     "en": "move in with",
     "tag": "B2 | Partnerschaft & Familie | Partnerschaft & Beziehungsformen | Erweiterter Wortschatz",
-    "l": "b2-partnerschaft-familie-partnerschaft-beziehungsformen",
-    "sourceType": "library"
-  },
-  {
-    "w": "sich von + Dat. trennen",
-    "def": "die Beziehung mit jemandem beenden",
-    "syn": "",
-    "ex": "Lina hat sich im Mai von ihrem Partner getrennt.",
-    "fa": "از شریک عاطفی جدا شدن",
-    "en": "split up with",
-    "tag": "B2 | Partnerschaft & Familie | Partnerschaft & Beziehungsformen | Wortfamilien",
     "l": "b2-partnerschaft-familie-partnerschaft-beziehungsformen",
     "sourceType": "library"
   },
@@ -219,18 +186,6 @@
     "l": "b2-partnerschaft-familie-partnerschaft-beziehungsformen",
     "sourceType": "library",
     "coll": "eine feste Beziehung|führen"
-  },
-  {
-    "w": "Bezug auf + Akk. nehmen",
-    "def": "sich in einem Beitrag auf etwas bereits Genanntes beziehen",
-    "syn": "sich beziehen auf",
-    "ex": "Ich nehme Bezug auf Ihren Vorschlag zur Ehe auf Zeit.",
-    "fa": "اشاره کردن به / مرتبط دانستن با",
-    "en": "to make reference to / to refer to",
-    "tag": "B2 | Partnerschaft & Familie | Partnerschaft & Beziehungsformen | Nomen-Verb-Verbindungen",
-    "l": "b2-partnerschaft-familie-partnerschaft-beziehungsformen",
-    "sourceType": "library",
-    "nvv": "Bezug auf + Akk.|nehmen"
   },
   {
     "w": "etwas auf sich zukommen lassen",

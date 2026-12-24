@@ -33,17 +33,6 @@
     "sourceType": "library"
   },
   {
-    "w": "der Rückruf, Rückrufe",
-    "def": "Anruf als Antwort auf einen früheren Kontaktversuch",
-    "syn": "",
-    "ex": "Vielen Dank für Ihren schnellen Rückruf.",
-    "fa": "تماس تلفنی در پاسخ به تماس قبلی",
-    "en": "callback",
-    "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Grundwortschatz",
-    "l": "b2-medien-medienkompetenz",
-    "sourceType": "library"
-  },
-  {
     "w": "die Mailbox, Mailboxen (Telefon)",
     "def": "Dienst, der Anrufe bei Abwesenheit als Nachrichten aufzeichnet",
     "syn": "",
@@ -72,17 +61,6 @@
     "ex": "Wer Werbung erkennt, zeigt Medienkompetenz.",
     "fa": "سواد رسانه‌ای",
     "en": "media literacy",
-    "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Grundwortschatz",
-    "l": "b2-medien-medienkompetenz",
-    "sourceType": "library"
-  },
-  {
-    "w": "die Privatsphäre (Sg.)",
-    "def": "persönlicher Lebensbereich, den man vor anderen schützen möchte",
-    "syn": "",
-    "ex": "Ein öffentliches Foto kann die Privatsphäre anderer verletzen.",
-    "fa": "حریم خصوصی",
-    "en": "privacy",
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Grundwortschatz",
     "l": "b2-medien-medienkompetenz",
     "sourceType": "library"
@@ -127,17 +105,6 @@
     "ex": "Für diese Behauptung fehlt ein Beleg.",
     "fa": "ادعا",
     "en": "claim",
-    "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Erweiterter Wortschatz",
-    "l": "b2-medien-medienkompetenz",
-    "sourceType": "library"
-  },
-  {
-    "w": "der Beleg, Belege (Nachweis)",
-    "def": "Information, die eine Aussage stützt",
-    "syn": "der Nachweis",
-    "ex": "Als Beleg nennt sie eine unabhängige Studie.",
-    "fa": "شاهد، مدرک",
-    "en": "evidence",
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Erweiterter Wortschatz",
     "l": "b2-medien-medienkompetenz",
     "sourceType": "library"
@@ -204,17 +171,6 @@
     "ex": "Richte ihm bitte aus, dass sich der Treffpunkt geändert hat.",
     "fa": "پیامی را به کسی رساندن",
     "en": "pass a message on to someone",
-    "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Erweiterter Wortschatz",
-    "l": "b2-medien-medienkompetenz",
-    "sourceType": "library"
-  },
-  {
-    "w": "jdn. zurückrufen",
-    "def": "auf einen Anruf mit einem eigenen Anruf reagieren",
-    "syn": "",
-    "ex": "Ich rufe dich nach der Vorstellung zurück.",
-    "fa": "در پاسخ به تماس کسی تلفن کردن",
-    "en": "call someone back",
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Erweiterter Wortschatz",
     "l": "b2-medien-medienkompetenz",
     "sourceType": "library"
@@ -313,30 +269,6 @@
     "coll": "eine Behauptung|widerlegen"
   },
   {
-    "w": "einen Beitrag teilen",
-    "def": "einen Beitrag im eigenen Netzwerk weiterverbreiten",
-    "syn": "",
-    "ex": "Ich teile den Beitrag nur mit meiner Familie.",
-    "fa": "پستی را به اشتراک گذاشتن",
-    "en": "share a post",
-    "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Kollokationen",
-    "l": "b2-medien-medienkompetenz",
-    "sourceType": "library",
-    "coll": "einen Beitrag|teilen"
-  },
-  {
-    "w": "die Privatsphäre schützen",
-    "def": "persönliche Dinge vor unerwünschten Einblicken bewahren",
-    "syn": "",
-    "ex": "Um ihre Privatsphäre zu schützen, zeigt sie keine Adresse.",
-    "fa": "از حریم خصوصی محافظت کردن",
-    "en": "protect privacy",
-    "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Kollokationen",
-    "l": "b2-medien-medienkompetenz",
-    "sourceType": "library",
-    "coll": "die Privatsphäre|schützen"
-  },
-  {
     "w": "etw. infrage stellen",
     "def": "Zweifel an der Gültigkeit einer Sache äußern",
     "syn": "anzweifeln",
@@ -347,18 +279,6 @@
     "l": "b2-medien-medienkompetenz",
     "sourceType": "library",
     "nvv": "etw. infrage|stellen"
-  },
-  {
-    "w": "Einfluss auf + Akk. nehmen",
-    "def": "versuchen, eine Entwicklung mitzubestimmen",
-    "syn": "",
-    "ex": "Wer nimmt Einfluss auf die Auswahl der Beiträge?",
-    "fa": "بر چیزی اثر گذاشتن",
-    "en": "exert influence on",
-    "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Nomen-Verb-Verbindungen",
-    "l": "b2-medien-medienkompetenz",
-    "sourceType": "library",
-    "nvv": "Einfluss auf + Akk.|nehmen"
   },
   {
     "w": "sich (Dat.) ein Bild von + Dat. machen",
@@ -414,17 +334,6 @@
     "ex": "Könnten Sie ihr bitte ausrichten, dass der Kurs später anfängt?",
     "fa": "ممکن است لطفاً به او بگویید که …؟",
     "en": "Could you please tell her that …?",
-    "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Redemittel",
-    "l": "b2-medien-medienkompetenz",
-    "sourceType": "library"
-  },
-  {
-    "w": "Habe ich richtig verstanden, dass …?",
-    "def": "eine wichtige Information zur Sicherheit wiederholen",
-    "syn": "",
-    "ex": "Habe ich richtig verstanden, dass ich um zehn zurückrufen soll?",
-    "fa": "درست متوجه شدم که …؟",
-    "en": "Did I understand correctly that …?",
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Redemittel",
     "l": "b2-medien-medienkompetenz",
     "sourceType": "library"

@@ -22,17 +22,6 @@
     "sourceType": "library"
   },
   {
-    "w": "der Hinweis, -e",
-    "def": "kurze Information, die auf etwas aufmerksam macht",
-    "syn": "",
-    "ex": "Vor der Buchung erscheint ein Hinweis auf die Gebühren.",
-    "fa": "تذکر یا راهنمایی",
-    "en": "notice",
-    "tag": "B2 | Service & Dienstleistungen | Informationsdienste & digitale Services | Grundwortschatz",
-    "l": "b2-service-dienstleistungen-informationsdienste-digitale-services",
-    "sourceType": "library"
-  },
-  {
     "w": "die Anmeldegebühr, -en",
     "def": "Betrag, den man bei der Registrierung zahlt",
     "syn": "",
@@ -83,17 +72,6 @@
     "ex": "Sobald das Buch zurückkommt, erhalten Sie eine Nachricht zu Ihrer Vormerkung.",
     "fa": "رزرو برای نوبت بعد",
     "en": "reservation",
-    "tag": "B2 | Service & Dienstleistungen | Informationsdienste & digitale Services | Grundwortschatz",
-    "l": "b2-service-dienstleistungen-informationsdienste-digitale-services",
-    "sourceType": "library"
-  },
-  {
-    "w": "etw. (Akk.) beantragen",
-    "def": "offiziell um eine Leistung oder ein Dokument bitten",
-    "syn": "",
-    "ex": "Den Ersatzausweis können Sie online beantragen.",
-    "fa": "رسماً درخواست کردن",
-    "en": "apply for",
     "tag": "B2 | Service & Dienstleistungen | Informationsdienste & digitale Services | Grundwortschatz",
     "l": "b2-service-dienstleistungen-informationsdienste-digitale-services",
     "sourceType": "library"
@@ -154,28 +132,6 @@
     "sourceType": "library"
   },
   {
-    "w": "etw. (Akk.) verfassen",
-    "def": "einen Text schriftlich ausarbeiten",
-    "syn": "schreiben",
-    "ex": "Für das Portal verfasse ich eine kurze Zusammenfassung.",
-    "fa": "نگاشتن",
-    "en": "compose",
-    "tag": "B2 | Service & Dienstleistungen | Informationsdienste & digitale Services | Erweiterter Wortschatz",
-    "l": "b2-service-dienstleistungen-informationsdienste-digitale-services",
-    "sourceType": "library"
-  },
-  {
-    "w": "sich bei + Dat. nach + Dat. erkundigen",
-    "def": "gezielt um Informationen bitten",
-    "syn": "",
-    "ex": "Ich erkundige mich bei der Bibliothek nach der nächsten Lesung.",
-    "fa": "از کسی دربارهٔ چیزی پرس‌وجو کردن",
-    "en": "enquire with someone about",
-    "tag": "B2 | Service & Dienstleistungen | Informationsdienste & digitale Services | Erweiterter Wortschatz",
-    "l": "b2-service-dienstleistungen-informationsdienste-digitale-services",
-    "sourceType": "library"
-  },
-  {
     "w": "die Leihfrist online verlängern",
     "def": "im Internet mehr Zeit für die Rückgabe erhalten",
     "syn": "",
@@ -224,18 +180,6 @@
     "coll": "sich mit + Dat.|ausweisen"
   },
   {
-    "w": "einen Antrag auf + Akk. stellen",
-    "def": "offiziell um etwas bitten",
-    "syn": "beantragen",
-    "ex": "Sie stellt online einen Antrag auf Ermäßigung.",
-    "fa": "درخواست رسمی برای چیزی ثبت کردن",
-    "en": "submit an application for",
-    "tag": "B2 | Service & Dienstleistungen | Informationsdienste & digitale Services | Nomen-Verb-Verbindungen",
-    "l": "b2-service-dienstleistungen-informationsdienste-digitale-services",
-    "sourceType": "library",
-    "nvv": "einen Antrag auf + Akk.|stellen"
-  },
-  {
     "w": "jdm. Auskunft über + Akk. erteilen",
     "def": "jemandem eine Frage verbindlich oder sachlich beantworten",
     "syn": "",
@@ -246,17 +190,6 @@
     "l": "b2-service-dienstleistungen-informationsdienste-digitale-services",
     "sourceType": "library",
     "nvv": "jdm. Auskunft über + Akk.|erteilen"
-  },
-  {
-    "w": "Habe ich richtig verstanden, dass …?",
-    "def": "prüfen, ob eine Auskunft richtig angekommen ist",
-    "syn": "",
-    "ex": "Habe ich richtig verstanden, dass die Karte morgen bereitliegt?",
-    "fa": "درست متوجه شدم که…؟",
-    "en": "did I understand correctly that …?",
-    "tag": "B2 | Service & Dienstleistungen | Informationsdienste & digitale Services | Redemittel",
-    "l": "b2-service-dienstleistungen-informationsdienste-digitale-services",
-    "sourceType": "library"
   },
   {
     "w": "Im Mittelpunkt des Berichts steht …",

@@ -13,3 +13,5 @@ Add a bounded ten-card quick start that respects the established selection, or u
 ## Consequences
 
 The application remains an offline-capable single HTML file and existing game statistics are unaffected. Session-only marks are distinct from persisted decisions. This is not FSRS or a validated optimal learning schedule. The local store has a finite quota and no synchronization. The design still requires user testing and browser QA before public release; content permission remains a separate release gate.
+
+Superseded in part by 0011: games and flashcards now share one schedule.

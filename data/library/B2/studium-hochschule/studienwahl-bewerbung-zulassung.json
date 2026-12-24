@@ -11,17 +11,6 @@
     "sourceType": "library"
   },
   {
-    "w": "das Arbeitszeugnis, -se",
-    "def": "Bescheinigung über Tätigkeit und Leistung im Beruf",
-    "syn": "",
-    "ex": "Dem Lebenslauf liegt ein Arbeitszeugnis bei.",
-    "fa": "گواهی ارزیابی کار",
-    "en": "employment reference",
-    "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Grundwortschatz",
-    "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
-  },
-  {
     "w": "das Motivationsschreiben, –",
     "def": "Text über Gründe und Ziele einer Bewerbung",
     "syn": "",
@@ -50,17 +39,6 @@
     "ex": "Mein Lebenslauf passt auf eine Seite.",
     "fa": "رزومه",
     "en": "résumé",
-    "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Grundwortschatz",
-    "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
-  },
-  {
-    "w": "der Notendurchschnitt, -e",
-    "def": "Mittelwert mehrerer Noten",
-    "syn": "",
-    "ex": "Mein Notendurchschnitt hat sich verbessert.",
-    "fa": "معدل",
-    "en": "grade average",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Grundwortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
     "sourceType": "library"
@@ -528,34 +506,12 @@
     "sourceType": "library"
   },
   {
-    "w": "sich bei + Dat. um + Akk. bewerben",
-    "def": "versuchen, durch eine Bewerbung etwas zu bekommen",
-    "syn": "",
-    "ex": "Ich bewerbe mich um einen Wohnheimplatz.",
-    "fa": "برای چیزی درخواست دادن",
-    "en": "apply for",
-    "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
-    "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
-  },
-  {
     "w": "sich entscheiden für + Akk.",
     "def": "eine Möglichkeit bewusst wählen",
     "syn": "",
     "ex": "Ich entschied mich für Informatik.",
     "fa": "انتخاب کردن",
     "en": "opt for",
-    "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
-    "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
-  },
-  {
-    "w": "sich erkundigen bei + Dat. nach + Dat.",
-    "def": "bei jemandem bestimmte Informationen erfragen",
-    "syn": "nachfragen",
-    "ex": "Ich erkundige mich beim Prüfungsamt nach den Fristen.",
-    "fa": "از جایی درباره چیزی پرس‌وجو کردن",
-    "en": "enquire about",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
     "sourceType": "library"
@@ -649,18 +605,6 @@
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
     "sourceType": "library",
     "coll": "ein Studienfach|wählen"
-  },
-  {
-    "w": "eine Frist einhalten",
-    "def": "etwas spätestens zum festgesetzten Zeitpunkt erledigen",
-    "syn": "",
-    "ex": "Um die Frist einzuhalten, lud ich den Antrag noch am Abend hoch.",
-    "fa": "مهلت را رعایت کردن",
-    "en": "meet a deadline",
-    "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Kollokationen",
-    "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library",
-    "coll": "eine Frist|einhalten"
   },
   {
     "w": "einen Studienplatz annehmen",
@@ -758,18 +702,6 @@
     "coll": "Unterlagen|nachreichen"
   },
   {
-    "w": "bei + Dat. einen Eindruck hinterlassen",
-    "def": "bei jemandem eine bestimmte Wirkung erzielen",
-    "syn": "",
-    "ex": "Die Bewerbung hinterließ beim Team einen guten Eindruck.",
-    "fa": "روی کسی تأثیر گذاشتن، برداشتی به جا گذاشتن",
-    "en": "leave an impression on",
-    "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Nomen-Verb-Verbindungen",
-    "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library",
-    "nvv": "bei + Dat. einen Eindruck|hinterlassen"
-  },
-  {
     "w": "eine Auswahl treffen",
     "def": "aus mehreren Möglichkeiten einige auswählen",
     "syn": "",
@@ -780,41 +712,6 @@
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
     "sourceType": "library",
     "nvv": "eine Auswahl|treffen"
-  },
-  {
-    "w": "eine Entscheidung treffen",
-    "def": "nach dem Abwägen eine Möglichkeit wählen",
-    "syn": "sich entscheiden",
-    "ex": "Bis Montag muss ich eine Entscheidung über den Studienort treffen.",
-    "fa": "تصمیم گرفتن",
-    "en": "make a decision",
-    "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Nomen-Verb-Verbindungen",
-    "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library",
-    "nvv": "eine Entscheidung|treffen"
-  },
-  {
-    "w": "eine Rolle spielen bei + Dat.",
-    "def": "bei einer Sache von Bedeutung sein",
-    "syn": "",
-    "ex": "Bei der Studienwahl spielt die Entfernung für mich kaum eine Rolle.",
-    "fa": "در چیزی نقش داشتن",
-    "en": "play a role in",
-    "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Nomen-Verb-Verbindungen",
-    "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
-  },
-  {
-    "w": "einen Antrag auf + Akk. stellen",
-    "def": "bei einer Stelle eine formelle Bitte vorbringen",
-    "syn": "",
-    "ex": "Leila stellte einen Antrag auf ein Urlaubssemester.",
-    "fa": "برای چیزی رسماً درخواست دادن",
-    "en": "apply for",
-    "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Nomen-Verb-Verbindungen",
-    "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library",
-    "nvv": "einen Antrag auf + Akk.|stellen"
   },
   {
     "w": "einen Eindruck von + Dat. gewinnen",
@@ -853,18 +750,6 @@
     "nvv": "etw. in Betracht|ziehen"
   },
   {
-    "w": "für + Akk. infrage kommen",
-    "def": "für einen Zweck geeignet sein",
-    "syn": "",
-    "ex": "Für mich kommt nur ein bezahltes Praktikum infrage.",
-    "fa": "برای چیزی گزینهٔ مناسبی بودن",
-    "en": "be an option for",
-    "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Nomen-Verb-Verbindungen",
-    "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library",
-    "nvv": "für + Akk. infrage|kommen"
-  },
-  {
     "w": "An Ihrem Studiengang interessiert mich besonders, dass …",
     "def": "in einer Bewerbung einen konkreten Grund für die Studienwahl nennen",
     "syn": "",
@@ -882,17 +767,6 @@
     "ex": "Bis wann kann ich mein Abschlusszeugnis nachreichen?",
     "fa": "تا چه زمانی می‌توانم … را بعداً تحویل بدهم؟",
     "en": "what is the deadline for submitting … later?",
-    "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Redemittel",
-    "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
-  },
-  {
-    "w": "Dagegen spricht allerdings, dass …",
-    "def": "einen Einwand gegen einen Vorschlag formulieren",
-    "syn": "",
-    "ex": "Dagegen spricht allerdings, dass viele abends arbeiten.",
-    "fa": "البته نکته‌ای که علیه آن وجود دارد این است که …",
-    "en": "One objection, however, is that …",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Redemittel",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
     "sourceType": "library"
@@ -1025,17 +899,6 @@
     "ex": "Im Gegensatz zum Seminar ist das Tutorium freiwillig.",
     "fa": "برخلاف",
     "en": "in contrast to",
-    "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Grammatik im Kontext",
-    "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
-  },
-  {
-    "w": "zwar …, aber …",
-    "def": "eine Aussage machen und sie dann einschränken",
-    "syn": "",
-    "ex": "Das Zimmer ist zwar günstig, aber die Fahrt zur Uni dauert eine Stunde.",
-    "fa": "درست است که …، اما …",
-    "en": "admittedly … but …",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Grammatik im Kontext",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
     "sourceType": "library"

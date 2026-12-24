@@ -162,3 +162,11 @@ Dark category colors; expanded local curated verb bank. No external dataset impo
 - Wrong options prefer the same word class and lesson (class is inferred from the headword).
 - Typed answers no longer require grammar notation, placeholders, plural endings or parenthetical notes.
 - Quick start shuffles cards before queueing. No storage format change.
+
+## 1.9.0 — One review memory
+- FSRS replaces the fixed intervals. Flashcards and vocabulary games update the same records, separately for recognition and recall. Grammar games keep statistics only.
+- New storage key `wq_memory_v1`. Records and game history from 1.8.x are imported once; due dates are kept and old keys are not modified.
+- Older backups restore into the new format. Backups made by 1.9.0 do not restore review records into 1.8.x.
+- The review game now lists only seen words that need recall.
+- Removed 34 duplicate records (same base word and same English and Persian meaning); 1,813 remain. The library guide describes the state before this removal.
+- Removed 24 more duplicates that differed only in word order or grammar notation, and corrected seven entries. Added separate data licence and attribution files.

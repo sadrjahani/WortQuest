@@ -33,17 +33,6 @@
     "sourceType": "library"
   },
   {
-    "w": "die Enttäuschung, -en",
-    "def": "Gefühl, wenn eine Erwartung unerfüllt bleibt",
-    "syn": "",
-    "ex": "Ihre Enttäuschung über die lange Wartezeit kann ich verstehen.",
-    "fa": "سرخوردگی",
-    "en": "disappointment",
-    "tag": "B2 | Service & Dienstleistungen | Beschwerden, Reklamationen & Rückgabe | Grundwortschatz",
-    "l": "b2-service-dienstleistungen-beschwerden-reklamationen-rueckgabe",
-    "sourceType": "library"
-  },
-  {
     "w": "die Erstattung, Erstattungen",
     "def": "Zahlung, durch die jemand Geld zurückbekommt",
     "syn": "Rückzahlung",
@@ -94,17 +83,6 @@
     "ex": "Die Kundin reklamiert den falsch bedruckten Kalender.",
     "fa": "به عیب چیزی اعتراض کردن",
     "en": "report a fault with",
-    "tag": "B2 | Service & Dienstleistungen | Beschwerden, Reklamationen & Rückgabe | Grundwortschatz",
-    "l": "b2-service-dienstleistungen-beschwerden-reklamationen-rueckgabe",
-    "sourceType": "library"
-  },
-  {
-    "w": "sich bei + Dat. über + Akk. beschweren",
-    "def": "jemandem sagen, womit man unzufrieden ist",
-    "syn": "",
-    "ex": "Ich beschwere mich beim Kundendienst über die lange Wartezeit.",
-    "fa": "نزد کسی از چیزی شکایت کردن",
-    "en": "complain to someone about",
     "tag": "B2 | Service & Dienstleistungen | Beschwerden, Reklamationen & Rückgabe | Grundwortschatz",
     "l": "b2-service-dienstleistungen-beschwerden-reklamationen-rueckgabe",
     "sourceType": "library"
@@ -210,18 +188,6 @@
     "l": "b2-service-dienstleistungen-beschwerden-reklamationen-rueckgabe",
     "sourceType": "library",
     "nvv": "Abhilfe|schaffen"
-  },
-  {
-    "w": "eine Beschwerde bei + Dat. einreichen",
-    "def": "sich offiziell an eine zuständige Stelle wenden, um Kritik zu äußern",
-    "syn": "",
-    "ex": "Sie reichte eine Beschwerde bei der Leitung ein.",
-    "fa": "نزد مرجعی شکایت رسمی ثبت کردن",
-    "en": "file a complaint with",
-    "tag": "B2 | Service & Dienstleistungen | Beschwerden, Reklamationen & Rückgabe | Nomen-Verb-Verbindungen",
-    "l": "b2-service-dienstleistungen-beschwerden-reklamationen-rueckgabe",
-    "sourceType": "library",
-    "nvv": "eine Beschwerde bei + Dat.|einreichen"
   },
   {
     "w": "jdm. eine Frist setzen",

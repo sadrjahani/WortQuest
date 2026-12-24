@@ -55,28 +55,6 @@
     "sourceType": "library"
   },
   {
-    "w": "einfühlsam",
-    "def": "aufmerksam für die Gefühle anderer",
-    "syn": "verständnisvoll",
-    "ex": "Ihre einfühlsame Antwort nahm mir die Angst.",
-    "fa": "دلسوز، با ملاحظه احساسات دیگران",
-    "en": "empathetic, compassionate",
-    "tag": "B2 | Körperbewusstsein & Wohlbefinden | Selbstbild & Selbstvertrauen | Erweiterter Wortschatz",
-    "l": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
-    "sourceType": "library"
-  },
-  {
-    "w": "sich (Dat.) etwas zutrauen",
-    "def": "glauben, eine Aufgabe schaffen zu können",
-    "syn": "",
-    "ex": "Inzwischen traue ich mir einen Solotanz zu.",
-    "fa": "خود را قادر به کاری دانستن",
-    "en": "feel capable of",
-    "tag": "B2 | Körperbewusstsein & Wohlbefinden | Selbstbild & Selbstvertrauen | Erweiterter Wortschatz",
-    "l": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
-    "sourceType": "library"
-  },
-  {
     "w": "sich mit + Dat. vergleichen",
     "def": "eigene Eigenschaften an denen anderer messen",
     "syn": "",
@@ -191,7 +169,7 @@
   {
     "w": "den Kopf hängen lassen",
     "def": "den Mut verlieren",
-    "syn": "den Mut verlieren",
+    "syn": "",
     "ex": "Lass nach einem Fehler nicht gleich den Kopf hängen.",
     "fa": "روحیه را باختن",
     "en": "lose heart",

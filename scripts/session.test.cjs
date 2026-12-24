@@ -13,7 +13,7 @@ const context = vm.createContext({ Date, console });
 vm.runInContext(`
 const norm=s=>s.trim().normalize('NFC').toLowerCase().replace(/\\s+/g,' ');
 const key=w=>norm(w.w);
-let mode='fa',translationLang='fa',sessionTranslation='fa',words=[],hist={},selected=new Set();
+let mode='fa',translationLang='fa',sessionTranslation='fa',words=[],hist={},studyReviews={},selected=new Set();
 let errorsOnly=false;
 const lessonLabels=Object.create(null),sampleNames=new Set(['Sample']);
 const libraryCatalog=new Map([['legacy-key',{level:'B2',title:'Synthetic topic'}]]);
@@ -66,6 +66,10 @@ test('pair pool removes ambiguous identical terms and meanings', () => {
 test('game pool applies selected lesson, eligibility, mistakes and due review without changing the game mode', () => {
   run(`words=[{w:'der Test',fa:'آزمون',l:'A'},{w:'die Probe',fa:'نمونه',l:'A'},{w:'lernen',fa:'یاد گرفتن',l:'A'},{w:'das Buch',fa:'کتاب',l:'B'}];
     selected=new Set(['A']);hist={'der test':{missed:true,due:0},'die probe':{missed:false,due:Date.now()+86400000},lernen:{missed:false,due:0}};mode='fa'`);
+  run(`studyReviews={};
+    for(const w of [words[0],words[2]])studyReviews[studyReviewKey(w,'fa','forward')]={};
+    studyReviews[studyReviewKey(words[1],'fa','forward')]={};
+    studyReviews[studyReviewKey(words[1],'fa','reverse')]={due:Date.now()+86400000}`);
   assert.equal(run("gamePool('article').length"),2);
   assert.equal(run('mode'),'fa');
   assert.equal(run("gamePool('review').length"),2);

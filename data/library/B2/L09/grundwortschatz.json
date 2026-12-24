@@ -1,33 +1,11 @@
 [
   {
-    "w": "die Gliederung, -en",
-    "def": "Die Anordnung der Teile eines Textes.",
-    "syn": "die Struktur",
-    "ex": "Eine klare Gliederung hilft beim Schreiben des Berichts.",
-    "fa": "ساختار؛ طرح کلی",
-    "en": "outline",
-    "l": "demo-b2-uni-grundwortschatz",
-    "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
-  },
-  {
     "w": "der Beleg, -e",
     "def": "Etwas, das eine Aussage stützt.",
     "syn": "der Nachweis",
     "ex": "Für diese Behauptung fehlt noch ein Beleg.",
     "fa": "شاهد؛ مدرک",
     "en": "piece of evidence",
-    "l": "demo-b2-uni-grundwortschatz",
-    "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
-  },
-  {
-    "w": "die Stichprobe, -n",
-    "def": "Eine Auswahl aus einer größeren Gruppe.",
-    "syn": "die Teilauswahl",
-    "ex": "Die Stichprobe umfasst Personen aus drei Studiengängen.",
-    "fa": "نمونه آماری",
-    "en": "sample",
     "l": "demo-b2-uni-grundwortschatz",
     "tag": "B2 · An der Uni · Original demo",
     "sourceType": "library"

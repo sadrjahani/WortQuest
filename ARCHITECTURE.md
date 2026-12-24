@@ -37,3 +37,6 @@ A presentation-only guide describes the existing XLSX schema and optional fields
 
 ### Catalogue display order (1.8.3)
 Topic order is presentation-only metadata shared by a topic’s packs. The ready-made library stably sorts a copy of its entries before grouping; unknown ranks sort last. Personal/practice views, original word arrays, default selections and storage contracts are unchanged. Manifest/embedded metadata parity and consistent group ranks are checked at packaging time.
+
+## Review memory (1.9.0)
+`wq_memory_v1` maps translation language, direction, term and meaning to an FSRS card. ts-fsrs 5.4.2 is inlined in `index.html` so the standalone file works offline. `wq_hist` holds answer statistics only.

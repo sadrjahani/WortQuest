@@ -1,27 +1,5 @@
 [
   {
-    "w": "die Sprechstunde, -n",
-    "def": "Ein festgelegter Zeitraum für persönliche Beratung.",
-    "syn": "der Beratungstermin",
-    "ex": "Nora geht am Dienstag in die Sprechstunde der Betreuerin.",
-    "fa": "ساعت مشاوره",
-    "en": "office hours",
-    "l": "demo-b2-uni-studium",
-    "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
-  },
-  {
-    "w": "die Prüfungsordnung, -en",
-    "def": "Regeln über Prüfungen und Studienleistungen.",
-    "syn": "das Prüfungsregelwerk",
-    "ex": "Vor der Wahl des Moduls liest Erik die Prüfungsordnung.",
-    "fa": "آیین‌نامه امتحانات",
-    "en": "examination regulations",
-    "l": "demo-b2-uni-studium",
-    "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
-  },
-  {
     "w": "der Belegplan, Belegpläne",
     "def": "Eine Übersicht geplanter Lehrveranstaltungen.",
     "syn": "der Kursplan",
@@ -61,17 +39,6 @@
     "ex": "Jana lädt ihre Einschreibebescheinigung aus dem Portal herunter.",
     "fa": "گواهی ثبت‌نام دانشگاه",
     "en": "certificate of enrolment",
-    "l": "demo-b2-uni-studium",
-    "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
-  },
-  {
-    "w": "die Rückmeldung, -en",
-    "def": "Die Bestätigung, dass das Studium im nächsten Semester weitergeht; auch Feedback.",
-    "syn": "die Bestätigung",
-    "ex": "Die Rückmeldung für das nächste Semester ist bis Freitag möglich.",
-    "fa": "تمدید ثبت‌نام؛ بازخورد",
-    "en": "re-enrolment; feedback",
     "l": "demo-b2-uni-studium",
     "tag": "B2 · An der Uni · Original demo",
     "sourceType": "library"

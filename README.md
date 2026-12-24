@@ -2,7 +2,7 @@
 
 WortQuest is a local-first German vocabulary learning game with flashcards, quizzes and grammar practice, designed for short, focused study sessions.
 
-**Version 1.8.9 — Public beta**
+**Version 1.9.0 — Public beta**
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-WortQuest-176B70?style=for-the-badge)](https://sadrjahani.github.io/WortQuest/)
 
@@ -12,7 +12,7 @@ WortQuest is a local-first German vocabulary learning game with flashcards, quiz
 2. Choose **Quick start** for ten flashcards, or open **Library** to choose a topic or add your own vocabulary.
 3. Choose **Flashcards** or **Practice**. Set your meaning language and number of words, then start.
 
-The built-in library contains 1,847 records across ten B2 topics: **Freundschaft & soziale Kontakte** (189 records), **Beruf & Arbeitswelt** (209), **Medien & Kommunikation** (212), **Bildung & Berufsorientierung** (95), **Körperbewusstsein & Wohlbefinden** (113), **Stadtleben & Mobilität** (125), **Partnerschaft & Familie** (127), **Ernährung & Lebensstil** (144), **Studium & Hochschule** (492, including 56 existing supplementary records), and **Service & Dienstleistungen** (141). Open a topic to select individual sections, or tick **Select topic** to select the full topic. A mixed checkbox means only some sections are selected. Additional practice examples are available for grammar activities. No account is needed.
+The built-in library contains 1,710 records across ten B2 topics: **Freundschaft & soziale Kontakte** (189 records), **Beruf & Arbeitswelt** (202), **Medien & Kommunikation** (201), **Bildung & Berufsorientierung** (92), **Körperbewusstsein & Wohlbefinden** (103), **Stadtleben & Mobilität** (123), **Partnerschaft & Familie** (110), **Ernährung & Lebensstil** (136), **Studium & Hochschule** (436, including 49 existing supplementary records), and **Service & Dienstleistungen** (118). Open a topic to select individual sections, or tick **Select topic** to select the full topic. A mixed checkbox means only some sections are selected. Additional practice examples are available for grammar activities. No account is needed.
 
 ## Add your own vocabulary
 
@@ -57,7 +57,7 @@ The same file chooser accepts WortQuest's `*.private-library.json` format for pr
 - German ↔ English and German ↔ Persian vocabulary activities; German definitions and examples.
 - Separate library, activities, focused session and result screens.
 - Choose 5, 10, 20, 30, 50 or 100 cards or questions. Matching and memory use at most eight pairs.
-- German-first or meaning-first flashcards, reveal, three recall ratings and optional due-card review. Review scheduling uses a simple heuristic, not FSRS.
+- German-first or meaning-first flashcards, reveal, three recall ratings and optional due-card review. Flashcards and vocabulary games share one FSRS schedule (ts-fsrs 5.4.2, MIT, default parameters), tracked separately for recognition and recall.
 - Game results, targeted mistake journal, local progress and backup/restore.
 - Light/dark themes, partial English/German/Persian UI localization and responsive layouts.
 
@@ -88,6 +88,7 @@ GitHub Pages: Settings → Pages → Deploy from a branch → main / root. Check
 
 Progress and imported vocabulary are stored locally in the browser. There is no account, backend or synchronization. Export a backup before moving browsers or devices. Speech synthesis depends on browser/OS voices; offline processing is not guaranteed.
 
-The [MIT license](LICENSE) covers the project code and independently authored starter content, including the example workbook. The friendship pack was supplied for the independent WortQuest App catalogue; its provenance and review limits are documented in [the library guide](docs/LIBRARY.md). It does not license private imports or external teaching materials. The separate class-derived review candidate is not distributed in this package. See [content provenance](docs/LIBRARY.md) for the public/private content policy.
+The [MIT license](LICENSE) covers the project code and the example workbook. Vocabulary data is covered by [data/LICENSE.md](data/LICENSE.md). The friendship pack was supplied for the independent WortQuest App catalogue; its provenance and review limits are documented in [the library guide](docs/LIBRARY.md). It does not license private imports or external teaching materials. The separate class-derived review candidate is not distributed in this package. See [content provenance](docs/LIBRARY.md) for the public/private content policy.
 
 The current tree replaces older bundled materials, but a normal Git update does not remove older commits, releases, copies or forks. Review the history separately if old content rights are unclear.
+

@@ -177,11 +177,11 @@
   },
   {
     "w": "jdm. etw. (Akk.) vermitteln",
-    "def": "dafür sorgen, dass zwei Seiten miteinander in Kontakt kommen",
+    "def": "als Mittelsperson dafür sorgen, dass jemand etwas bekommt",
     "syn": "",
     "ex": "Die Zentrale vermittelt uns eine Haushaltshilfe.",
-    "fa": "واسطهٔ معرفی شدن",
-    "en": "put someone in touch with",
+    "fa": "چیزی یا کسی را برای فردی پیدا و معرفی کردن",
+    "en": "arrange something for someone",
     "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Erweiterter Wortschatz",
     "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
     "sourceType": "library"
@@ -257,18 +257,6 @@
     "coll": "nach dem Rechten|sehen"
   },
   {
-    "w": "etw. in Auftrag geben",
-    "def": "jemanden offiziell mit einer Arbeit betrauen",
-    "syn": "",
-    "ex": "Wir haben die Reinigung in Auftrag gegeben.",
-    "fa": "انجام کاری را سفارش دادن",
-    "en": "commission work",
-    "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Nomen-Verb-Verbindungen",
-    "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
-    "sourceType": "library",
-    "nvv": "etw. in Auftrag|geben"
-  },
-  {
     "w": "etwas in Anspruch nehmen",
     "def": "ein Angebot für sich nutzen",
     "syn": "nutzen",
@@ -279,18 +267,6 @@
     "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
     "sourceType": "library",
     "nvv": "etwas in Anspruch|nehmen"
-  },
-  {
-    "w": "jdm. zur Verfügung stehen",
-    "def": "von jemandem genutzt werden können",
-    "syn": "",
-    "ex": "Ihnen steht ein Ersatzwagen zur Verfügung.",
-    "fa": "در اختیار کسی بودن",
-    "en": "be available to",
-    "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Nomen-Verb-Verbindungen",
-    "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
-    "sourceType": "library",
-    "nvv": "jdm. zur Verfügung|stehen"
   },
   {
     "w": "Der Vorteil gegenüber … besteht darin, dass …",
@@ -337,17 +313,6 @@
     "sourceType": "library"
   },
   {
-    "w": "das Ehrenamt, Ehrenämter",
-    "def": "freiwillig übernommene Aufgabe für die Gemeinschaft, meist ohne Lohn",
-    "syn": "",
-    "ex": "Durch ihr Ehrenamt bringt sie Bücher zu älteren Menschen.",
-    "fa": "مسئولیت داوطلبانه",
-    "en": "voluntary role",
-    "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Wortfamilien",
-    "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
-    "sourceType": "library"
-  },
-  {
     "w": "das Engagement (Sg.)",
     "def": "persönlicher Einsatz für eine Sache",
     "syn": "",
@@ -364,18 +329,7 @@
     "syn": "",
     "ex": "Sie liest ehrenamtlich in einer Kinderklinik vor.",
     "fa": "داوطلبانه و معمولاً بدون دستمزد",
-    "en": "voluntarily",
-    "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Wortfamilien",
-    "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
-    "sourceType": "library"
-  },
-  {
-    "w": "sich für + Akk. engagieren",
-    "def": "sich aktiv für eine Sache einsetzen",
-    "syn": "",
-    "ex": "Wir engagieren uns für kostenlose Lesepatenschaften.",
-    "fa": "فعالانه برای چیزی تلاش کردن",
-    "en": "get involved in",
+    "en": "on a voluntary basis",
     "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Wortfamilien",
     "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
     "sourceType": "library"
@@ -387,17 +341,6 @@
     "ex": "Es wird rund um die Uhr gearbeitet. Auch nachts wird gearbeitet.",
     "fa": "کار انجام می‌شود، مجهول بدون فاعل",
     "en": "work is being done",
-    "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Grammatik im Kontext",
-    "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
-    "sourceType": "library"
-  },
-  {
-    "w": "sich + Infinitiv lassen (Möglichkeit)",
-    "def": "ausdrücken, dass etwas möglich ist",
-    "syn": "",
-    "ex": "Die Abholung lässt sich kurzfristig verschieben.",
-    "fa": "امکان انجام کاری وجود داشتن",
-    "en": "can be done",
     "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Grammatik im Kontext",
     "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
     "sourceType": "library"

@@ -55,17 +55,6 @@
     "sourceType": "library"
   },
   {
-    "w": "Ich sehe das etwas anders",
-    "def": "Drückt einen höflichen Widerspruch aus.",
-    "syn": "Ich habe eine andere Sicht darauf",
-    "ex": "Ich sehe das etwas anders, weil die Zahlen aus zwei Jahren stammen.",
-    "fa": "دیدگاه من کمی متفاوت است",
-    "en": "I see it a little differently",
-    "l": "demo-b2-uni-unterricht",
-    "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
-  },
-  {
     "w": "Könnten Sie das konkretisieren?",
     "def": "Bittet um eine genauere Beschreibung.",
     "syn": "Könnten Sie das genauer erklären?",

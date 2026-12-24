@@ -37,7 +37,7 @@
     {
       "id": "studium",
       "path": "B2/L09/studium.json",
-      "count": 8,
+      "count": 5,
       "lessonKey": "demo-b2-uni-studium",
       "level": "B2",
       "title": "Studium & Hochschule · Zusatz: Studienalltag",
@@ -48,7 +48,7 @@
     {
       "id": "unterricht",
       "path": "B2/L09/unterricht.json",
-      "count": 8,
+      "count": 7,
       "lessonKey": "demo-b2-uni-unterricht",
       "level": "B2",
       "title": "Studium & Hochschule · Zusatz: Kommunikation & Redemittel",
@@ -59,7 +59,7 @@
     {
       "id": "grundwortschatz",
       "path": "B2/L09/grundwortschatz.json",
-      "count": 8,
+      "count": 6,
       "lessonKey": "demo-b2-uni-grundwortschatz",
       "level": "B2",
       "title": "Studium & Hochschule · Zusatz: Grundwortschatz",
@@ -70,7 +70,7 @@
     {
       "id": "erweitert",
       "path": "B2/L09/erweitert.json",
-      "count": 8,
+      "count": 7,
       "lessonKey": "demo-b2-uni-erweitert",
       "level": "B2",
       "title": "Studium & Hochschule · Zusatz: Erweiterter Wortschatz",
@@ -141,7 +141,7 @@
     {
       "id": "b2-arbeitswelt-aufgabenbereiche",
       "path": "B2/arbeitswelt/aufgabenbereiche.json",
-      "count": 50,
+      "count": 49,
       "lessonKey": "b2-arbeitswelt-aufgabenbereiche",
       "level": "B2",
       "title": "Beruf & Arbeitswelt · Berufe & Aufgabenbereiche",
@@ -153,7 +153,7 @@
     {
       "id": "b2-arbeitswelt-bueroorganisation",
       "path": "B2/arbeitswelt/bueroorganisation.json",
-      "count": 40,
+      "count": 39,
       "lessonKey": "b2-arbeitswelt-bueroorganisation",
       "level": "B2",
       "title": "Beruf & Arbeitswelt · Arbeitsalltag & Büroorganisation",
@@ -165,7 +165,7 @@
     {
       "id": "b2-arbeitswelt-kommunikation",
       "path": "B2/arbeitswelt/kommunikation.json",
-      "count": 48,
+      "count": 44,
       "lessonKey": "b2-arbeitswelt-kommunikation",
       "level": "B2",
       "title": "Beruf & Arbeitswelt · Zusammenarbeit & berufliche Kommunikation",
@@ -177,7 +177,7 @@
     {
       "id": "b2-arbeitswelt-arbeitsbedingungen",
       "path": "B2/arbeitswelt/arbeitsbedingungen.json",
-      "count": 39,
+      "count": 38,
       "lessonKey": "b2-arbeitswelt-arbeitsbedingungen",
       "level": "B2",
       "title": "Beruf & Arbeitswelt · Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz",
@@ -213,7 +213,7 @@
     {
       "id": "b2-medien-nachrichten",
       "path": "B2/medien/nachrichten.json",
-      "count": 44,
+      "count": 43,
       "lessonKey": "b2-medien-nachrichten",
       "level": "B2",
       "title": "Medien & Kommunikation · Nachrichten & Informationsquellen",
@@ -237,7 +237,7 @@
     {
       "id": "b2-medien-unterhaltung",
       "path": "B2/medien/unterhaltung.json",
-      "count": 47,
+      "count": 45,
       "lessonKey": "b2-medien-unterhaltung",
       "level": "B2",
       "title": "Medien & Kommunikation · Film, Fernsehen & Unterhaltung",
@@ -249,7 +249,7 @@
     {
       "id": "b2-medien-medienkompetenz",
       "path": "B2/medien/medienkompetenz.json",
-      "count": 47,
+      "count": 39,
       "lessonKey": "b2-medien-medienkompetenz",
       "level": "B2",
       "title": "Medien & Kommunikation · Digitale Kommunikation & Medienkompetenz",
@@ -261,7 +261,7 @@
     {
       "id": "b2-bildung-zukunftsplaene",
       "path": "B2/bildung/zukunftsplaene.json",
-      "count": 19,
+      "count": 18,
       "lessonKey": "b2-bildung-zukunftsplaene",
       "level": "B2",
       "title": "Bildung & Berufsorientierung · Schulabschluss & Zukunftspläne",
@@ -285,7 +285,7 @@
     {
       "id": "b2-bildung-berufswahl",
       "path": "B2/bildung/berufswahl.json",
-      "count": 23,
+      "count": 22,
       "lessonKey": "b2-bildung-berufswahl",
       "level": "B2",
       "title": "Bildung & Berufsorientierung · Berufswahl & Einstieg ins Berufsleben",
@@ -309,7 +309,7 @@
     {
       "id": "b2-bildung-persoenliche-entwicklung",
       "path": "B2/bildung/persoenliche-entwicklung.json",
-      "count": 17,
+      "count": 16,
       "lessonKey": "b2-bildung-persoenliche-entwicklung",
       "level": "B2",
       "title": "Bildung & Berufsorientierung · Freiwilligenarbeit & persönliche Entwicklung",
@@ -333,7 +333,7 @@
     {
       "id": "b2-koerperbewusstsein-schoenheitsideale",
       "path": "B2/koerperbewusstsein/schoenheitsideale.json",
-      "count": 24,
+      "count": 19,
       "lessonKey": "b2-koerperbewusstsein-schoenheitsideale",
       "level": "B2",
       "title": "Körperbewusstsein & Wohlbefinden · Schönheitsideale & gesellschaftliche Erwartungen",
@@ -357,7 +357,7 @@
     {
       "id": "b2-koerperbewusstsein-bewegung-wohlbefinden",
       "path": "B2/koerperbewusstsein/bewegung-wohlbefinden.json",
-      "count": 35,
+      "count": 32,
       "lessonKey": "b2-koerperbewusstsein-bewegung-wohlbefinden",
       "level": "B2",
       "title": "Körperbewusstsein & Wohlbefinden · Bewegung & körperliches Wohlbefinden",
@@ -369,7 +369,7 @@
     {
       "id": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
       "path": "B2/koerperbewusstsein/selbstbild-selbstvertrauen.json",
-      "count": 18,
+      "count": 16,
       "lessonKey": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
       "level": "B2",
       "title": "Körperbewusstsein & Wohlbefinden · Selbstbild & Selbstvertrauen",
@@ -405,7 +405,7 @@
     {
       "id": "b2-stadtleben-verkehr-mobilitaet",
       "path": "B2/stadtleben/verkehr-mobilitaet.json",
-      "count": 25,
+      "count": 24,
       "lessonKey": "b2-stadtleben-verkehr-mobilitaet",
       "level": "B2",
       "title": "Stadtleben & Mobilität · Verkehr & nachhaltige Mobilität",
@@ -417,7 +417,7 @@
     {
       "id": "b2-stadtleben-kultur-freizeit",
       "path": "B2/stadtleben/kultur-freizeit.json",
-      "count": 20,
+      "count": 19,
       "lessonKey": "b2-stadtleben-kultur-freizeit",
       "level": "B2",
       "title": "Stadtleben & Mobilität · Kultur & Freizeit in der Stadt",
@@ -441,7 +441,7 @@
     {
       "id": "b2-partnerschaft-familie-partnerschaft-beziehungsformen",
       "path": "B2/partnerschaft-familie/partnerschaft-beziehungsformen.json",
-      "count": 27,
+      "count": 23,
       "lessonKey": "b2-partnerschaft-familie-partnerschaft-beziehungsformen",
       "level": "B2",
       "title": "Partnerschaft & Familie · Partnerschaft & Beziehungsformen",
@@ -465,7 +465,7 @@
     {
       "id": "b2-partnerschaft-familie-zusammenleben-alltag",
       "path": "B2/partnerschaft-familie/zusammenleben-alltag.json",
-      "count": 17,
+      "count": 14,
       "lessonKey": "b2-partnerschaft-familie-zusammenleben-alltag",
       "level": "B2",
       "title": "Partnerschaft & Familie · Zusammenleben & Alltagsorganisation",
@@ -477,7 +477,7 @@
     {
       "id": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
       "path": "B2/partnerschaft-familie/gefuehle-beduerfnisse-konflikte.json",
-      "count": 32,
+      "count": 25,
       "lessonKey": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
       "level": "B2",
       "title": "Partnerschaft & Familie · Gefühle, Bedürfnisse & Konfliktlösung",
@@ -489,7 +489,7 @@
     {
       "id": "b2-partnerschaft-familie-fernbeziehungen-interkulturelle-familien",
       "path": "B2/partnerschaft-familie/fernbeziehungen-interkulturelle-familien.json",
-      "count": 25,
+      "count": 22,
       "lessonKey": "b2-partnerschaft-familie-fernbeziehungen-interkulturelle-familien",
       "level": "B2",
       "title": "Partnerschaft & Familie · Fernbeziehungen & interkulturelle Familien",
@@ -513,7 +513,7 @@
     {
       "id": "b2-ernaehrung-lebensstil-ernaehrungsformen",
       "path": "B2/ernaehrung-lebensstil/ernaehrungsformen.json",
-      "count": 29,
+      "count": 28,
       "lessonKey": "b2-ernaehrung-lebensstil-ernaehrungsformen",
       "level": "B2",
       "title": "Ernährung & Lebensstil · Ernährungsformen & ausgewogene Ernährung",
@@ -537,7 +537,7 @@
     {
       "id": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
       "path": "B2/ernaehrung-lebensstil/konsumverhalten-werbung.json",
-      "count": 35,
+      "count": 32,
       "lessonKey": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
       "level": "B2",
       "title": "Ernährung & Lebensstil · Konsumverhalten & Lebensmittelwerbung",
@@ -549,7 +549,7 @@
     {
       "id": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
       "path": "B2/ernaehrung-lebensstil/nachhaltigkeit-lebensmittelverschwendung.json",
-      "count": 35,
+      "count": 31,
       "lessonKey": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
       "level": "B2",
       "title": "Ernährung & Lebensstil · Nachhaltigkeit & Lebensmittelverschwendung",
@@ -561,7 +561,7 @@
     {
       "id": "b2-studium-hochschule-hochschulsystem-studiengaenge",
       "path": "B2/studium-hochschule/hochschulsystem-studiengaenge.json",
-      "count": 48,
+      "count": 45,
       "lessonKey": "b2-studium-hochschule-hochschulsystem-studiengaenge",
       "level": "B2",
       "title": "Studium & Hochschule · Hochschulsystem & Studiengänge",
@@ -573,7 +573,7 @@
     {
       "id": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
       "path": "B2/studium-hochschule/studienwahl-bewerbung-zulassung.json",
-      "count": 93,
+      "count": 81,
       "lessonKey": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
       "level": "B2",
       "title": "Studium & Hochschule · Studienwahl, Bewerbung & Zulassung",
@@ -585,7 +585,7 @@
     {
       "id": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
       "path": "B2/studium-hochschule/lehrveranstaltungen-studienalltag.json",
-      "count": 138,
+      "count": 119,
       "lessonKey": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
       "level": "B2",
       "title": "Studium & Hochschule · Lehrveranstaltungen & Studienalltag",
@@ -597,7 +597,7 @@
     {
       "id": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
       "path": "B2/studium-hochschule/wissenschaftliches-arbeiten-pruefungen.json",
-      "count": 88,
+      "count": 81,
       "lessonKey": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
       "level": "B2",
       "title": "Studium & Hochschule · Wissenschaftliches Arbeiten & Prüfungen",
@@ -609,7 +609,7 @@
     {
       "id": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
       "path": "B2/studium-hochschule/studienfinanzierung-studentisches-leben.json",
-      "count": 69,
+      "count": 61,
       "lessonKey": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
       "level": "B2",
       "title": "Studium & Hochschule · Studienfinanzierung & studentisches Leben",
@@ -621,7 +621,7 @@
     {
       "id": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
       "path": "B2/service-dienstleistungen/dienstleistungen-serviceangebote.json",
-      "count": 36,
+      "count": 31,
       "lessonKey": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
       "level": "B2",
       "title": "Service & Dienstleistungen · Dienstleistungen & Serviceangebote",
@@ -633,7 +633,7 @@
     {
       "id": "b2-service-dienstleistungen-kundenberatung-kundenzufriedenheit",
       "path": "B2/service-dienstleistungen/kundenberatung-kundenzufriedenheit.json",
-      "count": 19,
+      "count": 16,
       "lessonKey": "b2-service-dienstleistungen-kundenberatung-kundenzufriedenheit",
       "level": "B2",
       "title": "Service & Dienstleistungen · Kundenberatung & Kundenzufriedenheit",
@@ -645,7 +645,7 @@
     {
       "id": "b2-service-dienstleistungen-bestellungen-vertraege-bezahlung",
       "path": "B2/service-dienstleistungen/bestellungen-vertraege-bezahlung.json",
-      "count": 35,
+      "count": 29,
       "lessonKey": "b2-service-dienstleistungen-bestellungen-vertraege-bezahlung",
       "level": "B2",
       "title": "Service & Dienstleistungen · Bestellungen, Verträge & Bezahlung",
@@ -657,7 +657,7 @@
     {
       "id": "b2-service-dienstleistungen-beschwerden-reklamationen-rueckgabe",
       "path": "B2/service-dienstleistungen/beschwerden-reklamationen-rueckgabe.json",
-      "count": 24,
+      "count": 21,
       "lessonKey": "b2-service-dienstleistungen-beschwerden-reklamationen-rueckgabe",
       "level": "B2",
       "title": "Service & Dienstleistungen · Beschwerden, Reklamationen & Rückgabe",
@@ -669,7 +669,7 @@
     {
       "id": "b2-service-dienstleistungen-informationsdienste-digitale-services",
       "path": "B2/service-dienstleistungen/informationsdienste-digitale-services.json",
-      "count": 27,
+      "count": 21,
       "lessonKey": "b2-service-dienstleistungen-informationsdienste-digitale-services",
       "level": "B2",
       "title": "Service & Dienstleistungen · Informationsdienste & digitale Services",

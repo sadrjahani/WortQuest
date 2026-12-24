@@ -99,17 +99,6 @@
     "sourceType": "library"
   },
   {
-    "w": "das Wohlbefinden (Sg.)",
-    "def": "Zustand, in dem man sich körperlich und seelisch gut fühlt",
-    "syn": "",
-    "ex": "Spaziergänge am Wasser fördern mein Wohlbefinden.",
-    "fa": "احساس تندرستی و آسایش",
-    "en": "well-being",
-    "tag": "B2 | Körperbewusstsein & Wohlbefinden | Bewegung & körperliches Wohlbefinden | Grundwortschatz",
-    "l": "b2-koerperbewusstsein-bewegung-wohlbefinden",
-    "sourceType": "library"
-  },
-  {
     "w": "es mit + Dat. übertreiben",
     "def": "von etwas mehr tun, als sinnvoll ist",
     "syn": "",
@@ -165,17 +154,6 @@
     "sourceType": "library"
   },
   {
-    "w": "auf + Akk. eingehen",
-    "def": "etwas aufgreifen und passend darauf reagieren",
-    "syn": "",
-    "ex": "Die Kursleiterin ging auf meine Wünsche ein.",
-    "fa": "به موضوعی توجه و واکنش نشان دادن",
-    "en": "respond to",
-    "tag": "B2 | Körperbewusstsein & Wohlbefinden | Bewegung & körperliches Wohlbefinden | Erweiterter Wortschatz",
-    "l": "b2-koerperbewusstsein-bewegung-wohlbefinden",
-    "sourceType": "library"
-  },
-  {
     "w": "sich vor + Dat. aufwärmen",
     "def": "den Körper mit leichten Bewegungen auf Sport vorbereiten",
     "syn": "",
@@ -193,17 +171,6 @@
     "ex": "Wie kann ich beim Sport Verletzungen vorbeugen?",
     "fa": "از چیزی پیشگیری کردن",
     "en": "help prevent",
-    "tag": "B2 | Körperbewusstsein & Wohlbefinden | Bewegung & körperliches Wohlbefinden | Erweiterter Wortschatz",
-    "l": "b2-koerperbewusstsein-bewegung-wohlbefinden",
-    "sourceType": "library"
-  },
-  {
-    "w": "sich von + Dat. erholen",
-    "def": "nach einer Belastung wieder Kraft gewinnen",
-    "syn": "",
-    "ex": "Nach zwei Tagen hatte ich mich vom Lauf erholt.",
-    "fa": "پس از فعالیت تجدید قوا کردن",
-    "en": "recover from",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Bewegung & körperliches Wohlbefinden | Erweiterter Wortschatz",
     "l": "b2-koerperbewusstsein-bewegung-wohlbefinden",
     "sourceType": "library"

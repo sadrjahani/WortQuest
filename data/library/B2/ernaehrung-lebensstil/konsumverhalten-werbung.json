@@ -143,17 +143,6 @@
     "sourceType": "library"
   },
   {
-    "w": "sich (Dat.) etwas (Akk.) leisten",
-    "def": "genug Geld für einen Kauf haben und es dafür ausgeben",
-    "syn": "",
-    "ex": "Wir leisten uns gelegentlich Käse vom Wochenmarkt.",
-    "fa": "استطاعت خرید چیزی را داشتن و آن را خریدن",
-    "en": "afford something",
-    "tag": "B2 | Ernährung & Lebensstil | Konsumverhalten & Lebensmittelwerbung | Erweiterter Wortschatz",
-    "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
-    "sourceType": "library"
-  },
-  {
     "w": "jdn. verwirren",
     "def": "es jemandem schwer machen, etwas zu verstehen",
     "syn": "durcheinanderbringen",
@@ -171,17 +160,6 @@
     "ex": "Mich spricht die schlichte Gestaltung der Packung an.",
     "fa": "جذب کردن، به دل نشستن",
     "en": "to appeal to someone",
-    "tag": "B2 | Ernährung & Lebensstil | Konsumverhalten & Lebensmittelwerbung | Erweiterter Wortschatz",
-    "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
-    "sourceType": "library"
-  },
-  {
-    "w": "sich bei + Dat. über + Akk. beschweren",
-    "def": "einer Person oder Stelle sagen, womit man unzufrieden ist",
-    "syn": "",
-    "ex": "Ich beschwere mich beim Lieferdienst über die beschädigte Packung.",
-    "fa": "نزد کسی از چیزی شکایت کردن",
-    "en": "complain to someone about something",
     "tag": "B2 | Ernährung & Lebensstil | Konsumverhalten & Lebensmittelwerbung | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
     "sourceType": "library"
@@ -230,18 +208,6 @@
     "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
     "sourceType": "library",
     "nvv": "einer Bitte (Dat.)|nachkommen"
-  },
-  {
-    "w": "Einfluss auf + Akk. nehmen",
-    "def": "eine Entscheidung oder Entwicklung mitbestimmen",
-    "syn": "beeinflussen",
-    "ex": "Mit Farben nimmt die Werbung Einfluss auf unsere Kaufentscheidung.",
-    "fa": "بر چیزی اثر گذاشتن",
-    "en": "influence",
-    "tag": "B2 | Ernährung & Lebensstil | Konsumverhalten & Lebensmittelwerbung | Nomen-Verb-Verbindungen",
-    "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
-    "sourceType": "library",
-    "nvv": "Einfluss auf + Akk.|nehmen"
   },
   {
     "w": "eine Beschwerde bei + Dat. einreichen",

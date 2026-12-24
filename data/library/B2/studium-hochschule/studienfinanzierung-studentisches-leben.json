@@ -33,17 +33,6 @@
     "sourceType": "library"
   },
   {
-    "w": "das Praktikum, Praktika",
-    "def": "begrenzte Zeit zum Sammeln beruflicher Erfahrung",
-    "syn": "",
-    "ex": "Im Praktikum betreue ich den Newsletter.",
-    "fa": "کارآموزی",
-    "en": "internship",
-    "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Grundwortschatz",
-    "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
-  },
-  {
     "w": "das Stipendium, Stipendien",
     "def": "finanzielle Unterstützung für Studium oder Forschung",
     "syn": "",
@@ -116,17 +105,6 @@
     "ex": "Die Finanzierung des Projekts ist gesichert.",
     "fa": "تأمین مالی",
     "en": "funding",
-    "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Grundwortschatz",
-    "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
-  },
-  {
-    "w": "die Lebenshaltungskosten (Pl.)",
-    "def": "Ausgaben für den täglichen Bedarf",
-    "syn": "",
-    "ex": "Die Lebenshaltungskosten unterscheiden sich je nach Stadt.",
-    "fa": "هزینه‌های زندگی، مخارج معیشت",
-    "en": "cost of living, living expenses",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Grundwortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
     "sourceType": "library"
@@ -209,17 +187,6 @@
     "sourceType": "library"
   },
   {
-    "w": "der Auslandsaufenthalt, -e",
-    "def": "Zeit, die man in einem anderen Land verbringt",
-    "syn": "",
-    "ex": "Ich plane einen längeren Auslandsaufenthalt.",
-    "fa": "اقامت در خارج",
-    "en": "stay abroad",
-    "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Erweiterter Wortschatz",
-    "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
-  },
-  {
     "w": "der Stipendiengeber, -",
     "def": "Person oder Einrichtung, die ein Stipendium vergibt",
     "syn": "",
@@ -270,17 +237,6 @@
     "ex": "Der Zinssatz gilt für ein Jahr.",
     "fa": "نرخ بهره، نرخ سود",
     "en": "interest rate",
-    "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Erweiterter Wortschatz",
-    "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
-  },
-  {
-    "w": "der Zuschuss, Zuschüsse",
-    "def": "Geld, das einen Teil bestimmter Kosten decken soll",
-    "syn": "",
-    "ex": "Für die Fahrt zur Sommerschule erhielt ich einen Zuschuss.",
-    "fa": "کمک‌هزینه برای بخشی از مخارج",
-    "en": "subsidy",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
     "sourceType": "library"
@@ -451,17 +407,6 @@
     "sourceType": "library"
   },
   {
-    "w": "zunehmen",
-    "def": "größer oder mehr werden",
-    "syn": "",
-    "ex": "Die Zahl der Bewerbungen nimmt zu.",
-    "fa": "افزایش یافتن",
-    "en": "increase",
-    "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Erweiterter Wortschatz",
-    "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
-  },
-  {
     "w": "über die Runden kommen",
     "def": "mit knappen Mitteln auskommen",
     "syn": "zurechtkommen",
@@ -591,18 +536,6 @@
     "coll": "interkulturelle Kompetenzen|stärken"
   },
   {
-    "w": "Kontakte knüpfen",
-    "def": "neue persönliche Verbindungen herstellen",
-    "syn": "",
-    "ex": "Auf der Tagung knüpfte sie erste Kontakte.",
-    "fa": "ارتباط برقرار کردن، شبکه‌سازی کردن",
-    "en": "make contacts, network",
-    "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Kollokationen",
-    "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library",
-    "coll": "Kontakte|knüpfen"
-  },
-  {
     "w": "mit Unterstützung rechnen",
     "def": "erwarten, dass jemand hilft",
     "syn": "",
@@ -698,18 +631,6 @@
     "nvv": "etw. mit + Dat. in Einklang|bringen"
   },
   {
-    "w": "Stellung zu + Dat. nehmen",
-    "def": "die eigene Meinung zu einer Frage öffentlich äußern",
-    "syn": "",
-    "ex": "Der Fachschaftsrat nahm zu den neuen Gebühren Stellung.",
-    "fa": "دربارهٔ چیزی موضع‌گیری کردن",
-    "en": "take a position on",
-    "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Nomen-Verb-Verbindungen",
-    "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library",
-    "nvv": "Stellung zu + Dat.|nehmen"
-  },
-  {
     "w": "Mir bleiben monatlich … übrig.",
     "def": "angeben, wie viel Geld nach Abzug der Kosten verfügbar ist",
     "syn": "",
@@ -760,17 +681,6 @@
     "ex": "Je nach Wetter lernen wir draußen.",
     "fa": "بسته به",
     "en": "depending on",
-    "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Grammatik im Kontext",
-    "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
-  },
-  {
-    "w": "je …, desto …",
-    "def": "zeigen, wie sich zwei Größen gemeinsam verändern",
-    "syn": "",
-    "ex": "Je später ich mich bewerbe, desto kleiner ist die Auswahl.",
-    "fa": "هرچه …، به همان نسبت …",
-    "en": "the …, the …",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Grammatik im Kontext",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
     "sourceType": "library"

@@ -209,17 +209,6 @@
     "sourceType": "library"
   },
   {
-    "w": "die Rückmeldung, -en (Feedback)",
-    "def": "Reaktion auf eine Frage oder eine Leistung",
-    "syn": "Feedback",
-    "ex": "Zu meinem Entwurf bekam ich eine ausführliche Rückmeldung.",
-    "fa": "بازخورد",
-    "en": "feedback",
-    "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Grundwortschatz",
-    "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
-  },
-  {
     "w": "die Rückmeldung, -en (Studium)",
     "def": "Bestätigung, dass man im nächsten Semester weiterstudieren möchte",
     "syn": "",
@@ -286,17 +275,6 @@
     "sourceType": "library"
   },
   {
-    "w": "anspruchsvoll",
-    "def": "viel Können oder Einsatz verlangend",
-    "syn": "",
-    "ex": "Der Text ist sprachlich anspruchsvoll.",
-    "fa": "دشوار، چالش‌برانگیز، پرتوقع",
-    "en": "demanding, challenging, sophisticated",
-    "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
-    "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
-  },
-  {
     "w": "anwenden",
     "def": "praktisch nutzen",
     "syn": "",
@@ -325,17 +303,6 @@
     "ex": "Das Büro berät internationale Studierende.",
     "fa": "مشاوره دادن",
     "en": "advise",
-    "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
-    "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
-  },
-  {
-    "w": "berichten über + Akk.",
-    "def": "über etwas sachlich informieren",
-    "syn": "",
-    "ex": "Im Podcast berichten wir über das Leben im Wohnheim.",
-    "fa": "گزارش دادن درباره",
-    "en": "report on",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library"
@@ -583,17 +550,6 @@
     "sourceType": "library"
   },
   {
-    "w": "mit + Dat. umgehen",
-    "def": "eine Situation oder Sache handhaben",
-    "syn": "",
-    "ex": "Wie gehst du mit Prüfungsangst um?",
-    "fa": "با چیزی کنار آمدن یا آن را مدیریت کردن",
-    "en": "deal with",
-    "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
-    "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
-  },
-  {
     "w": "mitschreiben",
     "def": "während eines Vortrags wichtige Inhalte notieren",
     "syn": "",
@@ -660,28 +616,6 @@
     "sourceType": "library"
   },
   {
-    "w": "sich austauschen mit + Dat. über + Akk.",
-    "def": "gegenseitig Erfahrungen oder Ideen mitteilen",
-    "syn": "",
-    "ex": "Wir tauschen uns mit Gästen über Lernmethoden aus.",
-    "fa": "تبادل نظر کردن",
-    "en": "exchange ideas",
-    "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
-    "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
-  },
-  {
-    "w": "sich beschweren bei + Dat. über + Akk.",
-    "def": "Unzufriedenheit gegenüber einer Stelle ausdrücken",
-    "syn": "",
-    "ex": "Wir beschwerten uns beim Dekan über den Lärm.",
-    "fa": "نزد کسی از چیزی شکایت کردن",
-    "en": "complain",
-    "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
-    "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
-  },
-  {
     "w": "sich beschäftigen mit (+ Dat.)",
     "def": "sich einer Sache längere Zeit widmen",
     "syn": "",
@@ -715,17 +649,6 @@
     "sourceType": "library"
   },
   {
-    "w": "sich konzentrieren auf (+ Akk.)",
-    "def": "die Aufmerksamkeit gezielt richten auf",
-    "syn": "",
-    "ex": "Konzentrier dich auf die Hauptaussage.",
-    "fa": "تمرکز کردن بر",
-    "en": "focus on",
-    "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
-    "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
-  },
-  {
     "w": "sich mit + Dat. überschneiden",
     "def": "teilweise zur gleichen Zeit stattfinden",
     "syn": "",
@@ -743,39 +666,6 @@
     "ex": "Mit langen Texten tue ich mich schwer.",
     "fa": "با چیزی مشکل داشتن",
     "en": "struggle with",
-    "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
-    "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
-  },
-  {
-    "w": "sich vertraut machen mit (+ Dat.)",
-    "def": "etwas so kennenlernen, dass man damit umgehen kann",
-    "syn": "",
-    "ex": "Mach dich vorab mit der Technik vertraut.",
-    "fa": "با چیزی آشنا شدن، تسلط اولیه پیدا کردن",
-    "en": "familiarize oneself with",
-    "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
-    "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
-  },
-  {
-    "w": "sich wenden an + Akk.",
-    "def": "jemanden um Hilfe oder Auskunft bitten",
-    "syn": "",
-    "ex": "Wende dich bitte an die Fachschaft.",
-    "fa": "به کسی مراجعه کردن",
-    "en": "turn to",
-    "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
-    "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
-  },
-  {
-    "w": "teilnehmen an (+ Dat.)",
-    "def": "bei einer Veranstaltung dabei sein",
-    "syn": "",
-    "ex": "Nimmst du am Workshop teil?",
-    "fa": "شرکت کردن در",
-    "en": "participate in",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library"
@@ -820,17 +710,6 @@
     "ex": "Den vorlesungsfreien August nutze ich zum Schreiben.",
     "fa": "بدون کلاس دانشگاهی",
     "en": "lecture-free",
-    "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
-    "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
-  },
-  {
-    "w": "zustimmen (+ Dat.)",
-    "def": "die Meinung eines anderen teilen",
-    "syn": "beipflichten",
-    "ex": "Dem letzten Punkt stimme ich zu.",
-    "fa": "موافقت کردن با، هم‌نظر بودن",
-    "en": "agree with, approve",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library"
@@ -1099,18 +978,6 @@
     "nvv": "Beachtung|finden"
   },
   {
-    "w": "ein Gespräch mit (+ Dat.) über (+ Akk.) führen",
-    "def": "mit jemandem über ein Thema sprechen",
-    "syn": "",
-    "ex": "Ich führte mit meiner Betreuerin ein Gespräch über den Zeitplan.",
-    "fa": "با کسی دربارهٔ موضوعی گفت‌وگو کردن",
-    "en": "have a conversation with someone about something",
-    "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Nomen-Verb-Verbindungen",
-    "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library",
-    "nvv": "ein Gespräch mit (+ Dat.) über (+ Akk.)|führen"
-  },
-  {
     "w": "eine Belastung darstellen",
     "def": "für jemanden anstrengend oder schwer zu tragen sein",
     "syn": "",
@@ -1195,30 +1062,6 @@
     "nvv": "jdm. eine Frage|stellen"
   },
   {
-    "w": "jdm. etw. zur Verfügung stellen",
-    "def": "jemandem etwas zur Nutzung geben",
-    "syn": "",
-    "ex": "Das Institut stellt uns für die Interviews ein Aufnahmegerät zur Verfügung.",
-    "fa": "چیزی را در اختیار کسی گذاشتن",
-    "en": "make something available to someone",
-    "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Nomen-Verb-Verbindungen",
-    "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library",
-    "nvv": "jdm. etw. zur Verfügung|stellen"
-  },
-  {
-    "w": "jdm. zur Verfügung stehen",
-    "def": "für jemanden zur Nutzung bereit sein",
-    "syn": "",
-    "ex": "Für die Probe steht uns der Hörsaal ab vier Uhr zur Verfügung.",
-    "fa": "در دسترس کسی بودن",
-    "en": "be available to someone",
-    "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Nomen-Verb-Verbindungen",
-    "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library",
-    "nvv": "jdm. zur Verfügung|stehen"
-  },
-  {
     "w": "Maßnahmen ergreifen",
     "def": "gezielt handeln, um ein Problem zu lösen",
     "syn": "",
@@ -1229,41 +1072,6 @@
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library",
     "nvv": "Maßnahmen|ergreifen"
-  },
-  {
-    "w": "mit jdm. ins Gespräch kommen",
-    "def": "ein Gespräch mit jemandem beginnen",
-    "syn": "",
-    "ex": "Beim Mittagessen kam ich mit Lisa ins Gespräch.",
-    "fa": "سر صحبت را با کسی باز کردن",
-    "en": "start talking to",
-    "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Nomen-Verb-Verbindungen",
-    "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library",
-    "nvv": "mit jdm. ins Gespräch|kommen"
-  },
-  {
-    "w": "mit jdm. Rücksprache halten",
-    "def": "vor einer Entscheidung kurz mit jemandem sprechen",
-    "syn": "",
-    "ex": "Vor dem Kurswechsel hielt ich mit meiner Tutorin Rücksprache.",
-    "fa": "با کسی هماهنگ یا مشورت کردن",
-    "en": "consult someone",
-    "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Nomen-Verb-Verbindungen",
-    "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library",
-    "nvv": "mit jdm. Rücksprache|halten"
-  },
-  {
-    "w": "Rücksicht nehmen auf (+ Akk.)",
-    "def": "bei einer Handlung an die Bedürfnisse anderer denken",
-    "syn": "",
-    "ex": "Bei der Terminwahl nehmen wir Rücksicht auf Eltern.",
-    "fa": "مراعات کسی یا چیزی را کردن",
-    "en": "take into consideration",
-    "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Nomen-Verb-Verbindungen",
-    "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
   },
   {
     "w": "seine Meinung äußern",
@@ -1299,29 +1107,6 @@
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library",
     "nvv": "Verantwortung für + Akk.|tragen"
-  },
-  {
-    "w": "Verantwortung übernehmen für (+ Akk.)",
-    "def": "sich bereit erklären, für etwas einzustehen",
-    "syn": "",
-    "ex": "Wer übernimmt die Verantwortung für das Budget?",
-    "fa": "مسئولیت چیزی را پذیرفتن، بر عهده گرفتن",
-    "en": "take responsibility for",
-    "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Nomen-Verb-Verbindungen",
-    "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
-  },
-  {
-    "w": "Zugang zu + Dat. haben",
-    "def": "etwas erreichen oder benutzen können",
-    "syn": "",
-    "ex": "Auch Gäste haben Zugang zum Lesesaal.",
-    "fa": "به چیزی دسترسی داشتن",
-    "en": "have access to",
-    "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Nomen-Verb-Verbindungen",
-    "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library",
-    "nvv": "Zugang zu + Dat.|haben"
   },
   {
     "w": "zum Einsatz kommen",

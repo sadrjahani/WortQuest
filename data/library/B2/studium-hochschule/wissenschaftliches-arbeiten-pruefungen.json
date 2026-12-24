@@ -187,17 +187,6 @@
     "sourceType": "library"
   },
   {
-    "w": "die Quelle, -n",
-    "def": "Stelle, aus der eine Angabe stammt",
-    "syn": "",
-    "ex": "Prüfe zuerst das Datum der Quelle.",
-    "fa": "منبع",
-    "en": "source",
-    "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Grundwortschatz",
-    "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
-  },
-  {
     "w": "die Quellenangabe, -n",
     "def": "Information darüber, woher eine Aussage oder ein Bild stammt",
     "syn": "",
@@ -308,17 +297,6 @@
     "sourceType": "library"
   },
   {
-    "w": "der Leistungsdruck (Sg.)",
-    "def": "Gefühl, unbedingt gute Ergebnisse erzielen zu müssen",
-    "syn": "",
-    "ex": "Vor dem Examen steigt der Leistungsdruck.",
-    "fa": "فشار برای عملکرد خوب",
-    "en": "pressure to perform",
-    "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Erweiterter Wortschatz",
-    "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
-  },
-  {
     "w": "der Prüfungsstress (Sg.)",
     "def": "Anspannung rund um eine Prüfung",
     "syn": "",
@@ -374,17 +352,6 @@
     "sourceType": "library"
   },
   {
-    "w": "die Lektüre, -n",
-    "def": "Lesen eines Textes oder der gelesene Text",
-    "syn": "",
-    "ex": "Nach der Lektüre blieben zwei Fragen offen.",
-    "fa": "مطالعه، متن خواندنی",
-    "en": "reading",
-    "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Erweiterter Wortschatz",
-    "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
-  },
-  {
     "w": "die Punktzahl, -en",
     "def": "Anzahl erreichter oder möglicher Punkte",
     "syn": "",
@@ -435,17 +402,6 @@
     "ex": "Formuliere die Frage möglichst offen.",
     "fa": "بیان کردن، صورت‌بندی کردن",
     "en": "formulate",
-    "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Erweiterter Wortschatz",
-    "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
-  },
-  {
-    "w": "forschen zu (+ Dat.)",
-    "def": "ein Thema wissenschaftlich untersuchen",
-    "syn": "",
-    "ex": "Unser Team forscht zu Mehrsprachigkeit.",
-    "fa": "پژوهش علمی کردن",
-    "en": "conduct research",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
     "sourceType": "library"
@@ -703,18 +659,6 @@
     "coll": "eine Prüfung|bestehen"
   },
   {
-    "w": "eine Quelle angeben",
-    "def": "kenntlich machen, woher eine Information stammt",
-    "syn": "",
-    "ex": "Auch bei einer Grafik musst du die Quelle angeben.",
-    "fa": "منبع را ذکر کردن",
-    "en": "cite a source",
-    "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Kollokationen",
-    "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library",
-    "coll": "eine Quelle|angeben"
-  },
-  {
     "w": "eine Seminararbeit verfassen / schreiben",
     "def": "eine schriftliche Untersuchung für ein Seminar erstellen",
     "syn": "",
@@ -810,18 +754,6 @@
     "coll": "sich (Dat.) Studienleistungen anerkennen|lassen"
   },
   {
-    "w": "Bezug auf + Akk. nehmen",
-    "def": "sich ausdrücklich auf etwas beziehen",
-    "syn": "",
-    "ex": "Im Fazit nehme ich noch einmal Bezug auf die Forschungsfrage.",
-    "fa": "به چیزی ارجاع دادن",
-    "en": "refer to",
-    "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Nomen-Verb-Verbindungen",
-    "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library",
-    "nvv": "Bezug auf + Akk.|nehmen"
-  },
-  {
     "w": "eine Schlussfolgerung aus + Dat. ziehen",
     "def": "aus Informationen ein begründetes Ergebnis ableiten",
     "syn": "",
@@ -894,17 +826,6 @@
     "nvv": "Widerspruch gegen + Akk.|einlegen"
   },
   {
-    "w": "Aus der Grafik geht hervor, dass …",
-    "def": "eine wichtige Aussage einer Grafik nennen",
-    "syn": "",
-    "ex": "Aus der Grafik geht hervor, dass die Mieten gestiegen sind.",
-    "fa": "از نمودار مشخص است که …",
-    "en": "The chart shows that …",
-    "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Redemittel",
-    "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
-  },
-  {
     "w": "Die Ergebnisse deuten darauf hin, dass …",
     "def": "ein Ergebnis vorsichtig interpretieren",
     "syn": "",
@@ -921,7 +842,7 @@
     "syn": "",
     "ex": "Die Frage war missverständlich.",
     "fa": "قابل سوءبرداشت، مبهم",
-    "en": "misleading, open to misunderstanding",
+    "en": "ambiguous, open to misunderstanding",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Wortbildung",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
     "sourceType": "library"

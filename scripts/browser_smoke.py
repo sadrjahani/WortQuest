@@ -138,7 +138,7 @@ def main():
                 expect(new_topic.locator('.topicMeta')).to_contain_text(f'{remaining} / {total}')
                 new_topic.locator('.topicToggle').click()
                 new_select.check()
-            expect(page.locator('#selection')).to_contain_text('1847')
+            expect(page.locator('#selection')).to_contain_text('1710')
             page.locator('#language').select_option('fa')
             expect(topic.locator('.topicSelect')).to_contain_text('کل مبحث')
             expect(page.locator('html')).to_have_attribute('dir','rtl')

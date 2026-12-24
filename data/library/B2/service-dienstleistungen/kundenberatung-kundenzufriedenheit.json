@@ -1,16 +1,5 @@
 [
   {
-    "w": "das Anliegen, Anliegen",
-    "def": "Sache, bei der jemand Hilfe wünscht",
-    "syn": "",
-    "ex": "Wer kümmert sich um mein Anliegen?",
-    "fa": "خواسته یا موضوع درخواست",
-    "en": "request",
-    "tag": "B2 | Service & Dienstleistungen | Kundenberatung & Kundenzufriedenheit | Grundwortschatz",
-    "l": "b2-service-dienstleistungen-kundenberatung-kundenzufriedenheit",
-    "sourceType": "library"
-  },
-  {
     "w": "der Fachmann, Fachleute / Fachmänner",
     "def": "Mann mit besonderen Kenntnissen auf einem Gebiet",
     "syn": "Experte",
@@ -77,17 +66,6 @@
     "sourceType": "library"
   },
   {
-    "w": "zuverlässig",
-    "def": "so, dass man sich auf Zusagen verlassen kann",
-    "syn": "verlässlich",
-    "ex": "Die Werkstatt hält ihre Termine zuverlässig ein.",
-    "fa": "قابل اعتماد",
-    "en": "reliable",
-    "tag": "B2 | Service & Dienstleistungen | Kundenberatung & Kundenzufriedenheit | Erweiterter Wortschatz",
-    "l": "b2-service-dienstleistungen-kundenberatung-kundenzufriedenheit",
-    "sourceType": "library"
-  },
-  {
     "w": "auf die Wünsche der Kundschaft eingehen",
     "def": "die Vorstellungen der Kunden ernst nehmen und berücksichtigen",
     "syn": "",
@@ -145,18 +123,6 @@
     "l": "b2-service-dienstleistungen-kundenberatung-kundenzufriedenheit",
     "sourceType": "library",
     "nvv": "jdm. eine Rückmeldung zu + Dat.|geben"
-  },
-  {
-    "w": "Rücksicht auf + Akk. nehmen",
-    "def": "die Situation anderer bei einer Entscheidung beachten",
-    "syn": "",
-    "ex": "Bei der Planung nehmen wir Rücksicht auf Ihre Arbeitszeiten.",
-    "fa": "مراعات کردن",
-    "en": "take into account",
-    "tag": "B2 | Service & Dienstleistungen | Kundenberatung & Kundenzufriedenheit | Nomen-Verb-Verbindungen",
-    "l": "b2-service-dienstleistungen-kundenberatung-kundenzufriedenheit",
-    "sourceType": "library",
-    "nvv": "Rücksicht auf + Akk.|nehmen"
   },
   {
     "w": "Wert auf + Akk. legen",

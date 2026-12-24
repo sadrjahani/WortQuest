@@ -242,18 +242,6 @@
     "sourceType": "library"
   },
   {
-    "w": "jdn. auf + Akk. aufmerksam machen",
-    "def": "dafür sorgen, dass jemand etwas bemerkt",
-    "syn": "jdn. auf etwas hinweisen",
-    "ex": "Die Plakate machen Gäste auf kleinere Portionen aufmerksam.",
-    "fa": "جلب توجه کردن به، هشدار دادن درباره",
-    "en": "to draw attention to",
-    "tag": "B2 | Ernährung & Lebensstil | Nachhaltigkeit & Lebensmittelverschwendung | Kollokationen",
-    "l": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
-    "sourceType": "library",
-    "coll": "jdn. auf + Akk. aufmerksam|machen"
-  },
-  {
     "w": "Reste verwerten",
     "def": "übrig gebliebene Lebensmittel sinnvoll weiterverwenden",
     "syn": "",
@@ -266,47 +254,12 @@
     "coll": "Reste|verwerten"
   },
   {
-    "w": "Maßnahmen gegen + Akk. ergreifen",
-    "def": "gezielt etwas tun, um ein Problem zu verringern",
-    "syn": "",
-    "ex": "Die Mensa ergreift Maßnahmen gegen Lebensmittelverschwendung.",
-    "fa": "برای مقابله با چیزی اقدام کردن",
-    "en": "take measures against",
-    "tag": "B2 | Ernährung & Lebensstil | Nachhaltigkeit & Lebensmittelverschwendung | Nomen-Verb-Verbindungen",
-    "l": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
-    "sourceType": "library",
-    "nvv": "Maßnahmen gegen + Akk.|ergreifen"
-  },
-  {
-    "w": "einen Beitrag zu + Dat. leisten",
-    "def": "mit einer Handlung ein Ziel unterstützen",
-    "syn": "beitragen zu",
-    "ex": "Kleinere Portionen leisten einen Beitrag zur Abfallvermeidung.",
-    "fa": "در پیشبرد هدفی سهم داشتن",
-    "en": "contribute to",
-    "tag": "B2 | Ernährung & Lebensstil | Nachhaltigkeit & Lebensmittelverschwendung | Nomen-Verb-Verbindungen",
-    "l": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
-    "sourceType": "library",
-    "nvv": "einen Beitrag zu + Dat.|leisten"
-  },
-  {
     "w": "in vollem Gange sein",
     "def": "schon begonnen haben und intensiv weiterlaufen",
     "syn": "",
     "ex": "Die Vorbereitungen für den Aktionstag sind in vollem Gange.",
     "fa": "در جریان بودن، کاملاً فعال بودن",
     "en": "to be in full swing",
-    "tag": "B2 | Ernährung & Lebensstil | Nachhaltigkeit & Lebensmittelverschwendung | Redemittel",
-    "l": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
-    "sourceType": "library"
-  },
-  {
-    "w": "Wie wäre es, wenn wir …?",
-    "def": "so schlägt man eine gemeinsame Aktion vor",
-    "syn": "",
-    "ex": "Wie wäre es, wenn wir beim Schulfest kleinere Portionen anbieten würden?",
-    "fa": "چطور است که …؟",
-    "en": "How about …?",
     "tag": "B2 | Ernährung & Lebensstil | Nachhaltigkeit & Lebensmittelverschwendung | Redemittel",
     "l": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
     "sourceType": "library"

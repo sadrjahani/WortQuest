@@ -22,17 +22,6 @@
     "sourceType": "library"
   },
   {
-    "w": "die Fernbeziehung, Fernbeziehungen",
-    "def": "Partnerschaft zwischen Menschen, die weit voneinander entfernt wohnen",
-    "syn": "die Beziehung auf Distanz",
-    "ex": "Seit dem Studium in Prag führen wir eine Fernbeziehung.",
-    "fa": "رابطه از راه دور",
-    "en": "long-distance relationship",
-    "tag": "B2 | Partnerschaft & Familie | Fernbeziehungen & interkulturelle Familien | Grundwortschatz",
-    "l": "b2-partnerschaft-familie-fernbeziehungen-interkulturelle-familien",
-    "sourceType": "library"
-  },
-  {
     "w": "die Identität, Identitäten",
     "def": "Vorstellung davon, wer man ist und wohin man gehört",
     "syn": "",
@@ -72,17 +61,6 @@
     "ex": "Unsere wechselnden Arbeitszeiten verlangen viel Flexibilität.",
     "fa": "انعطاف‌پذیری / نرمش",
     "en": "flexibility",
-    "tag": "B2 | Partnerschaft & Familie | Fernbeziehungen & interkulturelle Familien | Erweiterter Wortschatz",
-    "l": "b2-partnerschaft-familie-fernbeziehungen-interkulturelle-familien",
-    "sourceType": "library"
-  },
-  {
-    "w": "sich mit + Dat. über + Akk. austauschen",
-    "def": "einander von Erfahrungen und Gedanken berichten",
-    "syn": "",
-    "ex": "Wir tauschen uns abends über unseren Alltag aus.",
-    "fa": "گفت‌وگو کردن / تبادل نظر کردن",
-    "en": "to exchange ideas / to share thoughts",
     "tag": "B2 | Partnerschaft & Familie | Fernbeziehungen & interkulturelle Familien | Erweiterter Wortschatz",
     "l": "b2-partnerschaft-familie-fernbeziehungen-interkulturelle-familien",
     "sourceType": "library"
@@ -168,7 +146,7 @@
     "w": "binational",
     "def": "zwei verschiedene Staatsangehörigkeiten betreffend",
     "syn": "",
-    "ex": "Das binationale Paar hat dieselbe Muttersprache.",
+    "ex": "Das binationale Paar feiert die Nationalfeiertage beider Länder.",
     "fa": "مربوط به دو ملیت",
     "en": "binational",
     "tag": "B2 | Partnerschaft & Familie | Fernbeziehungen & interkulturelle Familien | Wortbildung",
@@ -221,18 +199,6 @@
     "l": "b2-partnerschaft-familie-fernbeziehungen-interkulturelle-familien",
     "sourceType": "library",
     "coll": "mehrsprachig|aufwachsen"
-  },
-  {
-    "w": "mit + Dat. in Kontakt bleiben",
-    "def": "den Austausch mit jemandem fortsetzen",
-    "syn": "den Kontakt halten",
-    "ex": "Mit meiner Familie bleibe ich über Videoanrufe in Kontakt.",
-    "fa": "با کسی در تماس ماندن",
-    "en": "stay in touch with",
-    "tag": "B2 | Partnerschaft & Familie | Fernbeziehungen & interkulturelle Familien | Nomen-Verb-Verbindungen",
-    "l": "b2-partnerschaft-familie-fernbeziehungen-interkulturelle-familien",
-    "sourceType": "library",
-    "nvv": "mit + Dat. in Kontakt|bleiben"
   },
   {
     "w": "Wann passt es dir, … zu …?",

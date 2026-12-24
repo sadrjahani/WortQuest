@@ -1,16 +1,5 @@
 [
   {
-    "w": "die Kampagne, Kampagnen",
-    "def": "geplante Reihe von Aktionen mit einem gemeinsamen Ziel",
-    "syn": "",
-    "ex": "Die Kampagne zeigt Gesichter ohne Filter.",
-    "fa": "کارزار",
-    "en": "campaign",
-    "tag": "B2 | Körperbewusstsein & Wohlbefinden | Schönheitsideale & gesellschaftliche Erwartungen | Grundwortschatz",
-    "l": "b2-koerperbewusstsein-schoenheitsideale",
-    "sourceType": "library"
-  },
-  {
     "w": "das Schönheitsideal, Schönheitsideale",
     "def": "Vorstellung davon, welches Aussehen als besonders schön gilt",
     "syn": "",
@@ -121,17 +110,6 @@
     "sourceType": "library"
   },
   {
-    "w": "sich für + Akk. engagieren",
-    "def": "aktiv ein Ziel unterstützen",
-    "syn": "sich einsetzen für",
-    "ex": "Der Verein engagiert sich für mehr Vielfalt in der Werbung.",
-    "fa": "فعالیت کردن برای",
-    "en": "to commit oneself to, to campaign for",
-    "tag": "B2 | Körperbewusstsein & Wohlbefinden | Schönheitsideale & gesellschaftliche Erwartungen | Erweiterter Wortschatz",
-    "l": "b2-koerperbewusstsein-schoenheitsideale",
-    "sourceType": "library"
-  },
-  {
     "w": "für + Akk. plädieren",
     "def": "öffentlich und mit Gründen etwas befürworten",
     "syn": "sich aussprechen für",
@@ -188,18 +166,6 @@
     "coll": "einem Ideal|entsprechen"
   },
   {
-    "w": "unter Druck stehen",
-    "def": "sich durch Erwartungen belastet fühlen",
-    "syn": "",
-    "ex": "Vor der Show standen alle unter Druck.",
-    "fa": "تحت فشار بودن",
-    "en": "be under pressure",
-    "tag": "B2 | Körperbewusstsein & Wohlbefinden | Schönheitsideale & gesellschaftliche Erwartungen | Nomen-Verb-Verbindungen",
-    "l": "b2-koerperbewusstsein-schoenheitsideale",
-    "sourceType": "library",
-    "nvv": "unter Druck|stehen"
-  },
-  {
     "w": "Druck auf + Akk. ausüben",
     "def": "jemanden zu einem bestimmten Verhalten drängen",
     "syn": "",
@@ -210,30 +176,6 @@
     "l": "b2-koerperbewusstsein-schoenheitsideale",
     "sourceType": "library",
     "nvv": "Druck auf + Akk.|ausüben"
-  },
-  {
-    "w": "Einfluss auf + Akk. nehmen",
-    "def": "die Entwicklung einer Sache mitbestimmen",
-    "syn": "beeinflussen",
-    "ex": "Auch Eltern nehmen Einfluss auf das Selbstbild ihrer Kinder.",
-    "fa": "بر چیزی تأثیر گذاشتن",
-    "en": "influence",
-    "tag": "B2 | Körperbewusstsein & Wohlbefinden | Schönheitsideale & gesellschaftliche Erwartungen | Nomen-Verb-Verbindungen",
-    "l": "b2-koerperbewusstsein-schoenheitsideale",
-    "sourceType": "library",
-    "nvv": "Einfluss auf + Akk.|nehmen"
-  },
-  {
-    "w": "Kritik an + Dat. üben",
-    "def": "öffentlich sagen, was man problematisch findet",
-    "syn": "kritisieren",
-    "ex": "Die Klasse übte Kritik an der Werbekampagne.",
-    "fa": "از چیزی انتقاد کردن",
-    "en": "criticise",
-    "tag": "B2 | Körperbewusstsein & Wohlbefinden | Schönheitsideale & gesellschaftliche Erwartungen | Nomen-Verb-Verbindungen",
-    "l": "b2-koerperbewusstsein-schoenheitsideale",
-    "sourceType": "library",
-    "nvv": "Kritik an + Dat.|üben"
   },
   {
     "w": "jdm. die Augen öffnen",

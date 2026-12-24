@@ -6,18 +6,7 @@ const html=fs.readFileSync(require('node:path').join(__dirname,'../index.html'),
 const policies=html.split('// BEGIN ANSWER POLICIES')[1].split('// END ANSWER POLICIES')[0];
 const context=vm.createContext({});
 vm.runInContext("const norm=s=>s.trim().normalize('NFC').toLowerCase().replace(/\\s+/g,' ');\n"+policies,context);
-const {nextGameReview,isCorrectTyped,wordClass,pickDistractors}=context;
-const day=86400000,now=1000000000;
-
-test('early correct answers do not advance the schedule',()=>{
-  const first=nextGameReview(undefined,true,now);
-  const again=nextGameReview(first,true,now+60000);
-  assert.equal(again.streak,1);
-  assert.equal(again.due,first.due);
-  assert.equal(again.attempts,2);
-  assert.equal(nextGameReview(first,true,first.due).due,first.due+2*day);
-  assert.equal(nextGameReview(first,false,now).streak,0);
-});
+const {isCorrectTyped,wordClass,pickDistractors}=context;
 
 test('typed answers ignore grammar notation but not real mistakes',()=>{
   for(const [given,answer] of [

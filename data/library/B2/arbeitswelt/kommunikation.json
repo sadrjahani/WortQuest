@@ -187,17 +187,6 @@
     "sourceType": "library"
   },
   {
-    "w": "etw. erwähnen",
-    "def": "etwas kurz zur Sprache bringen",
-    "syn": "ansprechen",
-    "ex": "Sie erwähnte im Gespräch einen zweiten Standort.",
-    "fa": "به چیزی اشاره کردن",
-    "en": "mention",
-    "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Erweiterter Wortschatz",
-    "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
-  },
-  {
     "w": "ausdrücklich",
     "def": "so klar gesagt, dass kein Zweifel bleibt",
     "syn": "explizit",
@@ -226,17 +215,6 @@
     "ex": "Wir haben die Änderung gegen erhebliche Widerstände durchgesetzt.",
     "fa": "چیزی را با وجود مخالفت به کرسی نشاندن",
     "en": "push something through",
-    "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Erweiterter Wortschatz",
-    "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
-  },
-  {
-    "w": "etw. an + Akk. weiterleiten",
-    "def": "eine Nachricht an die zuständige Stelle schicken",
-    "syn": "",
-    "ex": "Leiten Sie die Anfrage an die Buchhaltung weiter.",
-    "fa": "پیام را به مرجع دیگری فرستادن",
-    "en": "forward something to",
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-kommunikation",
     "sourceType": "library"
@@ -300,18 +278,6 @@
     "coll": "um + Akk.|bitten"
   },
   {
-    "w": "ein Gespräch mit + Dat. über + Akk. führen",
-    "def": "mit einer Person über ein Thema sprechen",
-    "syn": "",
-    "ex": "Wir führten mit dem Kunden ein Gespräch über die Lieferzeit.",
-    "fa": "با کسی دربارهٔ چیزی گفت‌وگو کردن",
-    "en": "have a conversation with someone about",
-    "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Nomen-Verb-Verbindungen",
-    "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library",
-    "nvv": "ein Gespräch mit + Dat. über + Akk.|führen"
-  },
-  {
     "w": "Aufsehen erregen",
     "def": "ungewöhnlich viel Aufmerksamkeit auf sich ziehen",
     "syn": "",
@@ -358,18 +324,6 @@
     "l": "b2-arbeitswelt-kommunikation",
     "sourceType": "library",
     "nvv": "jdm. eine Rückmeldung|geben"
-  },
-  {
-    "w": "etw. zur Sprache bringen",
-    "def": "ein Thema in einem Gespräch ansprechen",
-    "syn": "ansprechen",
-    "ex": "Im Team brachte ich den Fehler zur Sprache.",
-    "fa": "موضوعی را به میان آوردن",
-    "en": "raise an issue",
-    "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Nomen-Verb-Verbindungen",
-    "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library",
-    "nvv": "etw. zur Sprache|bringen"
   },
   {
     "w": "Stellung zu + Dat. nehmen",
@@ -495,7 +449,7 @@
     "sourceType": "library"
   },
   {
-    "w": "der Rückruf, Rückrufe (zu zurückrufen)",
+    "w": "der Rückruf, Rückrufe",
     "def": "Anruf als Antwort auf einen vorherigen Kontaktversuch",
     "syn": "",
     "ex": "Der Rückruf kam noch vor der Mittagspause.",

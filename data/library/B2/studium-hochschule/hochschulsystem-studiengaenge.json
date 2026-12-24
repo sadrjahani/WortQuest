@@ -143,17 +143,6 @@
     "sourceType": "library"
   },
   {
-    "w": "der Studiengang, Studiengänge",
-    "def": "Studienprogramm mit einem bestimmten Abschlussziel",
-    "syn": "das Studienprogramm",
-    "ex": "Der Studiengang verbindet Technik und Gestaltung.",
-    "fa": "برنامه تحصیلی، رشته دانشگاهی",
-    "en": "degree program, course of study",
-    "tag": "B2 | Studium & Hochschule | Hochschulsystem & Studiengänge | Grundwortschatz",
-    "l": "b2-studium-hochschule-hochschulsystem-studiengaenge",
-    "sourceType": "library"
-  },
-  {
     "w": "der Studieninhalt, -e",
     "def": "Thema, das im Studium vermittelt wird",
     "syn": "",
@@ -205,17 +194,6 @@
     "fa": "مدت استاندارد دورهٔ تحصیل",
     "en": "standard period of study",
     "tag": "B2 | Studium & Hochschule | Hochschulsystem & Studiengänge | Grundwortschatz",
-    "l": "b2-studium-hochschule-hochschulsystem-studiengaenge",
-    "sourceType": "library"
-  },
-  {
-    "w": "bestehen aus + Dat.",
-    "def": "sich aus mehreren Teilen zusammensetzen",
-    "syn": "",
-    "ex": "Die Prüfung besteht aus drei Teilen.",
-    "fa": "تشکیل شدن از",
-    "en": "consist of",
-    "tag": "B2 | Studium & Hochschule | Hochschulsystem & Studiengänge | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-hochschulsystem-studiengaenge",
     "sourceType": "library"
   },
@@ -358,17 +336,6 @@
     "ex": "Die Infobroschüre liegt am Eingang.",
     "fa": "بروشور اطلاع‌رسانی",
     "en": "information booklet",
-    "tag": "B2 | Studium & Hochschule | Hochschulsystem & Studiengänge | Erweiterter Wortschatz",
-    "l": "b2-studium-hochschule-hochschulsystem-studiengaenge",
-    "sourceType": "library"
-  },
-  {
-    "w": "die Infrastruktur, -en",
-    "def": "grundlegende Einrichtungen für das Funktionieren eines Ortes",
-    "syn": "",
-    "ex": "Der Campus braucht bessere digitale Infrastruktur.",
-    "fa": "زیرساخت",
-    "en": "infrastructure",
     "tag": "B2 | Studium & Hochschule | Hochschulsystem & Studiengänge | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-hochschulsystem-studiengaenge",
     "sourceType": "library"

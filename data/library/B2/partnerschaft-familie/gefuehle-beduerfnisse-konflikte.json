@@ -121,45 +121,12 @@
     "sourceType": "library"
   },
   {
-    "w": "jdn. um + Akk. bitten",
-    "def": "jemandem sagen, was man von ihm braucht",
-    "syn": "",
-    "ex": "Ich bat meinen Bruder um Unterstützung.",
-    "fa": "از کسی چیزی درخواست کردن",
-    "en": "ask someone for",
-    "tag": "B2 | Partnerschaft & Familie | Gefühle, Bedürfnisse & Konfliktlösung | Erweiterter Wortschatz",
-    "l": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
-    "sourceType": "library"
-  },
-  {
-    "w": "sich mit + Dat. über + Akk. streiten",
-    "def": "eine Meinungsverschiedenheit mit jemandem heftig austragen",
-    "syn": "",
-    "ex": "Gestern stritt ich mich mit Ben über die Ausgaben.",
-    "fa": "با کسی بر سر چیزی جر و بحث کردن",
-    "en": "argue with someone about",
-    "tag": "B2 | Partnerschaft & Familie | Gefühle, Bedürfnisse & Konfliktlösung | Erweiterter Wortschatz",
-    "l": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
-    "sourceType": "library"
-  },
-  {
     "w": "sich mit + Dat. vertragen",
     "def": "gut miteinander auskommen",
     "syn": "miteinander auskommen",
     "ex": "Meine beiden Schwestern vertragen sich meistens gut.",
     "fa": "با کسی سازگار بودن",
     "en": "get along with",
-    "tag": "B2 | Partnerschaft & Familie | Gefühle, Bedürfnisse & Konfliktlösung | Erweiterter Wortschatz",
-    "l": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
-    "sourceType": "library"
-  },
-  {
-    "w": "sich mit + Dat. versöhnen",
-    "def": "nach einem Streit wieder Frieden schließen",
-    "syn": "",
-    "ex": "Nach dem Gespräch versöhnte ich mich mit meiner Schwester.",
-    "fa": "با کسی آشتی کردن",
-    "en": "make up with",
     "tag": "B2 | Partnerschaft & Familie | Gefühle, Bedürfnisse & Konfliktlösung | Erweiterter Wortschatz",
     "l": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
     "sourceType": "library"
@@ -188,18 +155,6 @@
     "coll": "ausgeglichen|sein"
   },
   {
-    "w": "ein Missverständnis klären",
-    "def": "herausfinden, was jemand falsch verstanden hat, und es richtigstellen",
-    "syn": "ein Missverständnis ausräumen",
-    "ex": "Mit einem kurzen Anruf klärten wir das Missverständnis.",
-    "fa": "سوءتفاهمی را برطرف کردن",
-    "en": "clear up a misunderstanding",
-    "tag": "B2 | Partnerschaft & Familie | Gefühle, Bedürfnisse & Konfliktlösung | Kollokationen",
-    "l": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
-    "sourceType": "library",
-    "coll": "ein Missverständnis|klären"
-  },
-  {
     "w": "Grenzen setzen",
     "def": "deutlich machen, welches Verhalten man nicht akzeptiert",
     "syn": "",
@@ -222,30 +177,6 @@
     "l": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
     "sourceType": "library",
     "nvv": "einen Kompromiss|schließen"
-  },
-  {
-    "w": "Rücksicht auf + Akk. nehmen",
-    "def": "die Bedürfnisse anderer beim eigenen Handeln beachten",
-    "syn": "",
-    "ex": "Bitte nimm Rücksicht auf meine Arbeitszeiten.",
-    "fa": "مراعات کسی یا چیزی را کردن",
-    "en": "show consideration for",
-    "tag": "B2 | Partnerschaft & Familie | Gefühle, Bedürfnisse & Konfliktlösung | Nomen-Verb-Verbindungen",
-    "l": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
-    "sourceType": "library",
-    "nvv": "Rücksicht auf + Akk.|nehmen"
-  },
-  {
-    "w": "Verständnis für + Akk. zeigen",
-    "def": "deutlich machen, dass man eine Reaktion nachvollziehen kann",
-    "syn": "",
-    "ex": "Sie zeigte Verständnis für meine Enttäuschung.",
-    "fa": "نشان دادن اینکه احساس کسی را درک می‌کنیم",
-    "en": "show understanding for",
-    "tag": "B2 | Partnerschaft & Familie | Gefühle, Bedürfnisse & Konfliktlösung | Nomen-Verb-Verbindungen",
-    "l": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
-    "sourceType": "library",
-    "nvv": "Verständnis für + Akk.|zeigen"
   },
   {
     "w": "aus meiner / Ihrer Sicht",
@@ -309,17 +240,6 @@
     "ex": "Seine Reaktion auf meine Bitte war unerwartet freundlich.",
     "fa": "واکنش / عکس‌العمل",
     "en": "reaction / response",
-    "tag": "B2 | Partnerschaft & Familie | Gefühle, Bedürfnisse & Konfliktlösung | Grammatik im Kontext",
-    "l": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
-    "sourceType": "library"
-  },
-  {
-    "w": "das Vertrauen in + Akk. (Sg.)",
-    "def": "Zuversicht, sich auf jemanden verlassen zu können",
-    "syn": "",
-    "ex": "Durch das Gespräch gewann sie wieder Vertrauen in ihren Partner.",
-    "fa": "اعتماد / تکیه",
-    "en": "trust / confidence",
     "tag": "B2 | Partnerschaft & Familie | Gefühle, Bedürfnisse & Konfliktlösung | Grammatik im Kontext",
     "l": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
     "sourceType": "library"

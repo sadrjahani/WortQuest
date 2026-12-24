@@ -161,3 +161,10 @@ Executed:
 - Chromium spot check at 390 px: quick start, German-to-meaning multiple choice and typed answers ran without page errors.
 - `scripts/browser_smoke.py` does not pass: a visibility assertion at line 156 fails, both before and after this change.
 - Real-device, Docker and deployment checks were not performed.
+
+## 1.9.0 — One review memory
+- Public release check passed with 54 Node tests, catalogue parity (57 packs, 1,847 records) and private-file exclusion.
+- Chromium: import of seeded 1.8.x data, a flashcard rating, a typed game answer, reload, and restore of an old-format backup over `file://` ran without page errors.
+- `scripts/browser_smoke.py` still fails at line 156, as before this change.
+- Real-device, storage-quota, Docker and deployment checks were not performed.
+- After duplicate removal and seven entry corrections: public release check passed with 54 Node tests and catalogue parity (57 packs, 1,710 records).

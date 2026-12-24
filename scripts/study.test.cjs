@@ -3,7 +3,8 @@ const assert=require('node:assert/strict');
 const fs=require('node:fs');
 const vm=require('node:vm');
 const html=fs.readFileSync(require('node:path').join(__dirname,'../index.html'),'utf8');
-const policies=html.split('// BEGIN SESSION POLICIES')[1].split('// END SESSION POLICIES')[0];
+const vendor=html.split('<script id="ts-fsrs">')[1].split('</script>')[0];
+const policies=vendor+'\n'+html.split('// BEGIN SESSION POLICIES')[1].split('// END SESSION POLICIES')[0];
 const context=vm.createContext({console});
 vm.runInContext(`
 const norm=s=>s.trim().normalize('NFC').toLowerCase().replace(/\\s+/g,' ');
@@ -26,14 +27,33 @@ test('review identity normalizes spelling and separates language, meaning and di
  for(const x of ["studyReviewKey(demo,'fa','forward')","studyReviewKey(demo,'en','reverse')","studyReviewKey({...demo,en:'different'},'en','forward')"])
    assert.notEqual(run("studyReviewKey(demo,'en','forward')"),run(x));
 });
-test('heuristic review intervals increase only after successful recall and reset on difficult cards',()=>{
- const r=plain(run(`(()=>{
-  const a=nextStudyReview(null,'good',now),early=nextStudyReview(a,'good',now+1),b=nextStudyReview(a,'good',a.due),c=nextStudyReview(b,'hard',now),d=nextStudyReview(b,'again',now);
-  return [a.due-now,b.due-a.due,c.due-now,d.due-now,a.streak,b.streak,c.streak,d.streak,early.due-a.due,early.streak,nextStudyReview(a,'invalid',now)]
- })()`));
- assert.deepEqual(r,[3*86400000,6*86400000,86400000,600000,1,2,0,0,0,1,null]);
- assert.equal(run("nextStudyReview({rating:'good',streak:10,due:now,updated:now},'good',now).due-now"),30*86400000);
+test('FSRS intervals grow on due recalls, ignore early success and reset on failure',()=>{
+ const out=run(`(()=>{const now=1000000000000,a=nextStudyReview(null,'good',now),early=nextStudyReview(a,'good',now+1000),b=nextStudyReview(a,'good',a.due),f=nextStudyReview(b,'again',now+2*86400000);
+  return [a.due-now,b.due-a.due,early.due===a.due,early.reps===a.reps,f.due-(now+2*86400000),f.lapses,nextStudyReview(a,'invalid',now),studyReviewRecord(f)]})()`);
+ assert.ok(out[0]>=86400000);assert.ok(out[1]>out[0]);
+ assert.deepEqual(Array.from(out.slice(2)),[true,true,600000,1,null,true]);
 });
+
+test('1.8.x records and game history migrate without changing due dates',()=>{
+ const out=run(`(()=>{const now=1000000000000,k=studyReviewKey(demo,'en','forward');
+  const old=cleanStudyReviews({[k]:{rating:'good',streak:2,due:now+5,updated:now-6*86400000}});
+  const fresh=migrateHistory([demo],{[demo.w.toLowerCase()]:{streak:3,due:now+7}},{},'en');
+  const kept=migrateHistory([demo],{[demo.w.toLowerCase()]:{streak:3,due:now+7}},{...old},'en');
+  return [old[k].due-now,studyReviewRecord(old[k]),fresh[k].due-now,studyReviewRecord(fresh[k]),kept[k].due-now]})()`);
+ assert.deepEqual(Array.from(out),[5,true,7,true,5]);
+});
+
+test('games and flashcards share one memory, split by recognition and recall',()=>{
+ const out=run(`(()=>{const now=1000000000000,r={};
+  const grammar=applyGameReview(demo,'article',true,'en',r,now);
+  const before=dueForRecall(demo,'en',r,now);
+  applyGameReview(demo,'fa',true,'en',r,now);
+  const seen=dueForRecall(demo,'en',r,now),known=!!r[studyReviewKey(demo,'en','forward')];
+  applyGameReview(demo,'type',true,'en',r,now);
+  return [grammar,before,seen,known,dueForRecall(demo,'en',r,now),Object.keys(r).length]})()`);
+ assert.deepEqual(Array.from(out),[false,false,true,true,false,2]);
+});
+
 test('rating is gated by reveal, advances once, flags difficult cards and re-rating cannot inflate streak',()=>{
  const result=plain(run(`(()=>{
   const st=makeStudySession([demo,other]);st.translation='en';st.direction='forward';const reviews={};
@@ -42,7 +62,7 @@ test('rating is gated by reveal, advances once, flags difficult cards and re-rat
   const marked=st.marked.has(0);moveStudy(st,-1);st.revealed=true;applyStudyRating(st,'good',reviews,now+1);
   const first=reviews[studyReviewKey(demo,'en','forward')],unmarked=!st.marked.has(0);
   moveStudy(st,-1);st.revealed=true;applyStudyRating(st,'good',reviews,now+2);
-  return [blocked,advanced,marked,unmarked,first.streak,reviews[studyReviewKey(demo,'en','forward')].streak,st.ratings.size];
+  return [blocked,advanced,marked,unmarked,first.reps,reviews[studyReviewKey(demo,'en','forward')].reps,st.ratings.size];
  })()`));
  assert.deepEqual(result,[true,true,true,true,1,1,1]);
 });

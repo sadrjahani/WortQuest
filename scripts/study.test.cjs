@@ -72,6 +72,7 @@ test('quick start opens existing study mode with at most ten cards and no librar
  let chosen=Array.from({length:12},(_,i)=>({w:'Item '+i,en:'English '+i,l:'personal'}));
  const readyWords=[{w:'Fallback',en:'word',l:'library'}],translationLang='en',studyDirection='forward',studyReviews={};
  const studyPool=()=>chosen;
+ const shuffle=a=>[...a];
  `+policies+quick,c);
  assert.equal(vm.runInContext('quickStudyPlan().cards.length',c),10);
  assert.equal(vm.runInContext('quickStudyPlan().fallback',c),false);

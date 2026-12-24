@@ -155,3 +155,9 @@ Executed:
 - Compared all seven input fields for all 577 source rows: 436 university and 141 service entries, each with both translations. Confirmed 134 explicit phrase fields; 14 annotated or alternative expressions remain without explicit gaps. One canonical spelling is selected for infrage stellen without changing its complete headword. There are 42 headwords shared with prior contexts; one example sentence matches a previous record but the other lexical fields differ. All 47 prior packs and 1,270 word records are unchanged.
 - Executed actual grouping, selection and phrase eligibility policies in Node. Topic counts in order: 189, 209, 212, 95, 113, 125, 127, 144, 492, 141. Selecting the seven original university keys still includes exactly 56 original entries and shows a partial selection of the unified topic. Full-topic selection and clearing work on both new topics. New university records expose 42 NVV and 105 collocations (including NVV); service records expose 13 NVV and 32 collocations (including NVV). Both have complete Persian and English meanings.
 - Extended optional browser smoke assertions for ten topics, merged university selection, and 1,847 selected records. Attempted Chromium launch; system executable missing (exit 127), so no real-browser assertions ran. Independent linguistic/rights review, real-device and Docker QA and deployment remain unverified.
+
+## 1.8.9 — Learning fixes
+- Public release check passed: all 53 Node tests (including three new answer-policy tests), markup, JavaScript syntax, catalogue parity (57 packs, 1,847 records) and private-file exclusion.
+- Chromium spot check at 390 px: quick start, German-to-meaning multiple choice and typed answers ran without page errors.
+- `scripts/browser_smoke.py` does not pass: a visibility assertion at line 156 fails, both before and after this change.
+- Real-device, Docker and deployment checks were not performed.

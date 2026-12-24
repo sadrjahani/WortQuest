@@ -21,7 +21,7 @@ with tempfile.TemporaryDirectory() as d:
     for i, script in enumerate(p.scripts):
         path=Path(d)/f'{i}.js'; path.write_text(script,encoding='utf-8'); subprocess.run(['node','--check',str(path)],check=True)
 print('PASS: unique HTML IDs, required controls, inline JS syntax (not browser tests)')
-subprocess.run(['node', '--test', str(root/'scripts/session.test.cjs'), str(root/'scripts/navigation.test.cjs'), str(root/'scripts/study.test.cjs'), str(root/'scripts/private_import.test.cjs'), str(root/'scripts/library.test.cjs'), str(root/'scripts/import_guide.test.cjs')], check=True)
+subprocess.run(['node', '--test', str(root/'scripts/answer.test.cjs'), str(root/'scripts/session.test.cjs'), str(root/'scripts/navigation.test.cjs'), str(root/'scripts/study.test.cjs'), str(root/'scripts/private_import.test.cjs'), str(root/'scripts/library.test.cjs'), str(root/'scripts/import_guide.test.cjs')], check=True)
 
 # Validate presentation metadata against every pack and the standalone fallback.
 html=(root/'index.html').read_text(encoding='utf-8')

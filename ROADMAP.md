@@ -53,3 +53,5 @@ Before 1.8, the 1.7.5 public beta separates demo content from personal course im
 1.8.7 expands the B2 catalogue with family and nutrition (271 records across ten subtopics), bringing the overall public-beta catalogue to nine topics and 1,270 records. Content expansion remains separate from platform refactoring.
 
 1.8.8 expands the B2 catalogue with university and services (577 new records across ten subtopics). The prior university starter packs are grouped into the same university topic, bringing the overall public-beta catalogue to ten topics and 1,847 records. Content expansion remains separate from platform refactoring.
+
+1.8.9 is a maintenance release: due-only schedule advancement, same-class quiz options, more forgiving typed-answer grading and shuffled quick start. Vocabulary is unchanged.

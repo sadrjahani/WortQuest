@@ -156,3 +156,9 @@ Dark category colors; expanded local curated verb bank. No external dataset impo
 - Add 134 explicit phrase gaps; retain 14 tagged expressions with alternatives or trailing annotations without forced gap fields.
 - Group the existing 56 university starter records under Studium & Hochschule as supplementary sections; keep all old identifiers, pack contents, saved selection and user progress unchanged.
 - Display the new topics ninth and tenth. Synchronize catalogue and standalone data, and update release checks and documentation.
+
+## 1.8.9 — Learning fixes
+- Game answers advance the review schedule only when the word is due.
+- Wrong options prefer the same word class and lesson (class is inferred from the headword).
+- Typed answers no longer require grammar notation, placeholders, plural endings or parenthetical notes.
+- Quick start shuffles cards before queueing. No storage format change.

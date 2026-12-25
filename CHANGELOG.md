@@ -175,3 +175,8 @@ Dark category colors; expanded local curated verb bank. No external dataset impo
 - Today's practice: due cards first, up to 10 new words a day, moving from introduction to choice to typed recall. A missed item returns after three others, at most twice.
 - Navigation shows Today, Library, Flashcards, Games and Progress. Language and theme moved to Settings. New learners choose a topic.
 - Bundled records gain `id`, `pos`, `level` and, where derivable, `article`, `plural`, `pattern` and `grammar`. These are rule-derived and not editorially reviewed. Progress keys are unchanged.
+
+## 1.9.2 — Accessibility, source layout and offline install
+- Stronger control borders, system colour scheme by default, Vazirmatn (OFL 1.1) for Persian, optional gender colours and an untimed speed game.
+- Sources moved to `src/`; review, answer and daily-plan logic are TypeScript; `index.html` is built from them and from `data/library`.
+- Web app manifest, icons and a service worker for install and offline use on the hosted site.

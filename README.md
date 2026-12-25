@@ -2,7 +2,7 @@
 
 WortQuest is a local-first German vocabulary learning game with flashcards, quizzes and grammar practice, designed for short, focused study sessions.
 
-**Version 1.9.1 — Public beta**
+**Version 1.9.2 — Public beta**
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-WortQuest-176B70?style=for-the-badge)](https://sadrjahani.github.io/WortQuest/)
 
@@ -92,3 +92,11 @@ The [MIT license](LICENSE) covers the project code and the example workbook. Voc
 
 The current tree replaces older bundled materials, but a normal Git update does not remove older commits, releases, copies or forks. Review the history separately if old content rights are unclear.
 
+## Development
+`index.html` is generated. Edit `src/` and `data/library/`, then:
+
+```sh
+npm ci
+npm run build
+npm run check
+```

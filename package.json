@@ -1,0 +1,12 @@
+{
+  "name": "wortquest",
+  "private": true,
+  "version": "1.9.2",
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check": "node scripts/build.mjs --check && python scripts/check.py --require-public"
+  },
+  "devDependencies": {
+    "typescript": "5.9.3"
+  }
+}

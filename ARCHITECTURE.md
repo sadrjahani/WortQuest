@@ -40,3 +40,6 @@ Topic order is presentation-only metadata shared by a topic’s packs. The ready
 
 ## Review memory (1.9.0)
 `wq_memory_v1` maps translation language, direction, term and meaning to an FSRS card. ts-fsrs 5.4.2 is inlined in `index.html` so the standalone file works offline. `wq_hist` holds answer statistics only.
+
+## Source layout (1.9.2)
+`src/domain/*.ts` holds review, answer and daily-plan logic; `src/app.js` the UI, still plain JavaScript; `src/styles.css`, `src/template.html` and `src/vendor/` the rest. `scripts/build.mjs` compiles and assembles the committed `index.html`; CI fails if it is stale. Vite and a UI framework were not adopted.

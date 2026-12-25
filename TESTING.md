@@ -174,3 +174,9 @@ Executed:
 - Chromium at 390 px over `file://`: topic onboarding, a first daily session, and typed recall after editing stored dates ran without page errors.
 - `scripts/browser_smoke.py` was not updated for the new navigation and does not pass.
 - Real-device, screen-reader, Docker and deployment checks were not performed.
+
+## 1.9.2 — Accessibility, source layout and offline install
+- Build up-to-date check and public release check passed (55 Node tests).
+- axe-core 4.10.3 (WCAG 2 A/AA rules) reported no violations on the main screens in light and dark at 390 px in Chromium.
+- Offline reload through the service worker worked on a local server.
+- Screen-reader, 200% zoom, real-device install, Docker and deployment checks were not performed. `scripts/browser_smoke.py` still does not pass.

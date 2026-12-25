@@ -5,7 +5,7 @@ const path = require('node:path');
 const vm = require('node:vm');
 
 const html = fs.readFileSync(path.join(__dirname, '../index.html'), 'utf8');
-const policy = html.split('// BEGIN SESSION POLICIES')[1].split('// END SESSION POLICIES')[0];
+const policy = html.split('// BEGIN REVIEW POLICIES')[1].split('// END REVIEW POLICIES')[0] + html.split('// BEGIN SESSION POLICIES')[1].split('// END SESSION POLICIES')[0];
 const label = ['inferredLessonLabel','personalLessonLabel','catalogLabel','lessonLabel'].map(name=>html.split('\n').find(line=>line.startsWith('function '+name+'('))).join('\n');
 const questionSource = html.match(/^function question\(w,target=sessionTranslation\).*$/m)[0];
 const poolFunction = html.slice(html.indexOf('function gamePool(game){'), html.indexOf('function studyPool(){'));

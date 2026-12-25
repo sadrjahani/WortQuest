@@ -4,7 +4,7 @@ const fs=require('node:fs');
 const vm=require('node:vm');
 const html=fs.readFileSync(require('node:path').join(__dirname,'../index.html'),'utf8');
 const vendor=html.split('<script id="ts-fsrs">')[1].split('</script>')[0];
-const policies=vendor+'\n'+html.split('// BEGIN SESSION POLICIES')[1].split('// END SESSION POLICIES')[0];
+const policies=vendor+'\n'+html.split('// BEGIN REVIEW POLICIES')[1].split('// END REVIEW POLICIES')[0]+'\n'+html.split('// BEGIN SESSION POLICIES')[1].split('// END SESSION POLICIES')[0];
 const context=vm.createContext({console});
 vm.runInContext(`
 const norm=s=>s.trim().normalize('NFC').toLowerCase().replace(/\\s+/g,' ');

@@ -1,0 +1,12 @@
+{
+  "compilerOptions": {
+    "target": "ES2022",
+    "lib": ["ES2022", "DOM"],
+    "strict": true,
+    "removeComments": false,
+    "outDir": ".build",
+    "rootDir": "src/domain",
+    "types": []
+  },
+  "include": ["src/domain/*.ts"]
+}

@@ -19,3 +19,4 @@ private/
 
 # Reviewed, project-authored import template only
 !/examples/WortQuest-Vocabulary-Template.xlsx
+.build/

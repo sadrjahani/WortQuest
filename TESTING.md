@@ -168,3 +168,9 @@ Executed:
 - `scripts/browser_smoke.py` still fails at line 156, as before this change.
 - Real-device, storage-quota, Docker and deployment checks were not performed.
 - After duplicate removal and seven entry corrections: public release check passed with 54 Node tests and catalogue parity (57 packs, 1,710 records).
+
+## 1.9.1 — Guided daily practice
+- Public release check passed with 55 Node tests and catalogue parity (57 packs, 1,710 records).
+- Chromium at 390 px over `file://`: topic onboarding, a first daily session, and typed recall after editing stored dates ran without page errors.
+- `scripts/browser_smoke.py` was not updated for the new navigation and does not pass.
+- Real-device, screen-reader, Docker and deployment checks were not performed.

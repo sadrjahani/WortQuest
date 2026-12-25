@@ -8,7 +8,11 @@
     "en": "semester abroad",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Grundwortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-72814a2da6",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "das BAföG (Sg., hier Förderung)",
@@ -19,7 +23,11 @@
     "en": "German state education funding",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Grundwortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-4ae891c6fe",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "das International Office, International Offices",
@@ -30,7 +38,11 @@
     "en": "international office",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Grundwortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e69d08b536",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "das Stipendium, Stipendien",
@@ -41,7 +53,12 @@
     "en": "scholarship",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Grundwortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5290181198",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Stipendien"
   },
   {
     "w": "das Studentenwerk, -e",
@@ -52,7 +69,11 @@
     "en": "student services organization",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Grundwortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ee93ab8b4c",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "das Wohnheim, -e",
@@ -63,7 +84,11 @@
     "en": "hall of residence",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Grundwortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-63221f2df7",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "der Nebenjob, -s",
@@ -74,7 +99,11 @@
     "en": "side job",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Grundwortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3cace74e49",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "der Semesterbeitrag, Semesterbeiträge",
@@ -85,7 +114,12 @@
     "en": "semester contribution",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Grundwortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-825703330b",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Semesterbeiträge"
   },
   {
     "w": "die Ausgabe, -n",
@@ -96,7 +130,11 @@
     "en": "expense",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Grundwortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-144f77a525",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Finanzierung, -en",
@@ -107,7 +145,11 @@
     "en": "funding",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Grundwortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-fd26ff04f5",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Mensa, die Mensen",
@@ -118,7 +160,11 @@
     "en": "university cafeteria",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Grundwortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-bf5184140f",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Studiengebühr, -en",
@@ -129,7 +175,11 @@
     "en": "tuition fee",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Grundwortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c8dedcbef3",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Wohngemeinschaft, -en (WG)",
@@ -140,7 +190,11 @@
     "en": "flatshare",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Grundwortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b180dbda05",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "abhängen von + Dat.",
@@ -151,7 +205,17 @@
     "en": "depend on",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-30474d0ade",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "von",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: von + Dativ"
+    ]
   },
   {
     "w": "betragen",
@@ -162,7 +226,10 @@
     "en": "amount to",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c41e04bd63",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "das Darlehen, Darlehen",
@@ -173,7 +240,12 @@
     "en": "loan",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-577f235381",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Darlehen"
   },
   {
     "w": "das Semesterticket, -s",
@@ -184,7 +256,11 @@
     "en": "semester transit pass",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5b1d5766e9",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "der Stipendiengeber, -",
@@ -195,7 +271,11 @@
     "en": "scholarship provider, funding organization",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e0ffa50c56",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "der Studienaufenthalt, -e",
@@ -206,7 +286,11 @@
     "en": "study stay",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2929ec6c3d",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "der Studienkredit, -e",
@@ -217,7 +301,11 @@
     "en": "student loan",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f0b104e102",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "der Verdienst (hier Sg.)",
@@ -228,7 +316,11 @@
     "en": "earnings",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-164f7b13a7",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "der Zinssatz, Zinssätze",
@@ -239,7 +331,12 @@
     "en": "interest rate",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b771dcca57",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Zinssätze"
   },
   {
     "w": "die Aufgeschlossenheit (Sg.)",
@@ -250,7 +347,11 @@
     "en": "open-mindedness, openness",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-92fd0a18cc",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Einnahmequelle, -n",
@@ -261,7 +362,11 @@
     "en": "source of income",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c862825504",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Förderung, -en",
@@ -272,7 +377,11 @@
     "en": "support, funding, promotion",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-fed1556e99",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Kaution, -en",
@@ -283,7 +392,11 @@
     "en": "security deposit",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e94d17593a",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Nebeneinkünfte (Pl.)",
@@ -294,7 +407,11 @@
     "en": "additional income",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a6d6674f28",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Nebenkosten (Pl.)",
@@ -305,7 +422,11 @@
     "en": "additional costs",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a529a0af17",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Rückzahlung, -en",
@@ -316,7 +437,11 @@
     "en": "repayment",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-785a128032",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Unterkunft, Unterkünfte",
@@ -327,7 +452,12 @@
     "en": "accommodation",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9578a0c68e",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Unterkünfte"
   },
   {
     "w": "für + Akk. aufkommen (Kosten)",
@@ -338,7 +468,17 @@
     "en": "pay for",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-da1a34b6fd",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "für",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: für + Akkusativ"
+    ]
   },
   {
     "w": "gut die Hälfte",
@@ -349,7 +489,10 @@
     "en": "just over half",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-430f1edc91",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "im Schnitt",
@@ -360,7 +503,10 @@
     "en": "on average",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-7a411562e8",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "mit + Dat. rechnen",
@@ -371,7 +517,17 @@
     "en": "expect, budget for",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-376bbce06e",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ"
+    ]
   },
   {
     "w": "profitieren von + Dat.",
@@ -382,7 +538,17 @@
     "en": "benefit from",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-923bf73dc1",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "von",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: von + Dativ"
+    ]
   },
   {
     "w": "rund",
@@ -393,7 +559,10 @@
     "en": "approximately",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-cff44923a4",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "sich gewöhnen an + Akk.",
@@ -404,7 +573,17 @@
     "en": "get used to",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-300cb0221f",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "an",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: an + Akkusativ"
+    ]
   },
   {
     "w": "über die Runden kommen",
@@ -415,7 +594,10 @@
     "en": "make ends meet",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-059344dd81",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "Auslandserfahrung sammeln",
@@ -427,7 +609,10 @@
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Kollokationen",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
     "sourceType": "library",
-    "coll": "Auslandserfahrung|sammeln"
+    "coll": "Auslandserfahrung|sammeln",
+    "id": "wq-603d25fb4e",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "das Studium finanzieren",
@@ -439,7 +624,11 @@
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Kollokationen",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
     "sourceType": "library",
-    "coll": "das Studium|finanzieren"
+    "coll": "das Studium|finanzieren",
+    "id": "wq-6dd392c36a",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "den Horizont erweitern",
@@ -451,7 +640,10 @@
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Kollokationen",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
     "sourceType": "library",
-    "coll": "den Horizont|erweitern"
+    "coll": "den Horizont|erweitern",
+    "id": "wq-08fa79b586",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "den Lebensunterhalt bestreiten",
@@ -463,7 +655,10 @@
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Kollokationen",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
     "sourceType": "library",
-    "coll": "den Lebensunterhalt|bestreiten"
+    "coll": "den Lebensunterhalt|bestreiten",
+    "id": "wq-453a30c71e",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "den Lebensunterhalt finanzieren",
@@ -475,7 +670,10 @@
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Kollokationen",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
     "sourceType": "library",
-    "coll": "den Lebensunterhalt|finanzieren"
+    "coll": "den Lebensunterhalt|finanzieren",
+    "id": "wq-590b3aa01a",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "ein Auslandssemester einlegen",
@@ -487,7 +685,10 @@
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Kollokationen",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
     "sourceType": "library",
-    "coll": "ein Auslandssemester|einlegen"
+    "coll": "ein Auslandssemester|einlegen",
+    "id": "wq-e708a51200",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "ein Auslandssemester machen / absolvieren",
@@ -498,7 +699,10 @@
     "en": "complete a semester abroad",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Kollokationen",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1af4251a4d",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "ein Praktikum machen / absolvieren",
@@ -509,7 +713,10 @@
     "en": "complete an internship",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Kollokationen",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-91dcc1ba84",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "ein Stipendium beantragen",
@@ -521,7 +728,10 @@
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Kollokationen",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
     "sourceType": "library",
-    "coll": "ein Stipendium|beantragen"
+    "coll": "ein Stipendium|beantragen",
+    "id": "wq-9cee269265",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "interkulturelle Kompetenzen stärken",
@@ -533,7 +743,10 @@
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Kollokationen",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
     "sourceType": "library",
-    "coll": "interkulturelle Kompetenzen|stärken"
+    "coll": "interkulturelle Kompetenzen|stärken",
+    "id": "wq-ca669773b1",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "mit Unterstützung rechnen",
@@ -545,7 +758,10 @@
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Kollokationen",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
     "sourceType": "library",
-    "coll": "mit Unterstützung|rechnen"
+    "coll": "mit Unterstützung|rechnen",
+    "id": "wq-5708df269b",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "mitarbeiten an + Dat.",
@@ -556,7 +772,17 @@
     "en": "contribute to",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Kollokationen",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9e87f03b38",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "an",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: an + Dativ"
+    ]
   },
   {
     "w": "neue Erfahrungen sammeln",
@@ -568,7 +794,10 @@
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Kollokationen",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
     "sourceType": "library",
-    "coll": "neue Erfahrungen|sammeln"
+    "coll": "neue Erfahrungen|sammeln",
+    "id": "wq-e2649dc514",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "sich um ein Stipendium bewerben",
@@ -580,7 +809,13 @@
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Kollokationen",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
     "sourceType": "library",
-    "coll": "sich um ein Stipendium|bewerben"
+    "coll": "sich um ein Stipendium|bewerben",
+    "id": "wq-3802503522",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "reflexives Verb"
+    ]
   },
   {
     "w": "Studienbeiträge erheben",
@@ -592,7 +827,10 @@
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Kollokationen",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
     "sourceType": "library",
-    "coll": "Studienbeiträge|erheben"
+    "coll": "Studienbeiträge|erheben",
+    "id": "wq-59d429df95",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "eine Tätigkeit ausüben",
@@ -604,7 +842,13 @@
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Nomen-Verb-Verbindungen",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
     "sourceType": "library",
-    "nvv": "eine Tätigkeit|ausüben"
+    "nvv": "eine Tätigkeit|ausüben",
+    "id": "wq-c802c89794",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "einen Zuschuss zu + Dat. leisten",
@@ -616,7 +860,18 @@
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Nomen-Verb-Verbindungen",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
     "sourceType": "library",
-    "nvv": "einen Zuschuss zu + Dat.|leisten"
+    "nvv": "einen Zuschuss zu + Dat.|leisten",
+    "id": "wq-ff8ea094a5",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "zu",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: zu + Dativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "etw. mit + Dat. in Einklang bringen",
@@ -628,7 +883,18 @@
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Nomen-Verb-Verbindungen",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
     "sourceType": "library",
-    "nvv": "etw. mit + Dat. in Einklang|bringen"
+    "nvv": "etw. mit + Dat. in Einklang|bringen",
+    "id": "wq-19cf6cc0b7",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Mir bleiben monatlich … übrig.",
@@ -639,7 +905,10 @@
     "en": "I have … left each month",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Redemittel",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-aaf6b56b24",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "kostenfrei",
@@ -650,7 +919,10 @@
     "en": "free of charge",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Wortbildung",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-afbc34990e",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "in Höhe von + Dat.",
@@ -661,7 +933,17 @@
     "en": "amounting to",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Grammatik im Kontext",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2b5a7dce1a",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "von",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: von + Dativ"
+    ]
   },
   {
     "w": "infolge + Gen.",
@@ -672,7 +954,10 @@
     "en": "as a result of",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Grammatik im Kontext",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-aab8eccfbf",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "je nach + Dat.",
@@ -683,6 +968,17 @@
     "en": "depending on",
     "tag": "B2 | Studium & Hochschule | Studienfinanzierung & studentisches Leben | Grammatik im Kontext",
     "l": "b2-studium-hochschule-studienfinanzierung-studentisches-leben",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f204a1d897",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "nach",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: nach + Dativ",
+      "zweiteiliger Konnektor"
+    ]
   }
 ]

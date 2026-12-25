@@ -8,7 +8,12 @@
     "en": "stereotype / cliché",
     "tag": "B2 | Partnerschaft & Familie | Fernbeziehungen & interkulturelle Familien | Grundwortschatz",
     "l": "b2-partnerschaft-familie-fernbeziehungen-interkulturelle-familien",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-abcb32b6a0",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Klischees"
   },
   {
     "w": "die Distanz, Distanzen (räumlich)",
@@ -19,7 +24,11 @@
     "en": "physical distance",
     "tag": "B2 | Partnerschaft & Familie | Fernbeziehungen & interkulturelle Familien | Grundwortschatz",
     "l": "b2-partnerschaft-familie-fernbeziehungen-interkulturelle-familien",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-cfbabda928",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Identität, Identitäten",
@@ -30,7 +39,12 @@
     "en": "identity",
     "tag": "B2 | Partnerschaft & Familie | Fernbeziehungen & interkulturelle Familien | Grundwortschatz",
     "l": "b2-partnerschaft-familie-fernbeziehungen-interkulturelle-familien",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3943068894",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Identitäten"
   },
   {
     "w": "die Zeitverschiebung, Zeitverschiebungen",
@@ -41,7 +55,12 @@
     "en": "time difference",
     "tag": "B2 | Partnerschaft & Familie | Fernbeziehungen & interkulturelle Familien | Grundwortschatz",
     "l": "b2-partnerschaft-familie-fernbeziehungen-interkulturelle-familien",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-026ba1cae4",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Zeitverschiebungen"
   },
   {
     "w": "die Familiensprache, Familiensprachen",
@@ -52,7 +71,12 @@
     "en": "family language",
     "tag": "B2 | Partnerschaft & Familie | Fernbeziehungen & interkulturelle Familien | Grundwortschatz",
     "l": "b2-partnerschaft-familie-fernbeziehungen-interkulturelle-familien",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ddfa71db1d",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Familiensprachen"
   },
   {
     "w": "die Flexibilität (Sg.)",
@@ -63,7 +87,11 @@
     "en": "flexibility",
     "tag": "B2 | Partnerschaft & Familie | Fernbeziehungen & interkulturelle Familien | Erweiterter Wortschatz",
     "l": "b2-partnerschaft-familie-fernbeziehungen-interkulturelle-familien",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1eca3894a6",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "etwas erfordern",
@@ -74,7 +102,10 @@
     "en": "to require / to demand",
     "tag": "B2 | Partnerschaft & Familie | Fernbeziehungen & interkulturelle Familien | Erweiterter Wortschatz",
     "l": "b2-partnerschaft-familie-fernbeziehungen-interkulturelle-familien",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-7ab33bc7d5",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "die Chancengleichheit (Sg.)",
@@ -85,7 +116,11 @@
     "en": "equal opportunity",
     "tag": "B2 | Partnerschaft & Familie | Fernbeziehungen & interkulturelle Familien | Erweiterter Wortschatz",
     "l": "b2-partnerschaft-familie-fernbeziehungen-interkulturelle-familien",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2ce93306d5",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Perspektive, Perspektiven (Zukunft)",
@@ -96,7 +131,11 @@
     "en": "future prospect",
     "tag": "B2 | Partnerschaft & Familie | Fernbeziehungen & interkulturelle Familien | Erweiterter Wortschatz",
     "l": "b2-partnerschaft-familie-fernbeziehungen-interkulturelle-familien",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3bc356d758",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "das Zugehörigkeitsgefühl, Zugehörigkeitsgefühle",
@@ -107,7 +146,12 @@
     "en": "sense of belonging",
     "tag": "B2 | Partnerschaft & Familie | Fernbeziehungen & interkulturelle Familien | Erweiterter Wortschatz",
     "l": "b2-partnerschaft-familie-fernbeziehungen-interkulturelle-familien",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-0e3a766ea9",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Zugehörigkeitsgefühle"
   },
   {
     "w": "interkulturell",
@@ -118,7 +162,10 @@
     "en": "intercultural",
     "tag": "B2 | Partnerschaft & Familie | Fernbeziehungen & interkulturelle Familien | Erweiterter Wortschatz",
     "l": "b2-partnerschaft-familie-fernbeziehungen-interkulturelle-familien",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-53ba0041d6",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "multikulturell",
@@ -129,7 +176,10 @@
     "en": "multicultural",
     "tag": "B2 | Partnerschaft & Familie | Fernbeziehungen & interkulturelle Familien | Wortbildung",
     "l": "b2-partnerschaft-familie-fernbeziehungen-interkulturelle-familien",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-8b48e4cfcd",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "bikulturell",
@@ -140,7 +190,10 @@
     "en": "bicultural",
     "tag": "B2 | Partnerschaft & Familie | Fernbeziehungen & interkulturelle Familien | Wortbildung",
     "l": "b2-partnerschaft-familie-fernbeziehungen-interkulturelle-familien",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6023401a60",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "binational",
@@ -151,7 +204,10 @@
     "en": "binational",
     "tag": "B2 | Partnerschaft & Familie | Fernbeziehungen & interkulturelle Familien | Wortbildung",
     "l": "b2-partnerschaft-familie-fernbeziehungen-interkulturelle-familien",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-cc4849503f",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "weit entfernt von + Dat.",
@@ -162,7 +218,17 @@
     "en": "far away from",
     "tag": "B2 | Partnerschaft & Familie | Fernbeziehungen & interkulturelle Familien | Wortbildung",
     "l": "b2-partnerschaft-familie-fernbeziehungen-interkulturelle-familien",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2777008366",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "von",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: von + Dativ"
+    ]
   },
   {
     "w": "eine Fernbeziehung führen",
@@ -174,7 +240,10 @@
     "tag": "B2 | Partnerschaft & Familie | Fernbeziehungen & interkulturelle Familien | Kollokationen",
     "l": "b2-partnerschaft-familie-fernbeziehungen-interkulturelle-familien",
     "sourceType": "library",
-    "coll": "eine Fernbeziehung|führen"
+    "coll": "eine Fernbeziehung|führen",
+    "id": "wq-554151e7c6",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "sich Zeit für + Akk. nehmen",
@@ -186,7 +255,18 @@
     "tag": "B2 | Partnerschaft & Familie | Fernbeziehungen & interkulturelle Familien | Kollokationen",
     "l": "b2-partnerschaft-familie-fernbeziehungen-interkulturelle-familien",
     "sourceType": "library",
-    "coll": "sich Zeit für + Akk.|nehmen"
+    "coll": "sich Zeit für + Akk.|nehmen",
+    "id": "wq-9f7b272d99",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "für",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: für + Akkusativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "mehrsprachig aufwachsen",
@@ -198,7 +278,10 @@
     "tag": "B2 | Partnerschaft & Familie | Fernbeziehungen & interkulturelle Familien | Kollokationen",
     "l": "b2-partnerschaft-familie-fernbeziehungen-interkulturelle-familien",
     "sourceType": "library",
-    "coll": "mehrsprachig|aufwachsen"
+    "coll": "mehrsprachig|aufwachsen",
+    "id": "wq-35c39e67e7",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "Wann passt es dir, … zu …?",
@@ -209,7 +292,10 @@
     "en": "When is it convenient for you to …?",
     "tag": "B2 | Partnerschaft & Familie | Fernbeziehungen & interkulturelle Familien | Redemittel",
     "l": "b2-partnerschaft-familie-fernbeziehungen-interkulturelle-familien",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-fa8777e70e",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "die Sehnsucht nach + Dat., Sehnsüchte",
@@ -220,7 +306,19 @@
     "en": "longing / yearning",
     "tag": "B2 | Partnerschaft & Familie | Fernbeziehungen & interkulturelle Familien | Grammatik im Kontext",
     "l": "b2-partnerschaft-familie-fernbeziehungen-interkulturelle-familien",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-952ee140dd",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Sehnsüchte",
+    "pattern": {
+      "preposition": "nach",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: nach + Dativ"
+    ]
   },
   {
     "w": "Je …, desto …",
@@ -231,7 +329,13 @@
     "en": "the more …, the …",
     "tag": "B2 | Partnerschaft & Familie | Fernbeziehungen & interkulturelle Familien | Grammatik im Kontext",
     "l": "b2-partnerschaft-familie-fernbeziehungen-interkulturelle-familien",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1286dfb44c",
+    "pos": "expression",
+    "level": "B2",
+    "grammar": [
+      "zweiteiliger Konnektor"
+    ]
   },
   {
     "w": "sagen, man sei … (Konjunktiv I)",
@@ -242,6 +346,9 @@
     "en": "reporting someone’s situation indirectly",
     "tag": "B2 | Partnerschaft & Familie | Fernbeziehungen & interkulturelle Familien | Grammatik im Kontext",
     "l": "b2-partnerschaft-familie-fernbeziehungen-interkulturelle-familien",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-aca5de235b",
+    "pos": "expression",
+    "level": "B2"
   }
 ]

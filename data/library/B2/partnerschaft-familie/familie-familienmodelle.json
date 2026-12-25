@@ -8,7 +8,12 @@
     "en": "stepdaughter / stepson",
     "tag": "B2 | Partnerschaft & Familie | Familie & Familienmodelle | Grundwortschatz",
     "l": "b2-partnerschaft-familie-familie-familienmodelle",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-15b2ee5f5d",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Stieftöchter"
   },
   {
     "w": "leiblich",
@@ -19,7 +24,10 @@
     "en": "biological",
     "tag": "B2 | Partnerschaft & Familie | Familie & Familienmodelle | Grundwortschatz",
     "l": "b2-partnerschaft-familie-familie-familienmodelle",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-aff9cfeb2b",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "die Generation, Generationen",
@@ -30,7 +38,12 @@
     "en": "generation",
     "tag": "B2 | Partnerschaft & Familie | Familie & Familienmodelle | Grundwortschatz",
     "l": "b2-partnerschaft-familie-familie-familienmodelle",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b31204a716",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Generationen"
   },
   {
     "w": "die Patchworkfamilie, Patchworkfamilien",
@@ -41,7 +54,12 @@
     "en": "patchwork family / blended family",
     "tag": "B2 | Partnerschaft & Familie | Familie & Familienmodelle | Grundwortschatz",
     "l": "b2-partnerschaft-familie-familie-familienmodelle",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-cf37003c89",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Patchworkfamilien"
   },
   {
     "w": "der / die Alleinerziehende, die Alleinerziehenden",
@@ -52,7 +70,10 @@
     "en": "single parent",
     "tag": "B2 | Partnerschaft & Familie | Familie & Familienmodelle | Grundwortschatz",
     "l": "b2-partnerschaft-familie-familie-familienmodelle",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-70d0663b52",
+    "pos": "noun",
+    "level": "B2"
   },
   {
     "w": "die Lebensform, Lebensformen",
@@ -63,7 +84,12 @@
     "en": "living arrangement",
     "tag": "B2 | Partnerschaft & Familie | Familie & Familienmodelle | Grundwortschatz",
     "l": "b2-partnerschaft-familie-familie-familienmodelle",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-531411115a",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Lebensformen"
   },
   {
     "w": "die Statistik, Statistiken",
@@ -74,7 +100,12 @@
     "en": "statistics",
     "tag": "B2 | Partnerschaft & Familie | Familie & Familienmodelle | Grundwortschatz",
     "l": "b2-partnerschaft-familie-familie-familienmodelle",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-cae6b6f8bd",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Statistiken"
   },
   {
     "w": "die Halbgeschwister (Pl.)",
@@ -85,7 +116,11 @@
     "en": "half-siblings",
     "tag": "B2 | Partnerschaft & Familie | Familie & Familienmodelle | Grundwortschatz",
     "l": "b2-partnerschaft-familie-familie-familienmodelle",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c042de9dbc",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Stiefgeschwister (Pl.)",
@@ -96,7 +131,11 @@
     "en": "stepsiblings",
     "tag": "B2 | Partnerschaft & Familie | Familie & Familienmodelle | Grundwortschatz",
     "l": "b2-partnerschaft-familie-familie-familienmodelle",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9d5c08ee57",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "das Adoptivkind, Adoptivkinder",
@@ -107,7 +146,12 @@
     "en": "adopted child",
     "tag": "B2 | Partnerschaft & Familie | Familie & Familienmodelle | Grundwortschatz",
     "l": "b2-partnerschaft-familie-familie-familienmodelle",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-996c40ce4f",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Adoptivkinder"
   },
   {
     "w": "das Stiefkind, Stiefkinder",
@@ -118,7 +162,12 @@
     "en": "stepchild",
     "tag": "B2 | Partnerschaft & Familie | Familie & Familienmodelle | Grundwortschatz",
     "l": "b2-partnerschaft-familie-familie-familienmodelle",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b4894c3628",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Stiefkinder"
   },
   {
     "w": "der Elternteil, Elternteile",
@@ -129,7 +178,12 @@
     "en": "parent",
     "tag": "B2 | Partnerschaft & Familie | Familie & Familienmodelle | Grundwortschatz",
     "l": "b2-partnerschaft-familie-familie-familienmodelle",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-92d4ac9eb5",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Elternteile"
   },
   {
     "w": "der Anteil an + Dat., Anteile",
@@ -140,7 +194,19 @@
     "en": "share of",
     "tag": "B2 | Partnerschaft & Familie | Familie & Familienmodelle | Grundwortschatz",
     "l": "b2-partnerschaft-familie-familie-familienmodelle",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-17f8c18df5",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Anteile",
+    "pattern": {
+      "preposition": "an",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: an + Dativ"
+    ]
   },
   {
     "w": "die Konstellation, Konstellationen",
@@ -151,7 +217,12 @@
     "en": "family configuration",
     "tag": "B2 | Partnerschaft & Familie | Familie & Familienmodelle | Erweiterter Wortschatz",
     "l": "b2-partnerschaft-familie-familie-familienmodelle",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f8533d6104",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Konstellationen"
   },
   {
     "w": "abnehmen (Zahl oder Anteil)",
@@ -162,7 +233,13 @@
     "en": "decrease",
     "tag": "B2 | Partnerschaft & Familie | Familie & Familienmodelle | Erweiterter Wortschatz",
     "l": "b2-partnerschaft-familie-familie-familienmodelle",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2c495a7fb0",
+    "pos": "verb",
+    "level": "B2",
+    "grammar": [
+      "trennbares Verb"
+    ]
   },
   {
     "w": "sich um + Akk. erhöhen",
@@ -173,7 +250,18 @@
     "en": "increase by",
     "tag": "B2 | Partnerschaft & Familie | Familie & Familienmodelle | Erweiterter Wortschatz",
     "l": "b2-partnerschaft-familie-familie-familienmodelle",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f96f147770",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "um",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: um + Akkusativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "auf + Akk. sinken",
@@ -184,7 +272,17 @@
     "en": "fall to",
     "tag": "B2 | Partnerschaft & Familie | Familie & Familienmodelle | Erweiterter Wortschatz",
     "l": "b2-partnerschaft-familie-familie-familienmodelle",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b6b403e3b9",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: auf + Akkusativ"
+    ]
   },
   {
     "w": "auf + Akk. steigen",
@@ -195,7 +293,17 @@
     "en": "rise to",
     "tag": "B2 | Partnerschaft & Familie | Familie & Familienmodelle | Erweiterter Wortschatz",
     "l": "b2-partnerschaft-familie-familie-familienmodelle",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3a0350cfc6",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: auf + Akkusativ"
+    ]
   },
   {
     "w": "zunehmen (Zahl oder Anteil)",
@@ -206,7 +314,13 @@
     "en": "increase",
     "tag": "B2 | Partnerschaft & Familie | Familie & Familienmodelle | Erweiterter Wortschatz",
     "l": "b2-partnerschaft-familie-familie-familienmodelle",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d7c89ce704",
+    "pos": "verb",
+    "level": "B2",
+    "grammar": [
+      "trennbares Verb"
+    ]
   },
   {
     "w": "etwas über + Akk. aussagen",
@@ -217,7 +331,17 @@
     "en": "indicate something about",
     "tag": "B2 | Partnerschaft & Familie | Familie & Familienmodelle | Erweiterter Wortschatz",
     "l": "b2-partnerschaft-familie-familie-familienmodelle",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-10d5423e3f",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "über",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: über + Akkusativ"
+    ]
   },
   {
     "w": "das Verhältnis von + Dat. zu + Dat., Verhältnisse",
@@ -228,7 +352,19 @@
     "en": "ratio of … to …",
     "tag": "B2 | Partnerschaft & Familie | Familie & Familienmodelle | Erweiterter Wortschatz",
     "l": "b2-partnerschaft-familie-familie-familienmodelle",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-61dd24d4b9",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Verhältnisse",
+    "pattern": {
+      "preposition": "von",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: von + Dativ"
+    ]
   },
   {
     "w": "alleinerziehend",
@@ -239,7 +375,10 @@
     "en": "raising a child as a single parent",
     "tag": "B2 | Partnerschaft & Familie | Familie & Familienmodelle | Wortbildung",
     "l": "b2-partnerschaft-familie-familie-familienmodelle",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-85484b4ef7",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "Aus der Grafik geht hervor, dass …",
@@ -250,7 +389,10 @@
     "en": "The chart shows that …",
     "tag": "B2 | Partnerschaft & Familie | Familie & Familienmodelle | Redemittel",
     "l": "b2-partnerschaft-familie-familie-familienmodelle",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-944dd4eb37",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "das Verhältnis zu + Dat., Verhältnisse",
@@ -261,7 +403,19 @@
     "en": "relationship with",
     "tag": "B2 | Partnerschaft & Familie | Familie & Familienmodelle | Grammatik im Kontext",
     "l": "b2-partnerschaft-familie-familie-familienmodelle",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c78ef9e9b8",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Verhältnisse",
+    "pattern": {
+      "preposition": "zu",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: zu + Dativ"
+    ]
   },
   {
     "w": "berichten, jemand habe … (Konjunktiv I)",
@@ -272,7 +426,10 @@
     "en": "reporting a past event indirectly",
     "tag": "B2 | Partnerschaft & Familie | Familie & Familienmodelle | Grammatik im Kontext",
     "l": "b2-partnerschaft-familie-familie-familienmodelle",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c7f35c8cce",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "stagnieren",
@@ -283,6 +440,9 @@
     "en": "to stagnate",
     "tag": "B2 | Partnerschaft & Familie | Familie & Familienmodelle | Lesewortschatz",
     "l": "b2-partnerschaft-familie-familie-familienmodelle",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b8aa0b35d9",
+    "pos": "verb",
+    "level": "B2"
   }
 ]

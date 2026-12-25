@@ -8,7 +8,12 @@
     "en": "employment relationship",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsverhältnis & Kündigung | Grundwortschatz",
     "l": "b2-arbeitswelt-arbeitsverhaeltnis",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d23e49dcee",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Arbeitsverhältnisse"
   },
   {
     "w": "der Arbeitgeber, Arbeitgeber / die Arbeitgeberin, Arbeitgeberinnen",
@@ -19,7 +24,12 @@
     "en": "employer",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsverhältnis & Kündigung | Grundwortschatz",
     "l": "b2-arbeitswelt-arbeitsverhaeltnis",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-cc6fb1324b",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Arbeitgeber"
   },
   {
     "w": "der Arbeitnehmer, Arbeitnehmer / die Arbeitnehmerin, Arbeitnehmerinnen",
@@ -30,7 +40,12 @@
     "en": "employee",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsverhältnis & Kündigung | Grundwortschatz",
     "l": "b2-arbeitswelt-arbeitsverhaeltnis",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5f7ec7a8c3",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Arbeitnehmer"
   },
   {
     "w": "der Arbeitsvertrag, Arbeitsverträge",
@@ -41,7 +56,12 @@
     "en": "employment contract",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsverhältnis & Kündigung | Grundwortschatz",
     "l": "b2-arbeitswelt-arbeitsverhaeltnis",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9139c7d3ee",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Arbeitsverträge"
   },
   {
     "w": "die Probezeit, Probezeiten",
@@ -52,7 +72,12 @@
     "en": "probationary period",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsverhältnis & Kündigung | Grundwortschatz",
     "l": "b2-arbeitswelt-arbeitsverhaeltnis",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-715603a3a7",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Probezeiten"
   },
   {
     "w": "die Kündigung, Kündigungen",
@@ -63,7 +88,12 @@
     "en": "notice of termination",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsverhältnis & Kündigung | Grundwortschatz",
     "l": "b2-arbeitswelt-arbeitsverhaeltnis",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d1d143456c",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Kündigungen"
   },
   {
     "w": "die Kündigungsfrist, Kündigungsfristen",
@@ -74,7 +104,12 @@
     "en": "notice period",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsverhältnis & Kündigung | Grundwortschatz",
     "l": "b2-arbeitswelt-arbeitsverhaeltnis",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-4bda618e26",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Kündigungsfristen"
   },
   {
     "w": "der Kündigungsgrund, Kündigungsgründe",
@@ -85,7 +120,12 @@
     "en": "reason for termination",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsverhältnis & Kündigung | Grundwortschatz",
     "l": "b2-arbeitswelt-arbeitsverhaeltnis",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-eed30ea53a",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Kündigungsgründe"
   },
   {
     "w": "das Arbeitszeugnis, Arbeitszeugnisse",
@@ -96,7 +136,12 @@
     "en": "employment reference",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsverhältnis & Kündigung | Grundwortschatz",
     "l": "b2-arbeitswelt-arbeitsverhaeltnis",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-7828748cad",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Arbeitszeugnisse"
   },
   {
     "w": "fristlos",
@@ -107,7 +152,10 @@
     "en": "without notice",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsverhältnis & Kündigung | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-arbeitsverhaeltnis",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-63b608d493",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "das Arbeitsgericht, Arbeitsgerichte",
@@ -118,7 +166,12 @@
     "en": "labour court",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsverhältnis & Kündigung | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-arbeitsverhaeltnis",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-45cd61d883",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Arbeitsgerichte"
   },
   {
     "w": "der Diebstahl, Diebstähle",
@@ -129,7 +182,12 @@
     "en": "theft",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsverhältnis & Kündigung | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-arbeitsverhaeltnis",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-dcad3a17f1",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Diebstähle"
   },
   {
     "w": "die Abmahnung, Abmahnungen",
@@ -140,7 +198,12 @@
     "en": "formal warning",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsverhältnis & Kündigung | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-arbeitsverhaeltnis",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5431eb482a",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Abmahnungen"
   },
   {
     "w": "die Entlassung, Entlassungen",
@@ -151,7 +214,12 @@
     "en": "dismissal",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsverhältnis & Kündigung | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-arbeitsverhaeltnis",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-facf41942d",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Entlassungen"
   },
   {
     "w": "der Aufhebungsvertrag, Aufhebungsverträge",
@@ -162,7 +230,12 @@
     "en": "mutual termination agreement",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsverhältnis & Kündigung | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-arbeitsverhaeltnis",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c4b51d6c57",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Aufhebungsverträge"
   },
   {
     "w": "fristgerecht",
@@ -173,7 +246,10 @@
     "en": "with due notice",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsverhältnis & Kündigung | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-arbeitsverhaeltnis",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-91ee91e033",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "jdn. entlassen",
@@ -184,7 +260,10 @@
     "en": "dismiss someone",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsverhältnis & Kündigung | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-arbeitsverhaeltnis",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-78e264e9a5",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "jdn. den Job kosten",
@@ -196,7 +275,10 @@
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsverhältnis & Kündigung | Kollokationen",
     "l": "b2-arbeitswelt-arbeitsverhaeltnis",
     "sourceType": "library",
-    "coll": "jdn. den Job|kosten"
+    "coll": "jdn. den Job|kosten",
+    "id": "wq-051e6f2da1",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "einen Arbeitsvertrag abschließen",
@@ -208,7 +290,10 @@
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsverhältnis & Kündigung | Kollokationen",
     "l": "b2-arbeitswelt-arbeitsverhaeltnis",
     "sourceType": "library",
-    "coll": "einen Arbeitsvertrag|abschließen"
+    "coll": "einen Arbeitsvertrag|abschließen",
+    "id": "wq-ddfda14e80",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "die Kündigung einreichen",
@@ -220,7 +305,11 @@
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsverhältnis & Kündigung | Kollokationen",
     "l": "b2-arbeitswelt-arbeitsverhaeltnis",
     "sourceType": "library",
-    "coll": "die Kündigung|einreichen"
+    "coll": "die Kündigung|einreichen",
+    "id": "wq-7887604871",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "eine Kündigung erhalten",
@@ -232,7 +321,10 @@
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsverhältnis & Kündigung | Kollokationen",
     "l": "b2-arbeitswelt-arbeitsverhaeltnis",
     "sourceType": "library",
-    "coll": "eine Kündigung|erhalten"
+    "coll": "eine Kündigung|erhalten",
+    "id": "wq-0c656b36c1",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "einen befristeten Vertrag auslaufen lassen",
@@ -244,7 +336,10 @@
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsverhältnis & Kündigung | Kollokationen",
     "l": "b2-arbeitswelt-arbeitsverhaeltnis",
     "sourceType": "library",
-    "coll": "einen befristeten Vertrag auslaufen|lassen"
+    "coll": "einen befristeten Vertrag auslaufen|lassen",
+    "id": "wq-195fe9f944",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "ein Arbeitszeugnis anfordern",
@@ -256,7 +351,10 @@
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsverhältnis & Kündigung | Kollokationen",
     "l": "b2-arbeitswelt-arbeitsverhaeltnis",
     "sourceType": "library",
-    "coll": "ein Arbeitszeugnis|anfordern"
+    "coll": "ein Arbeitszeugnis|anfordern",
+    "id": "wq-6f55e50e5f",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "eine Kündigung aussprechen",
@@ -268,7 +366,13 @@
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsverhältnis & Kündigung | Nomen-Verb-Verbindungen",
     "l": "b2-arbeitswelt-arbeitsverhaeltnis",
     "sourceType": "library",
-    "nvv": "eine Kündigung|aussprechen"
+    "nvv": "eine Kündigung|aussprechen",
+    "id": "wq-c90248eda8",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "einen Antrag auf + Akk. stellen",
@@ -280,7 +384,18 @@
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsverhältnis & Kündigung | Nomen-Verb-Verbindungen",
     "l": "b2-arbeitswelt-arbeitsverhaeltnis",
     "sourceType": "library",
-    "nvv": "einen Antrag auf + Akk.|stellen"
+    "nvv": "einen Antrag auf + Akk.|stellen",
+    "id": "wq-94f28ccd97",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: auf + Akkusativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "eine Vereinbarung mit + Dat. treffen",
@@ -292,7 +407,18 @@
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsverhältnis & Kündigung | Nomen-Verb-Verbindungen",
     "l": "b2-arbeitswelt-arbeitsverhaeltnis",
     "sourceType": "library",
-    "nvv": "eine Vereinbarung mit + Dat.|treffen"
+    "nvv": "eine Vereinbarung mit + Dat.|treffen",
+    "id": "wq-094cb79f01",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Könnten Sie mir bitte bestätigen, dass …?",
@@ -303,7 +429,10 @@
     "en": "Could you please confirm that …?",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsverhältnis & Kündigung | Redemittel",
     "l": "b2-arbeitswelt-arbeitsverhaeltnis",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-77619a35a7",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "unbefristet",
@@ -314,7 +443,10 @@
     "en": "open-ended",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsverhältnis & Kündigung | Wortbildung",
     "l": "b2-arbeitswelt-arbeitsverhaeltnis",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ff44565a0f",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "befristet sein auf + Akk.",
@@ -325,7 +457,17 @@
     "en": "be limited to",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsverhältnis & Kündigung | Wortfamilien",
     "l": "b2-arbeitswelt-arbeitsverhaeltnis",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-63aae6ceb5",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: auf + Akkusativ"
+    ]
   },
   {
     "w": "jdn. einstellen",
@@ -336,7 +478,13 @@
     "en": "hire someone",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsverhältnis & Kündigung | Wortfamilien",
     "l": "b2-arbeitswelt-arbeitsverhaeltnis",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d7967b4425",
+    "pos": "verb",
+    "level": "B2",
+    "grammar": [
+      "trennbares Verb"
+    ]
   },
   {
     "w": "selbst kündigen (als Arbeitnehmer)",
@@ -347,7 +495,10 @@
     "en": "resign",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsverhältnis & Kündigung | Wortfamilien",
     "l": "b2-arbeitswelt-arbeitsverhaeltnis",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-4f6842fcf0",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "jdm. kündigen (als Arbeitgeber)",
@@ -358,6 +509,9 @@
     "en": "give an employee notice",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsverhältnis & Kündigung | Wortfamilien",
     "l": "b2-arbeitswelt-arbeitsverhaeltnis",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-64233e3d90",
+    "pos": "verb",
+    "level": "B2"
   }
 ]

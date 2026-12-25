@@ -8,7 +8,11 @@
     "en": "world affairs",
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Grundwortschatz",
     "l": "b2-medien-nachrichten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3b5e0fbd62",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "die Tagespresse (Sg.)",
@@ -19,7 +23,11 @@
     "en": "daily press",
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Grundwortschatz",
     "l": "b2-medien-nachrichten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3f409ae7e3",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Nachricht, Nachrichten (Meldung)",
@@ -30,7 +38,11 @@
     "en": "news item",
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Grundwortschatz",
     "l": "b2-medien-nachrichten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3fb17e461b",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Nachrichten (Pl., Sendung)",
@@ -41,7 +53,11 @@
     "en": "news bulletin",
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Grundwortschatz",
     "l": "b2-medien-nachrichten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-8f31b8c4c4",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Quelle, Quellen",
@@ -52,7 +68,12 @@
     "en": "source",
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Grundwortschatz",
     "l": "b2-medien-nachrichten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5cb67e4a1c",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Quellen"
   },
   {
     "w": "die Schlagzeile, Schlagzeilen",
@@ -63,7 +84,12 @@
     "en": "headline",
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Grundwortschatz",
     "l": "b2-medien-nachrichten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a56021e5a8",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Schlagzeilen"
   },
   {
     "w": "der Beitrag, Beiträge (Journalismus)",
@@ -74,7 +100,11 @@
     "en": "feature",
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Grundwortschatz",
     "l": "b2-medien-nachrichten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-499814e61b",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "die Redaktion, Redaktionen",
@@ -85,7 +115,12 @@
     "en": "editorial team",
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Grundwortschatz",
     "l": "b2-medien-nachrichten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-7827e63481",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Redaktionen"
   },
   {
     "w": "der Kommentar, Kommentare (Presse)",
@@ -96,7 +131,11 @@
     "en": "opinion piece",
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Grundwortschatz",
     "l": "b2-medien-nachrichten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-01120921a9",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "die Meldung, Meldungen",
@@ -107,7 +146,12 @@
     "en": "news item",
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Grundwortschatz",
     "l": "b2-medien-nachrichten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-4c7bd3e998",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Meldungen"
   },
   {
     "w": "das Nachrichtenmagazin, Nachrichtenmagazine",
@@ -118,7 +162,12 @@
     "en": "news magazine",
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Grundwortschatz",
     "l": "b2-medien-nachrichten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f1bbfa2b53",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Nachrichtenmagazine"
   },
   {
     "w": "das Printmedium, Printmedien",
@@ -129,7 +178,12 @@
     "en": "print medium",
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Grundwortschatz",
     "l": "b2-medien-nachrichten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2dc287ac51",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Printmedien"
   },
   {
     "w": "repräsentativ für + Akk.",
@@ -140,7 +194,17 @@
     "en": "representative of",
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Erweiterter Wortschatz",
     "l": "b2-medien-nachrichten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f8a3aec7dc",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "für",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: für + Akkusativ"
+    ]
   },
   {
     "w": "erwartungsgemäß",
@@ -151,7 +215,10 @@
     "en": "as expected",
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Erweiterter Wortschatz",
     "l": "b2-medien-nachrichten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e751962890",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "etw. angeben",
@@ -162,7 +229,13 @@
     "en": "state",
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Erweiterter Wortschatz",
     "l": "b2-medien-nachrichten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-90f5fdbaf9",
+    "pos": "verb",
+    "level": "B2",
+    "grammar": [
+      "trennbares Verb"
+    ]
   },
   {
     "w": "auf + Akk. hindeuten",
@@ -173,7 +246,17 @@
     "en": "indicate",
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Erweiterter Wortschatz",
     "l": "b2-medien-nachrichten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9f2083a31d",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: auf + Akkusativ"
+    ]
   },
   {
     "w": "etw. prägen",
@@ -184,7 +267,10 @@
     "en": "shape",
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Erweiterter Wortschatz",
     "l": "b2-medien-nachrichten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-220a842b54",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "die Berichterstattung (Sg.)",
@@ -195,7 +281,11 @@
     "en": "news coverage",
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Erweiterter Wortschatz",
     "l": "b2-medien-nachrichten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6131a14f92",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Reportage, Reportagen",
@@ -206,7 +296,12 @@
     "en": "feature report",
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Erweiterter Wortschatz",
     "l": "b2-medien-nachrichten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-49bcf6e482",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Reportagen"
   },
   {
     "w": "die Pressemitteilung, Pressemitteilungen",
@@ -217,7 +312,12 @@
     "en": "press release",
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Erweiterter Wortschatz",
     "l": "b2-medien-nachrichten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3db2b3e0e3",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Pressemitteilungen"
   },
   {
     "w": "die Umfrage, Umfragen",
@@ -228,7 +328,12 @@
     "en": "survey",
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Erweiterter Wortschatz",
     "l": "b2-medien-nachrichten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a8d7b23f0c",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Umfragen"
   },
   {
     "w": "die Stichprobe, Stichproben",
@@ -239,7 +344,12 @@
     "en": "sample",
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Erweiterter Wortschatz",
     "l": "b2-medien-nachrichten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-fd5dd4596e",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Stichproben"
   },
   {
     "w": "sachlich",
@@ -250,7 +360,10 @@
     "en": "factual",
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Erweiterter Wortschatz",
     "l": "b2-medien-nachrichten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-93ad15b5bb",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "einseitig",
@@ -261,7 +374,10 @@
     "en": "one-sided",
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Erweiterter Wortschatz",
     "l": "b2-medien-nachrichten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-7c187ae343",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "über + Akk. berichten",
@@ -272,7 +388,17 @@
     "en": "report on",
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Erweiterter Wortschatz",
     "l": "b2-medien-nachrichten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1f959e82ec",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "über",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: über + Akkusativ"
+    ]
   },
   {
     "w": "sich bei + Dat. über + Akk. informieren",
@@ -283,7 +409,18 @@
     "en": "seek information from someone about",
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Erweiterter Wortschatz",
     "l": "b2-medien-nachrichten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-4331d2ce37",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "bei",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: bei + Dativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "aus + Dat. zitieren",
@@ -294,7 +431,17 @@
     "en": "quote from",
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Erweiterter Wortschatz",
     "l": "b2-medien-nachrichten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3c26d4bdc7",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "aus",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: aus + Dativ"
+    ]
   },
   {
     "w": "etw. erläutern",
@@ -305,7 +452,10 @@
     "en": "explain",
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Erweiterter Wortschatz",
     "l": "b2-medien-nachrichten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-4849fc2bd0",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "eine Quelle angeben",
@@ -317,7 +467,10 @@
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Kollokationen",
     "l": "b2-medien-nachrichten",
     "sourceType": "library",
-    "coll": "eine Quelle|angeben"
+    "coll": "eine Quelle|angeben",
+    "id": "wq-6e99391510",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "eine Meldung bestätigen",
@@ -329,7 +482,10 @@
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Kollokationen",
     "l": "b2-medien-nachrichten",
     "sourceType": "library",
-    "coll": "eine Meldung|bestätigen"
+    "coll": "eine Meldung|bestätigen",
+    "id": "wq-13fab3d893",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "die Nachrichten verfolgen",
@@ -341,7 +497,11 @@
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Kollokationen",
     "l": "b2-medien-nachrichten",
     "sourceType": "library",
-    "coll": "die Nachrichten|verfolgen"
+    "coll": "die Nachrichten|verfolgen",
+    "id": "wq-177ec0ce25",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "jdn. auf + Akk. aufmerksam machen",
@@ -353,7 +513,17 @@
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Kollokationen",
     "l": "b2-medien-nachrichten",
     "sourceType": "library",
-    "coll": "jdn. auf + Akk. aufmerksam|machen"
+    "coll": "jdn. auf + Akk. aufmerksam|machen",
+    "id": "wq-7d9e5d9619",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: auf + Akkusativ"
+    ]
   },
   {
     "w": "Bezug auf + Akk. nehmen",
@@ -365,7 +535,18 @@
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Nomen-Verb-Verbindungen",
     "l": "b2-medien-nachrichten",
     "sourceType": "library",
-    "nvv": "Bezug auf + Akk.|nehmen"
+    "nvv": "Bezug auf + Akk.|nehmen",
+    "id": "wq-b1dcdbf17e",
+    "pos": "expression",
+    "level": "B2",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: auf + Akkusativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "etw. in Erfahrung bringen",
@@ -377,7 +558,13 @@
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Nomen-Verb-Verbindungen",
     "l": "b2-medien-nachrichten",
     "sourceType": "library",
-    "nvv": "etw. in Erfahrung|bringen"
+    "nvv": "etw. in Erfahrung|bringen",
+    "id": "wq-af1adacc91",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "eine Rolle bei + Dat. spielen",
@@ -389,7 +576,18 @@
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Nomen-Verb-Verbindungen",
     "l": "b2-medien-nachrichten",
     "sourceType": "library",
-    "nvv": "eine Rolle bei + Dat.|spielen"
+    "nvv": "eine Rolle bei + Dat.|spielen",
+    "id": "wq-19de9c356c",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "bei",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: bei + Dativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "einen Überblick über + Akk. geben",
@@ -401,7 +599,18 @@
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Nomen-Verb-Verbindungen",
     "l": "b2-medien-nachrichten",
     "sourceType": "library",
-    "nvv": "einen Überblick über + Akk.|geben"
+    "nvv": "einen Überblick über + Akk.|geben",
+    "id": "wq-c49061d30f",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "über",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: über + Akkusativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "folgendermaßen",
@@ -412,7 +621,10 @@
     "en": "as follows",
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Redemittel",
     "l": "b2-medien-nachrichten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6da785a690",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "Dem Bericht zufolge …",
@@ -423,7 +635,10 @@
     "en": "According to the report …",
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Redemittel",
     "l": "b2-medien-nachrichten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-757898e629",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Aus dem Artikel geht hervor, dass …",
@@ -434,7 +649,10 @@
     "en": "The article indicates that …",
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Redemittel",
     "l": "b2-medien-nachrichten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e6b30ccf17",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Was mich an dieser Quelle überzeugt, ist …",
@@ -445,7 +663,10 @@
     "en": "What convinces me about this source is …",
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Redemittel",
     "l": "b2-medien-nachrichten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c27de7251d",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "entgegen + Dat.",
@@ -456,7 +677,10 @@
     "en": "contrary to",
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Grammatik im Kontext",
     "l": "b2-medien-nachrichten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-58d970994d",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "Verweiswort: darauf",
@@ -467,7 +691,10 @@
     "en": "to that point",
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Grammatik im Kontext",
     "l": "b2-medien-nachrichten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-882dabecbe",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "dass-Satz mit eigenem Subjekt",
@@ -478,6 +705,9 @@
     "en": "that-clause with a different subject",
     "tag": "B2 | Medien & Kommunikation | Nachrichten & Informationsquellen | Grammatik im Kontext",
     "l": "b2-medien-nachrichten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-513e3f1082",
+    "pos": "other",
+    "level": "B2"
   }
 ]

@@ -8,7 +8,12 @@
     "en": "household",
     "tag": "B2 | Partnerschaft & Familie | Zusammenleben & Alltagsorganisation | Grundwortschatz",
     "l": "b2-partnerschaft-familie-zusammenleben-alltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d4c059b255",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Haushalte"
   },
   {
     "w": "die Aufgabenverteilung, Aufgabenverteilungen",
@@ -19,7 +24,12 @@
     "en": "division of tasks",
     "tag": "B2 | Partnerschaft & Familie | Zusammenleben & Alltagsorganisation | Grundwortschatz",
     "l": "b2-partnerschaft-familie-zusammenleben-alltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a12b9c14cd",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Aufgabenverteilungen"
   },
   {
     "w": "sich um + Akk. verringern",
@@ -30,7 +40,18 @@
     "en": "decrease by",
     "tag": "B2 | Partnerschaft & Familie | Zusammenleben & Alltagsorganisation | Erweiterter Wortschatz",
     "l": "b2-partnerschaft-familie-zusammenleben-alltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d4f943dfbd",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "um",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: um + Akkusativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "sich mit + Dat. bei + Dat. abwechseln",
@@ -41,7 +62,18 @@
     "en": "take turns with someone doing something",
     "tag": "B2 | Partnerschaft & Familie | Zusammenleben & Alltagsorganisation | Erweiterter Wortschatz",
     "l": "b2-partnerschaft-familie-zusammenleben-alltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c90d31907e",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "alleinlebend",
@@ -52,7 +84,10 @@
     "en": "living alone",
     "tag": "B2 | Partnerschaft & Familie | Zusammenleben & Alltagsorganisation | Erweiterter Wortschatz",
     "l": "b2-partnerschaft-familie-zusammenleben-alltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-928092d9fa",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "den Haushalt führen",
@@ -64,7 +99,10 @@
     "tag": "B2 | Partnerschaft & Familie | Zusammenleben & Alltagsorganisation | Kollokationen",
     "l": "b2-partnerschaft-familie-zusammenleben-alltag",
     "sourceType": "library",
-    "coll": "den Haushalt|führen"
+    "coll": "den Haushalt|führen",
+    "id": "wq-27fff284a5",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "die Hausarbeit aufteilen",
@@ -76,7 +114,11 @@
     "tag": "B2 | Partnerschaft & Familie | Zusammenleben & Alltagsorganisation | Kollokationen",
     "l": "b2-partnerschaft-familie-zusammenleben-alltag",
     "sourceType": "library",
-    "coll": "die Hausarbeit|aufteilen"
+    "coll": "die Hausarbeit|aufteilen",
+    "id": "wq-ff322e373f",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "sich (Dat.) die Kosten teilen",
@@ -88,7 +130,13 @@
     "tag": "B2 | Partnerschaft & Familie | Zusammenleben & Alltagsorganisation | Kollokationen",
     "l": "b2-partnerschaft-familie-zusammenleben-alltag",
     "sourceType": "library",
-    "coll": "sich (Dat.) die Kosten|teilen"
+    "coll": "sich (Dat.) die Kosten|teilen",
+    "id": "wq-79dd593d89",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "reflexives Verb"
+    ]
   },
   {
     "w": "eine Vereinbarung treffen",
@@ -100,7 +148,13 @@
     "tag": "B2 | Partnerschaft & Familie | Zusammenleben & Alltagsorganisation | Nomen-Verb-Verbindungen",
     "l": "b2-partnerschaft-familie-zusammenleben-alltag",
     "sourceType": "library",
-    "nvv": "eine Vereinbarung|treffen"
+    "nvv": "eine Vereinbarung|treffen",
+    "id": "wq-f3f9de872b",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "der Einfachheit halber",
@@ -111,7 +165,11 @@
     "en": "for the sake of simplicity",
     "tag": "B2 | Partnerschaft & Familie | Zusammenleben & Alltagsorganisation | Redemittel",
     "l": "b2-partnerschaft-familie-zusammenleben-alltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5d4a5858ee",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "Könnten wir uns darauf einigen, dass …?",
@@ -122,7 +180,10 @@
     "en": "Could we agree that …?",
     "tag": "B2 | Partnerschaft & Familie | Zusammenleben & Alltagsorganisation | Redemittel",
     "l": "b2-partnerschaft-familie-zusammenleben-alltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e03a19c406",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Wer …, der …",
@@ -133,7 +194,10 @@
     "en": "whoever …",
     "tag": "B2 | Partnerschaft & Familie | Zusammenleben & Alltagsorganisation | Grammatik im Kontext",
     "l": "b2-partnerschaft-familie-zusammenleben-alltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-99a8b5672d",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Wem …, der …",
@@ -144,7 +208,10 @@
     "en": "anyone for whom …",
     "tag": "B2 | Partnerschaft & Familie | Zusammenleben & Alltagsorganisation | Grammatik im Kontext",
     "l": "b2-partnerschaft-familie-zusammenleben-alltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ddc4862fff",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "erklären, sie hätten … (Ersatzform)",
@@ -155,6 +222,9 @@
     "en": "indirect speech with a substitute subjunctive form",
     "tag": "B2 | Partnerschaft & Familie | Zusammenleben & Alltagsorganisation | Grammatik im Kontext",
     "l": "b2-partnerschaft-familie-zusammenleben-alltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-87c1221bc8",
+    "pos": "expression",
+    "level": "B2"
   }
 ]

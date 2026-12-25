@@ -8,7 +8,12 @@
     "en": "defect",
     "tag": "B2 | Service & Dienstleistungen | Beschwerden, Reklamationen & Rückgabe | Grundwortschatz",
     "l": "b2-service-dienstleistungen-beschwerden-reklamationen-rueckgabe",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-8f1d83398f",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Mängel"
   },
   {
     "w": "der Umtausch (hier Sg.)",
@@ -19,7 +24,11 @@
     "en": "exchange",
     "tag": "B2 | Service & Dienstleistungen | Beschwerden, Reklamationen & Rückgabe | Grundwortschatz",
     "l": "b2-service-dienstleistungen-beschwerden-reklamationen-rueckgabe",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ce6b1948be",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "die Beschwerde, Beschwerden",
@@ -30,7 +39,12 @@
     "en": "complaint",
     "tag": "B2 | Service & Dienstleistungen | Beschwerden, Reklamationen & Rückgabe | Grundwortschatz",
     "l": "b2-service-dienstleistungen-beschwerden-reklamationen-rueckgabe",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-50f51edaf4",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Beschwerden"
   },
   {
     "w": "die Erstattung, Erstattungen",
@@ -41,7 +55,12 @@
     "en": "refund",
     "tag": "B2 | Service & Dienstleistungen | Beschwerden, Reklamationen & Rückgabe | Grundwortschatz",
     "l": "b2-service-dienstleistungen-beschwerden-reklamationen-rueckgabe",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1a41b725d5",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Erstattungen"
   },
   {
     "w": "die Reklamation, Reklamationen",
@@ -52,7 +71,12 @@
     "en": "complaint about a fault",
     "tag": "B2 | Service & Dienstleistungen | Beschwerden, Reklamationen & Rückgabe | Grundwortschatz",
     "l": "b2-service-dienstleistungen-beschwerden-reklamationen-rueckgabe",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-03f4097349",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Reklamationen"
   },
   {
     "w": "die Rückgabe, Rückgaben (Kauf)",
@@ -63,7 +87,11 @@
     "en": "return of a purchase",
     "tag": "B2 | Service & Dienstleistungen | Beschwerden, Reklamationen & Rückgabe | Grundwortschatz",
     "l": "b2-service-dienstleistungen-beschwerden-reklamationen-rueckgabe",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-96e25ae6c0",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Rücksendung, Rücksendungen",
@@ -74,7 +102,12 @@
     "en": "return shipment",
     "tag": "B2 | Service & Dienstleistungen | Beschwerden, Reklamationen & Rückgabe | Grundwortschatz",
     "l": "b2-service-dienstleistungen-beschwerden-reklamationen-rueckgabe",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-8ec4421c61",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Rücksendungen"
   },
   {
     "w": "etw. (Akk.) reklamieren",
@@ -85,7 +118,10 @@
     "en": "report a fault with",
     "tag": "B2 | Service & Dienstleistungen | Beschwerden, Reklamationen & Rückgabe | Grundwortschatz",
     "l": "b2-service-dienstleistungen-beschwerden-reklamationen-rueckgabe",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-0f838d7eaf",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "der Widerruf, Widerrufe",
@@ -96,7 +132,12 @@
     "en": "withdrawal",
     "tag": "B2 | Service & Dienstleistungen | Beschwerden, Reklamationen & Rückgabe | Erweiterter Wortschatz",
     "l": "b2-service-dienstleistungen-beschwerden-reklamationen-rueckgabe",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b9b83e2c02",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Widerrufe"
   },
   {
     "w": "die Garantie, Garantien",
@@ -107,7 +148,12 @@
     "en": "commercial guarantee",
     "tag": "B2 | Service & Dienstleistungen | Beschwerden, Reklamationen & Rückgabe | Erweiterter Wortschatz",
     "l": "b2-service-dienstleistungen-beschwerden-reklamationen-rueckgabe",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d29612185b",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Garantien"
   },
   {
     "w": "die Gewährleistung (hier Sg.)",
@@ -118,7 +164,11 @@
     "en": "statutory liability for defects",
     "tag": "B2 | Service & Dienstleistungen | Beschwerden, Reklamationen & Rückgabe | Erweiterter Wortschatz",
     "l": "b2-service-dienstleistungen-beschwerden-reklamationen-rueckgabe",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-4b5d449974",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Kulanz (Sg.)",
@@ -129,7 +179,11 @@
     "en": "goodwill",
     "tag": "B2 | Service & Dienstleistungen | Beschwerden, Reklamationen & Rückgabe | Erweiterter Wortschatz",
     "l": "b2-service-dienstleistungen-beschwerden-reklamationen-rueckgabe",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-bff616c909",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Mogelpackung, -en",
@@ -140,7 +194,11 @@
     "en": "deceptive package",
     "tag": "B2 | Service & Dienstleistungen | Beschwerden, Reklamationen & Rückgabe | Erweiterter Wortschatz",
     "l": "b2-service-dienstleistungen-beschwerden-reklamationen-rueckgabe",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9f3f393dbd",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Nachbesserung, Nachbesserungen",
@@ -151,7 +209,12 @@
     "en": "remedial repair",
     "tag": "B2 | Service & Dienstleistungen | Beschwerden, Reklamationen & Rückgabe | Erweiterter Wortschatz",
     "l": "b2-service-dienstleistungen-beschwerden-reklamationen-rueckgabe",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2f4fec803c",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Nachbesserungen"
   },
   {
     "w": "einen Mangel melden",
@@ -163,7 +226,10 @@
     "tag": "B2 | Service & Dienstleistungen | Beschwerden, Reklamationen & Rückgabe | Kollokationen",
     "l": "b2-service-dienstleistungen-beschwerden-reklamationen-rueckgabe",
     "sourceType": "library",
-    "coll": "einen Mangel|melden"
+    "coll": "einen Mangel|melden",
+    "id": "wq-30653b7b98",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "jdm. den Kaufpreis erstatten",
@@ -175,7 +241,10 @@
     "tag": "B2 | Service & Dienstleistungen | Beschwerden, Reklamationen & Rückgabe | Kollokationen",
     "l": "b2-service-dienstleistungen-beschwerden-reklamationen-rueckgabe",
     "sourceType": "library",
-    "coll": "jdm. den Kaufpreis|erstatten"
+    "coll": "jdm. den Kaufpreis|erstatten",
+    "id": "wq-62e21f0939",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "Abhilfe schaffen",
@@ -187,7 +256,13 @@
     "tag": "B2 | Service & Dienstleistungen | Beschwerden, Reklamationen & Rückgabe | Nomen-Verb-Verbindungen",
     "l": "b2-service-dienstleistungen-beschwerden-reklamationen-rueckgabe",
     "sourceType": "library",
-    "nvv": "Abhilfe|schaffen"
+    "nvv": "Abhilfe|schaffen",
+    "id": "wq-963f3bee37",
+    "pos": "expression",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "jdm. eine Frist setzen",
@@ -199,7 +274,13 @@
     "tag": "B2 | Service & Dienstleistungen | Beschwerden, Reklamationen & Rückgabe | Nomen-Verb-Verbindungen",
     "l": "b2-service-dienstleistungen-beschwerden-reklamationen-rueckgabe",
     "sourceType": "library",
-    "nvv": "jdm. eine Frist|setzen"
+    "nvv": "jdm. eine Frist|setzen",
+    "id": "wq-a86969e138",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Ich melde mich bis … bei Ihnen.",
@@ -210,7 +291,10 @@
     "en": "I will get back to you by …",
     "tag": "B2 | Service & Dienstleistungen | Beschwerden, Reklamationen & Rückgabe | Redemittel",
     "l": "b2-service-dienstleistungen-beschwerden-reklamationen-rueckgabe",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6cbf66b115",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Leider entspricht … nicht … (Dat.)",
@@ -221,7 +305,10 @@
     "en": "unfortunately … does not match …",
     "tag": "B2 | Service & Dienstleistungen | Beschwerden, Reklamationen & Rückgabe | Redemittel",
     "l": "b2-service-dienstleistungen-beschwerden-reklamationen-rueckgabe",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-8cb4e4580d",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Wir bitten um Entschuldigung für … (Akk.)",
@@ -232,6 +319,9 @@
     "en": "we apologise for …",
     "tag": "B2 | Service & Dienstleistungen | Beschwerden, Reklamationen & Rückgabe | Redemittel",
     "l": "b2-service-dienstleistungen-beschwerden-reklamationen-rueckgabe",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9789545bea",
+    "pos": "expression",
+    "level": "B2"
   }
 ]

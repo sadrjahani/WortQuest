@@ -8,7 +8,12 @@
     "en": "shift",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Grundwortschatz",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e55970f88b",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Schichten"
   },
   {
     "w": "die Motivation, Motivationen (meist Sg.)",
@@ -19,7 +24,11 @@
     "en": "motivation",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Grundwortschatz",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3b702564ff",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Veränderung, Veränderungen",
@@ -30,7 +39,12 @@
     "en": "change",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Grundwortschatz",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-720ec09fb2",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Veränderungen"
   },
   {
     "w": "die Arbeitsbedingungen (Pl.)",
@@ -41,7 +55,11 @@
     "en": "working conditions",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Grundwortschatz",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2676e175b8",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "das Arbeitsklima (meist Sg.)",
@@ -52,7 +70,11 @@
     "en": "workplace atmosphere",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Grundwortschatz",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f2bb6752a5",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "das Wohlbefinden (Sg.)",
@@ -63,7 +85,11 @@
     "en": "well-being",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Grundwortschatz",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-983547f470",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "die Arbeitsbelastung, Arbeitsbelastungen",
@@ -74,7 +100,12 @@
     "en": "workload",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Grundwortschatz",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d599dfadef",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Arbeitsbelastungen"
   },
   {
     "w": "der Zeitdruck (Sg.)",
@@ -85,7 +116,11 @@
     "en": "time pressure",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Grundwortschatz",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d72eb0c0ff",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "die Überstunde, Überstunden (meist Pl.)",
@@ -96,7 +131,11 @@
     "en": "hour of overtime",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Grundwortschatz",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9681bd9e3b",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Gleitzeit (Sg.)",
@@ -107,7 +146,11 @@
     "en": "flexitime",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Grundwortschatz",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e54c9d4696",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "das Großraumbüro, Großraumbüros",
@@ -118,7 +161,12 @@
     "en": "open-plan office",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Grundwortschatz",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a9fd6a977a",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Großraumbüros"
   },
   {
     "w": "mobil sein",
@@ -129,7 +177,10 @@
     "en": "be mobile",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e9496ce4b2",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "der Effekt, Effekte",
@@ -140,7 +191,12 @@
     "en": "effect",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-455291d6c9",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Effekte"
   },
   {
     "w": "der Wandel (Sg.)",
@@ -151,7 +207,11 @@
     "en": "transformation",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9e7f04be65",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "die Aufregung (hier Sg.)",
@@ -162,7 +222,11 @@
     "en": "nervous excitement",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-42478fba0a",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Arbeitskraft (Leistungsfähigkeit, Sg.)",
@@ -173,7 +237,11 @@
     "en": "capacity for work",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-93ad48eb3c",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Kernarbeitszeit, Kernarbeitszeiten",
@@ -184,7 +252,12 @@
     "en": "core working hours",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-61c9adfcf4",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Kernarbeitszeiten"
   },
   {
     "w": "der Rückzugsraum, Rückzugsräume",
@@ -195,7 +268,12 @@
     "en": "quiet room",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-4cc62281bb",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Rückzugsräume"
   },
   {
     "w": "die Ablenkung, Ablenkungen",
@@ -206,7 +284,12 @@
     "en": "distraction",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a5b6cb9baa",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Ablenkungen"
   },
   {
     "w": "die Erholung (Sg.)",
@@ -217,7 +300,11 @@
     "en": "recovery",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a673f64d8b",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Vereinbarkeit von Beruf und Familie (Sg.)",
@@ -228,7 +315,11 @@
     "en": "compatibility of work and family life",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-8f220cf9a1",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "sich auf + Akk. konzentrieren",
@@ -239,7 +330,18 @@
     "en": "concentrate on",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-dbd8cc025f",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: auf + Akkusativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "sich von + Dat. erholen",
@@ -250,7 +352,18 @@
     "en": "recover from",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b8f4dd7309",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "von",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: von + Dativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "eine Pause einlegen",
@@ -262,7 +375,10 @@
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Kollokationen",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
     "sourceType": "library",
-    "coll": "eine Pause|einlegen"
+    "coll": "eine Pause|einlegen",
+    "id": "wq-5659b688db",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "Stress abbauen",
@@ -274,7 +390,10 @@
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Kollokationen",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
     "sourceType": "library",
-    "coll": "Stress|abbauen"
+    "coll": "Stress|abbauen",
+    "id": "wq-00c5eeafc7",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "unter Druck stehen",
@@ -286,7 +405,13 @@
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Nomen-Verb-Verbindungen",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
     "sourceType": "library",
-    "nvv": "unter Druck|stehen"
+    "nvv": "unter Druck|stehen",
+    "id": "wq-4827fba14a",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Für ein Großraumbüro spricht, dass …",
@@ -297,7 +422,10 @@
     "en": "One argument for an open-plan office is that …",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Redemittel",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-45e4073f69",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Dagegen spricht allerdings, dass …",
@@ -308,7 +436,10 @@
     "en": "One objection is that …",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Redemittel",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f04c3640c8",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Ein möglicher Kompromiss wäre …",
@@ -319,7 +450,10 @@
     "en": "A possible compromise would be …",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Redemittel",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b66df2583e",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "unüblich",
@@ -330,7 +464,10 @@
     "en": "unusual",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Wortbildung",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-7a91fb8eac",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "die Unzufriedenheit (Sg.) mit + Dat.",
@@ -341,7 +478,18 @@
     "en": "dissatisfaction with",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Wortbildung",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-0625617f82",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: mit + Dativ"
+    ]
   },
   {
     "w": "üblich",
@@ -352,7 +500,10 @@
     "en": "customary",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Wortfamilien",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9619dc56e3",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "zufrieden mit + Dat.",
@@ -363,7 +514,17 @@
     "en": "satisfied with",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Wortfamilien",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c56d081dd4",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: mit + Dativ"
+    ]
   },
   {
     "w": "weil + Nebensatz",
@@ -374,7 +535,13 @@
     "en": "because",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Grammatik im Kontext",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-68ac96fd9c",
+    "pos": "other",
+    "level": "B2",
+    "grammar": [
+      "Nebensatz"
+    ]
   },
   {
     "w": "da + Nebensatz",
@@ -385,7 +552,13 @@
     "en": "since",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Grammatik im Kontext",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-69ff08a45a",
+    "pos": "other",
+    "level": "B2",
+    "grammar": [
+      "Nebensatz"
+    ]
   },
   {
     "w": "denn + Hauptsatz",
@@ -396,7 +569,10 @@
     "en": "because",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Grammatik im Kontext",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-48ac191628",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "wegen + Gen.",
@@ -407,7 +583,10 @@
     "en": "because of",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Grammatik im Kontext",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9520e6ba04",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "aufgrund + Gen.",
@@ -418,6 +597,9 @@
     "en": "due to",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsbedingungen & Wohlbefinden am Arbeitsplatz | Grammatik im Kontext",
     "l": "b2-arbeitswelt-arbeitsbedingungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-7cbe21c279",
+    "pos": "other",
+    "level": "B2"
   }
 ]

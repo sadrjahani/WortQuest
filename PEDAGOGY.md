@@ -15,3 +15,6 @@ German-first study can use an available recorded translation or German context; 
 
 ## Review scheduling
 Recognition (German to meaning) and recall (meaning to German) are scheduled separately with FSRS default parameters, a 90% target retention and a 180-day maximum interval. A success before the due time does not change the schedule. Multiple-choice success counts the same as other recognition success, although it is weaker evidence. No learning-outcome claim has been validated with users.
+
+## Daily session
+New words are introduced, checked by multiple choice after a short gap, and moved to typed recall on a later day. Limits (10 new, 30 due) are design choices, not validated values.

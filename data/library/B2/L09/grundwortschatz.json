@@ -8,7 +8,11 @@
     "en": "piece of evidence",
     "l": "demo-b2-uni-grundwortschatz",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ef3704e0a0",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "auswerten",
@@ -19,7 +23,13 @@
     "en": "evaluate",
     "l": "demo-b2-uni-grundwortschatz",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-4f928fd1e0",
+    "pos": "verb",
+    "level": "B2",
+    "grammar": [
+      "trennbares Verb"
+    ]
   },
   {
     "w": "die Erkenntnis, -se",
@@ -30,7 +40,11 @@
     "en": "insight",
     "l": "demo-b2-uni-grundwortschatz",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-89d0abb4ce",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "der Umfang, Umfänge",
@@ -41,7 +55,12 @@
     "en": "scope",
     "l": "demo-b2-uni-grundwortschatz",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ff4a1ff341",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Umfänge"
   },
   {
     "w": "die Annahme, -n",
@@ -52,7 +71,11 @@
     "en": "assumption",
     "l": "demo-b2-uni-grundwortschatz",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a2fe5dd86c",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Vorgehensweise, -n",
@@ -63,6 +86,10 @@
     "en": "approach",
     "l": "demo-b2-uni-grundwortschatz",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3e8d0c9c9a",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   }
 ]

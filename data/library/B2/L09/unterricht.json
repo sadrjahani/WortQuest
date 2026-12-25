@@ -8,7 +8,10 @@
     "en": "May I follow up briefly?",
     "l": "demo-b2-uni-unterricht",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d6c774481c",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Anders ausgedrückt",
@@ -19,7 +22,10 @@
     "en": "put differently",
     "l": "demo-b2-uni-unterricht",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6971b9bedc",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Soweit ich das einschätzen kann",
@@ -30,7 +36,10 @@
     "en": "as far as I can tell",
     "l": "demo-b2-uni-unterricht",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-7acd8f8f72",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Das leuchtet mir ein",
@@ -41,7 +50,10 @@
     "en": "that makes sense to me",
     "l": "demo-b2-uni-unterricht",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f741fbfad6",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Darauf würde ich gern eingehen",
@@ -52,7 +64,10 @@
     "en": "I would like to address that",
     "l": "demo-b2-uni-unterricht",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-283c29cdcd",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Könnten Sie das konkretisieren?",
@@ -63,7 +78,10 @@
     "en": "Could you be more specific?",
     "l": "demo-b2-uni-unterricht",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2634f47da5",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Damit wäre das geklärt",
@@ -74,6 +92,9 @@
     "en": "that settles it",
     "l": "demo-b2-uni-unterricht",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1fa202fc1e",
+    "pos": "expression",
+    "level": "B2"
   }
 ]

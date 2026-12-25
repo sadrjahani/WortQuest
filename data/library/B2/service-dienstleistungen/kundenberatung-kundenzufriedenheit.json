@@ -8,7 +8,12 @@
     "en": "male specialist",
     "tag": "B2 | Service & Dienstleistungen | Kundenberatung & Kundenzufriedenheit | Grundwortschatz",
     "l": "b2-service-dienstleistungen-kundenberatung-kundenzufriedenheit",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5297213259",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Fachleute"
   },
   {
     "w": "die Auswahl (hier Sg.)",
@@ -19,7 +24,11 @@
     "en": "selection",
     "tag": "B2 | Service & Dienstleistungen | Kundenberatung & Kundenzufriedenheit | Grundwortschatz",
     "l": "b2-service-dienstleistungen-kundenberatung-kundenzufriedenheit",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-870989deef",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Beratung, Beratungen",
@@ -30,7 +39,12 @@
     "en": "consultation",
     "tag": "B2 | Service & Dienstleistungen | Kundenberatung & Kundenzufriedenheit | Grundwortschatz",
     "l": "b2-service-dienstleistungen-kundenberatung-kundenzufriedenheit",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-12d50631a5",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Beratungen"
   },
   {
     "w": "die Kundenzufriedenheit (Sg.)",
@@ -41,7 +55,11 @@
     "en": "customer satisfaction",
     "tag": "B2 | Service & Dienstleistungen | Kundenberatung & Kundenzufriedenheit | Grundwortschatz",
     "l": "b2-service-dienstleistungen-kundenberatung-kundenzufriedenheit",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b8b65303d4",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Einschätzung, -en",
@@ -52,7 +70,11 @@
     "en": "assessment",
     "tag": "B2 | Service & Dienstleistungen | Kundenberatung & Kundenzufriedenheit | Erweiterter Wortschatz",
     "l": "b2-service-dienstleistungen-kundenberatung-kundenzufriedenheit",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-8e2656a8dc",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "unverbindlich",
@@ -63,7 +85,10 @@
     "en": "non-binding",
     "tag": "B2 | Service & Dienstleistungen | Kundenberatung & Kundenzufriedenheit | Erweiterter Wortschatz",
     "l": "b2-service-dienstleistungen-kundenberatung-kundenzufriedenheit",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e4096fc29e",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "auf die Wünsche der Kundschaft eingehen",
@@ -75,7 +100,10 @@
     "tag": "B2 | Service & Dienstleistungen | Kundenberatung & Kundenzufriedenheit | Kollokationen",
     "l": "b2-service-dienstleistungen-kundenberatung-kundenzufriedenheit",
     "sourceType": "library",
-    "coll": "auf die Wünsche der Kundschaft|eingehen"
+    "coll": "auf die Wünsche der Kundschaft|eingehen",
+    "id": "wq-6d486897f8",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "bei + Dat. gut / schlecht ankommen",
@@ -86,7 +114,17 @@
     "en": "go down well or badly",
     "tag": "B2 | Service & Dienstleistungen | Kundenberatung & Kundenzufriedenheit | Kollokationen",
     "l": "b2-service-dienstleistungen-kundenberatung-kundenzufriedenheit",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e2feb8ddb5",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "bei",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: bei + Dativ"
+    ]
   },
   {
     "w": "jdm. eine Alternative anbieten",
@@ -98,7 +136,10 @@
     "tag": "B2 | Service & Dienstleistungen | Kundenberatung & Kundenzufriedenheit | Kollokationen",
     "l": "b2-service-dienstleistungen-kundenberatung-kundenzufriedenheit",
     "sourceType": "library",
-    "coll": "jdm. eine Alternative|anbieten"
+    "coll": "jdm. eine Alternative|anbieten",
+    "id": "wq-1746e292aa",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "verlockend klingen",
@@ -110,7 +151,10 @@
     "tag": "B2 | Service & Dienstleistungen | Kundenberatung & Kundenzufriedenheit | Kollokationen",
     "l": "b2-service-dienstleistungen-kundenberatung-kundenzufriedenheit",
     "sourceType": "library",
-    "coll": "verlockend|klingen"
+    "coll": "verlockend|klingen",
+    "id": "wq-9e48aa2065",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "jdm. eine Rückmeldung zu + Dat. geben",
@@ -122,7 +166,18 @@
     "tag": "B2 | Service & Dienstleistungen | Kundenberatung & Kundenzufriedenheit | Nomen-Verb-Verbindungen",
     "l": "b2-service-dienstleistungen-kundenberatung-kundenzufriedenheit",
     "sourceType": "library",
-    "nvv": "jdm. eine Rückmeldung zu + Dat.|geben"
+    "nvv": "jdm. eine Rückmeldung zu + Dat.|geben",
+    "id": "wq-4d65dd6030",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "zu",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: zu + Dativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Wert auf + Akk. legen",
@@ -134,7 +189,18 @@
     "tag": "B2 | Service & Dienstleistungen | Kundenberatung & Kundenzufriedenheit | Nomen-Verb-Verbindungen",
     "l": "b2-service-dienstleistungen-kundenberatung-kundenzufriedenheit",
     "sourceType": "library",
-    "nvv": "Wert auf + Akk.|legen"
+    "nvv": "Wert auf + Akk.|legen",
+    "id": "wq-1c37b0ad49",
+    "pos": "expression",
+    "level": "B2",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: auf + Akkusativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Wenn ich Sie richtig verstehe, …",
@@ -145,7 +211,10 @@
     "en": "if I understand you correctly",
     "tag": "B2 | Service & Dienstleistungen | Kundenberatung & Kundenzufriedenheit | Redemittel",
     "l": "b2-service-dienstleistungen-kundenberatung-kundenzufriedenheit",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-7f6ae5412b",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Wie zufrieden waren Sie mit …?",
@@ -156,7 +225,10 @@
     "en": "how satisfied were you with …?",
     "tag": "B2 | Service & Dienstleistungen | Kundenberatung & Kundenzufriedenheit | Redemittel",
     "l": "b2-service-dienstleistungen-kundenberatung-kundenzufriedenheit",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-05b7e65db8",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "jemanden zufriedenstellen",
@@ -167,7 +239,10 @@
     "en": "satisfy someone",
     "tag": "B2 | Service & Dienstleistungen | Kundenberatung & Kundenzufriedenheit | Wortfamilien",
     "l": "b2-service-dienstleistungen-kundenberatung-kundenzufriedenheit",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-bd1bba52b8",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "jdm. wird geholfen",
@@ -178,6 +253,9 @@
     "en": "someone is being assisted",
     "tag": "B2 | Service & Dienstleistungen | Kundenberatung & Kundenzufriedenheit | Grammatik im Kontext",
     "l": "b2-service-dienstleistungen-kundenberatung-kundenzufriedenheit",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5ba443d1ed",
+    "pos": "verb phrase",
+    "level": "B2"
   }
 ]

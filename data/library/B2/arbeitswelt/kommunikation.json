@@ -8,7 +8,12 @@
     "en": "business card",
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Grundwortschatz",
     "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-db6c456f85",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Visitenkarten"
   },
   {
     "w": "jdm. etw. hinterlassen",
@@ -19,7 +24,10 @@
     "en": "leave something for someone",
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Grundwortschatz",
     "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9f0a238e0f",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "das Stichwort, Stichwörter",
@@ -30,7 +38,12 @@
     "en": "keyword",
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Grundwortschatz",
     "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ec34e58861",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Stichwörter"
   },
   {
     "w": "mit + Dat. an + Dat. zusammenarbeiten",
@@ -41,7 +54,17 @@
     "en": "collaborate with someone on",
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Grundwortschatz",
     "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-31e4c10a8a",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ"
+    ]
   },
   {
     "w": "das Einverständnis (Sg.)",
@@ -52,7 +75,11 @@
     "en": "consent",
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Grundwortschatz",
     "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d4a67a8440",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "die Rückmeldung, Rückmeldungen",
@@ -63,7 +90,12 @@
     "en": "feedback",
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Grundwortschatz",
     "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-05b1b8f533",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Rückmeldungen"
   },
   {
     "w": "die Durchwahl, Durchwahlen",
@@ -74,7 +106,12 @@
     "en": "direct extension",
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Grundwortschatz",
     "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6a25563047",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Durchwahlen"
   },
   {
     "w": "das Anliegen, Anliegen",
@@ -85,7 +122,12 @@
     "en": "request",
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Grundwortschatz",
     "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d5d41f3ec1",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Anliegen"
   },
   {
     "w": "die Rückfrage, Rückfragen",
@@ -96,7 +138,12 @@
     "en": "follow-up question",
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Grundwortschatz",
     "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-164a50457a",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Rückfragen"
   },
   {
     "w": "jdn. mit + Dat. verbinden (Telefon)",
@@ -107,7 +154,17 @@
     "en": "put someone through to",
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Grundwortschatz",
     "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d0b8b40c8c",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ"
+    ]
   },
   {
     "w": "die Spontaneität (Sg.)",
@@ -118,7 +175,11 @@
     "en": "spontaneity",
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-32175ba76e",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "begeistert von + Dat.",
@@ -129,7 +190,17 @@
     "en": "enthusiastic about",
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-09dd58005d",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "von",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: von + Dativ"
+    ]
   },
   {
     "w": "dominant",
@@ -140,7 +211,10 @@
     "en": "dominant",
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f2f9b88438",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "sich gegen + Akk. durchsetzen",
@@ -151,7 +225,18 @@
     "en": "prevail against",
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-eddef84d0a",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "gegen",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: gegen + Akkusativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "das Gewissen (meist Sg.)",
@@ -162,7 +247,11 @@
     "en": "conscience",
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-4a0a9b9977",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "jdm. einfallen",
@@ -173,7 +262,13 @@
     "en": "occur to someone",
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3b558cdb37",
+    "pos": "verb",
+    "level": "B2",
+    "grammar": [
+      "trennbares Verb"
+    ]
   },
   {
     "w": "sich bei + Dat. über + Akk. beschweren",
@@ -184,7 +279,18 @@
     "en": "complain to someone about",
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d73f03dab2",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "bei",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: bei + Dativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "ausdrücklich",
@@ -195,7 +301,10 @@
     "en": "explicitly",
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-dce205e56e",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "bedenklich",
@@ -206,7 +315,10 @@
     "en": "concerning",
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3bfba70308",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "etw. gegen + Akk. durchsetzen",
@@ -217,7 +329,17 @@
     "en": "push something through",
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-bfb2291e16",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "gegen",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: gegen + Akkusativ"
+    ]
   },
   {
     "w": "sich mit + Dat. über + Akk. abstimmen",
@@ -228,7 +350,18 @@
     "en": "coordinate with someone on",
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-89857f3d16",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "an + Dat. teilnehmen",
@@ -239,7 +372,17 @@
     "en": "participate in",
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-48e3eeb92c",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "an",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: an + Dativ"
+    ]
   },
   {
     "w": "Kontakte knüpfen",
@@ -251,7 +394,10 @@
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Kollokationen",
     "l": "b2-arbeitswelt-kommunikation",
     "sourceType": "library",
-    "coll": "Kontakte|knüpfen"
+    "coll": "Kontakte|knüpfen",
+    "id": "wq-732899dbb4",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "einen Eindruck bei + Dat. hinterlassen",
@@ -263,7 +409,17 @@
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Kollokationen",
     "l": "b2-arbeitswelt-kommunikation",
     "sourceType": "library",
-    "coll": "einen Eindruck bei + Dat.|hinterlassen"
+    "coll": "einen Eindruck bei + Dat.|hinterlassen",
+    "id": "wq-9cedf68936",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "bei",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: bei + Dativ"
+    ]
   },
   {
     "w": "um + Akk. bitten",
@@ -275,7 +431,17 @@
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Kollokationen",
     "l": "b2-arbeitswelt-kommunikation",
     "sourceType": "library",
-    "coll": "um + Akk.|bitten"
+    "coll": "um + Akk.|bitten",
+    "id": "wq-8b64591ad0",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "um",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: um + Akkusativ"
+    ]
   },
   {
     "w": "Aufsehen erregen",
@@ -287,7 +453,13 @@
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Nomen-Verb-Verbindungen",
     "l": "b2-arbeitswelt-kommunikation",
     "sourceType": "library",
-    "nvv": "Aufsehen|erregen"
+    "nvv": "Aufsehen|erregen",
+    "id": "wq-4c49bddc29",
+    "pos": "expression",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Bedenken gegen + Akk. äußern",
@@ -299,7 +471,18 @@
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Nomen-Verb-Verbindungen",
     "l": "b2-arbeitswelt-kommunikation",
     "sourceType": "library",
-    "nvv": "Bedenken gegen + Akk.|äußern"
+    "nvv": "Bedenken gegen + Akk.|äußern",
+    "id": "wq-c620268134",
+    "pos": "expression",
+    "level": "B2",
+    "pattern": {
+      "preposition": "gegen",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: gegen + Akkusativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "mit + Dat. Rücksprache halten",
@@ -311,7 +494,18 @@
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Nomen-Verb-Verbindungen",
     "l": "b2-arbeitswelt-kommunikation",
     "sourceType": "library",
-    "nvv": "mit + Dat. Rücksprache|halten"
+    "nvv": "mit + Dat. Rücksprache|halten",
+    "id": "wq-fd99b3f46f",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "jdm. eine Rückmeldung geben",
@@ -323,7 +517,13 @@
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Nomen-Verb-Verbindungen",
     "l": "b2-arbeitswelt-kommunikation",
     "sourceType": "library",
-    "nvv": "jdm. eine Rückmeldung|geben"
+    "nvv": "jdm. eine Rückmeldung|geben",
+    "id": "wq-ec262acebb",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Stellung zu + Dat. nehmen",
@@ -335,7 +535,18 @@
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Nomen-Verb-Verbindungen",
     "l": "b2-arbeitswelt-kommunikation",
     "sourceType": "library",
-    "nvv": "Stellung zu + Dat.|nehmen"
+    "nvv": "Stellung zu + Dat.|nehmen",
+    "id": "wq-ec9a37e914",
+    "pos": "expression",
+    "level": "B2",
+    "pattern": {
+      "preposition": "zu",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: zu + Dativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "einen Vorschlag machen",
@@ -347,7 +558,13 @@
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Nomen-Verb-Verbindungen",
     "l": "b2-arbeitswelt-kommunikation",
     "sourceType": "library",
-    "nvv": "einen Vorschlag|machen"
+    "nvv": "einen Vorschlag|machen",
+    "id": "wq-62ed51adf6",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Guten Tag, hier spricht … von …",
@@ -358,7 +575,10 @@
     "en": "Hello, this is … from …",
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Redemittel",
     "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1b180fc47e",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Könnten Sie mich bitte mit … verbinden?",
@@ -369,7 +589,10 @@
     "en": "Could you put me through to …?",
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Redemittel",
     "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-90d02b3286",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Darf ich etwas ausrichten?",
@@ -380,7 +603,10 @@
     "en": "May I take a message?",
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Redemittel",
     "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-badc6fb4a5",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Habe ich richtig verstanden, dass …?",
@@ -391,7 +617,10 @@
     "en": "Did I understand correctly that …?",
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Redemittel",
     "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-982aba5d32",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Ich melde mich wegen + Gen.",
@@ -402,7 +631,10 @@
     "en": "I’m contacting you about …",
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Redemittel",
     "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1e2670c87d",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "An Ihrer Stelle würde ich …",
@@ -413,7 +645,10 @@
     "en": "If I were you, I would …",
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Redemittel",
     "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-07b18f193b",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Lass uns …, bevor wir …",
@@ -424,7 +659,10 @@
     "en": "Let’s … before we …",
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Redemittel",
     "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1ebcbf9a6e",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Ich halte es für wichtig, dass …",
@@ -435,7 +673,10 @@
     "en": "I think it is important that …",
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Redemittel",
     "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e7b513a6db",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "die Offenheit (Sg.)",
@@ -446,7 +687,11 @@
     "en": "openness",
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Wortbildung",
     "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-21f46f158d",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "der Rückruf, Rückrufe",
@@ -457,7 +702,12 @@
     "en": "callback",
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Wortbildung",
     "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-38c1790152",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Rückrufe"
   },
   {
     "w": "jdn. zurückrufen",
@@ -468,7 +718,13 @@
     "en": "call someone back",
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Wortfamilien",
     "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-bb119928f0",
+    "pos": "verb",
+    "level": "B2",
+    "grammar": [
+      "trennbares Verb"
+    ]
   },
   {
     "w": "von + Dat. im Passiv",
@@ -479,7 +735,17 @@
     "en": "by an agent in the passive",
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Grammatik im Kontext",
     "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6c8a1f764c",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "von",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: von + Dativ"
+    ]
   },
   {
     "w": "durch + Akk. im Passiv",
@@ -490,6 +756,9 @@
     "en": "by means of or due to in the passive",
     "tag": "B2 | Beruf & Arbeitswelt | Zusammenarbeit & berufliche Kommunikation | Grammatik im Kontext",
     "l": "b2-arbeitswelt-kommunikation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-74d2c56b1b",
+    "pos": "other",
+    "level": "B2"
   }
 ]

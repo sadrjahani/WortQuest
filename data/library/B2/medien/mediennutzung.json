@@ -8,7 +8,12 @@
     "en": "medium",
     "tag": "B2 | Medien & Kommunikation | Digitale Medien & Mediennutzung | Grundwortschatz",
     "l": "b2-medien-mediennutzung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5cc175e5c6",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Medien"
   },
   {
     "w": "die Mediennutzung (Sg.)",
@@ -19,7 +24,11 @@
     "en": "media use",
     "tag": "B2 | Medien & Kommunikation | Digitale Medien & Mediennutzung | Grundwortschatz",
     "l": "b2-medien-mediennutzung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e9ff50bb85",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Bildschirmzeit, Bildschirmzeiten",
@@ -30,7 +39,12 @@
     "en": "screen time",
     "tag": "B2 | Medien & Kommunikation | Digitale Medien & Mediennutzung | Grundwortschatz",
     "l": "b2-medien-mediennutzung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2854e8aec3",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Bildschirmzeiten"
   },
   {
     "w": "der Inhalt, Inhalte",
@@ -41,7 +55,12 @@
     "en": "content",
     "tag": "B2 | Medien & Kommunikation | Digitale Medien & Mediennutzung | Grundwortschatz",
     "l": "b2-medien-mediennutzung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d016f579fd",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Inhalte"
   },
   {
     "w": "das Abonnement, Abonnements",
@@ -52,7 +71,12 @@
     "en": "subscription",
     "tag": "B2 | Medien & Kommunikation | Digitale Medien & Mediennutzung | Grundwortschatz",
     "l": "b2-medien-mediennutzung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-07fa63413e",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Abonnements"
   },
   {
     "w": "die Mediathek, Mediatheken",
@@ -63,7 +87,12 @@
     "en": "media library",
     "tag": "B2 | Medien & Kommunikation | Digitale Medien & Mediennutzung | Grundwortschatz",
     "l": "b2-medien-mediennutzung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2aea8e9858",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Mediatheken"
   },
   {
     "w": "der Podcast, Podcasts",
@@ -74,7 +103,12 @@
     "en": "podcast",
     "tag": "B2 | Medien & Kommunikation | Digitale Medien & Mediennutzung | Grundwortschatz",
     "l": "b2-medien-mediennutzung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-7ef7898c40",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Podcasts"
   },
   {
     "w": "das Gerät, Geräte",
@@ -85,7 +119,12 @@
     "en": "device",
     "tag": "B2 | Medien & Kommunikation | Digitale Medien & Mediennutzung | Grundwortschatz",
     "l": "b2-medien-mediennutzung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ca013ed76b",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Geräte"
   },
   {
     "w": "zunehmend",
@@ -96,7 +135,10 @@
     "en": "increasingly",
     "tag": "B2 | Medien & Kommunikation | Digitale Medien & Mediennutzung | Erweiterter Wortschatz",
     "l": "b2-medien-mediennutzung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ac6f87dd0b",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "etw. ausbauen",
@@ -107,7 +149,13 @@
     "en": "expand",
     "tag": "B2 | Medien & Kommunikation | Digitale Medien & Mediennutzung | Erweiterter Wortschatz",
     "l": "b2-medien-mediennutzung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-eddd9c968d",
+    "pos": "verb",
+    "level": "B2",
+    "grammar": [
+      "trennbares Verb"
+    ]
   },
   {
     "w": "optisch",
@@ -118,7 +166,10 @@
     "en": "visually",
     "tag": "B2 | Medien & Kommunikation | Digitale Medien & Mediennutzung | Erweiterter Wortschatz",
     "l": "b2-medien-mediennutzung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-44d3ef65ab",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "übersichtlich",
@@ -129,7 +180,10 @@
     "en": "clearly laid out",
     "tag": "B2 | Medien & Kommunikation | Digitale Medien & Mediennutzung | Erweiterter Wortschatz",
     "l": "b2-medien-mediennutzung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-342dd7801f",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "der Streamingdienst, Streamingdienste",
@@ -140,7 +194,12 @@
     "en": "streaming service",
     "tag": "B2 | Medien & Kommunikation | Digitale Medien & Mediennutzung | Erweiterter Wortschatz",
     "l": "b2-medien-mediennutzung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-dfeb5ec6ec",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Streamingdienste"
   },
   {
     "w": "die Gewohnheit, Gewohnheiten",
@@ -151,7 +210,12 @@
     "en": "habit",
     "tag": "B2 | Medien & Kommunikation | Digitale Medien & Mediennutzung | Erweiterter Wortschatz",
     "l": "b2-medien-mediennutzung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-34c7a7cbe3",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Gewohnheiten"
   },
   {
     "w": "auf + Akk. zugreifen",
@@ -162,7 +226,17 @@
     "en": "access",
     "tag": "B2 | Medien & Kommunikation | Digitale Medien & Mediennutzung | Erweiterter Wortschatz",
     "l": "b2-medien-mediennutzung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-89821688b2",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: auf + Akkusativ"
+    ]
   },
   {
     "w": "etw. herunterladen",
@@ -173,7 +247,10 @@
     "en": "download",
     "tag": "B2 | Medien & Kommunikation | Digitale Medien & Mediennutzung | Erweiterter Wortschatz",
     "l": "b2-medien-mediennutzung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-56103991eb",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "etw. hochladen",
@@ -184,7 +261,10 @@
     "en": "upload",
     "tag": "B2 | Medien & Kommunikation | Digitale Medien & Mediennutzung | Erweiterter Wortschatz",
     "l": "b2-medien-mediennutzung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-df6f3ac728",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "etw. abrufen",
@@ -195,7 +275,10 @@
     "en": "retrieve",
     "tag": "B2 | Medien & Kommunikation | Digitale Medien & Mediennutzung | Erweiterter Wortschatz",
     "l": "b2-medien-mediennutzung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ba8012262b",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "sich (Dat.) etw. anschaffen",
@@ -206,7 +289,14 @@
     "en": "purchase",
     "tag": "B2 | Medien & Kommunikation | Digitale Medien & Mediennutzung | Erweiterter Wortschatz",
     "l": "b2-medien-mediennutzung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-eb491b8e7d",
+    "pos": "verb",
+    "level": "B2",
+    "grammar": [
+      "reflexives Verb",
+      "trennbares Verb"
+    ]
   },
   {
     "w": "digital verfügbar",
@@ -217,7 +307,10 @@
     "en": "available digitally",
     "tag": "B2 | Medien & Kommunikation | Digitale Medien & Mediennutzung | Erweiterter Wortschatz",
     "l": "b2-medien-mediennutzung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-feebb7231c",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "einen Kanal abonnieren",
@@ -229,7 +322,10 @@
     "tag": "B2 | Medien & Kommunikation | Digitale Medien & Mediennutzung | Kollokationen",
     "l": "b2-medien-mediennutzung",
     "sourceType": "library",
-    "coll": "einen Kanal|abonnieren"
+    "coll": "einen Kanal|abonnieren",
+    "id": "wq-f184677b16",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "die Bildschirmzeit begrenzen",
@@ -241,7 +337,11 @@
     "tag": "B2 | Medien & Kommunikation | Digitale Medien & Mediennutzung | Kollokationen",
     "l": "b2-medien-mediennutzung",
     "sourceType": "library",
-    "coll": "die Bildschirmzeit|begrenzen"
+    "coll": "die Bildschirmzeit|begrenzen",
+    "id": "wq-86d9536b5d",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "einen Film streamen",
@@ -253,7 +353,10 @@
     "tag": "B2 | Medien & Kommunikation | Digitale Medien & Mediennutzung | Kollokationen",
     "l": "b2-medien-mediennutzung",
     "sourceType": "library",
-    "coll": "einen Film|streamen"
+    "coll": "einen Film|streamen",
+    "id": "wq-1c92999ab9",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "Medien konsumieren",
@@ -265,7 +368,10 @@
     "tag": "B2 | Medien & Kommunikation | Digitale Medien & Mediennutzung | Kollokationen",
     "l": "b2-medien-mediennutzung",
     "sourceType": "library",
-    "coll": "Medien|konsumieren"
+    "coll": "Medien|konsumieren",
+    "id": "wq-5c6feb2891",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Zugang zu + Dat. haben",
@@ -277,7 +383,18 @@
     "tag": "B2 | Medien & Kommunikation | Digitale Medien & Mediennutzung | Nomen-Verb-Verbindungen",
     "l": "b2-medien-mediennutzung",
     "sourceType": "library",
-    "nvv": "Zugang zu + Dat.|haben"
+    "nvv": "Zugang zu + Dat.|haben",
+    "id": "wq-2d109480f6",
+    "pos": "expression",
+    "level": "B2",
+    "pattern": {
+      "preposition": "zu",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: zu + Dativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "jdm. etw. zur Verfügung stellen",
@@ -289,7 +406,13 @@
     "tag": "B2 | Medien & Kommunikation | Digitale Medien & Mediennutzung | Nomen-Verb-Verbindungen",
     "l": "b2-medien-mediennutzung",
     "sourceType": "library",
-    "nvv": "jdm. etw. zur Verfügung|stellen"
+    "nvv": "jdm. etw. zur Verfügung|stellen",
+    "id": "wq-d9d41e7776",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Am häufigsten nutze ich …, weil …",
@@ -300,7 +423,10 @@
     "en": "I use … most often because …",
     "tag": "B2 | Medien & Kommunikation | Digitale Medien & Mediennutzung | Redemittel",
     "l": "b2-medien-mediennutzung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f7582064f8",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Im Vergleich zu früher …",
@@ -311,7 +437,10 @@
     "en": "Compared with before …",
     "tag": "B2 | Medien & Kommunikation | Digitale Medien & Mediennutzung | Redemittel",
     "l": "b2-medien-mediennutzung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-89ab913537",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "die Nutzung (meist Sg.)",
@@ -322,7 +451,11 @@
     "en": "use",
     "tag": "B2 | Medien & Kommunikation | Digitale Medien & Mediennutzung | Wortfamilien",
     "l": "b2-medien-mediennutzung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-0e88d6fbe4",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "etw. nutzen",
@@ -333,7 +466,10 @@
     "en": "use",
     "tag": "B2 | Medien & Kommunikation | Digitale Medien & Mediennutzung | Wortfamilien",
     "l": "b2-medien-mediennutzung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-0e312ab258",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "zugunsten + Gen. / zugunsten von + Dat.",
@@ -344,7 +480,17 @@
     "en": "in favour of",
     "tag": "B2 | Medien & Kommunikation | Digitale Medien & Mediennutzung | Grammatik im Kontext",
     "l": "b2-medien-mediennutzung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6205297aa1",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "von",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: von + Dativ"
+    ]
   },
   {
     "w": "Verweiswort: dabei",
@@ -355,7 +501,10 @@
     "en": "while doing so",
     "tag": "B2 | Medien & Kommunikation | Digitale Medien & Mediennutzung | Grammatik im Kontext",
     "l": "b2-medien-mediennutzung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f5b7865d2a",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Verweiswort: dadurch",
@@ -366,6 +515,9 @@
     "en": "as a result",
     "tag": "B2 | Medien & Kommunikation | Digitale Medien & Mediennutzung | Grammatik im Kontext",
     "l": "b2-medien-mediennutzung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2362a70983",
+    "pos": "expression",
+    "level": "B2"
   }
 ]

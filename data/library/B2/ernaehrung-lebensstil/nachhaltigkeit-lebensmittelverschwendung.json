@@ -8,7 +8,12 @@
     "en": "garbage bin",
     "tag": "B2 | Ernährung & Lebensstil | Nachhaltigkeit & Lebensmittelverschwendung | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-8c6eb2d8d4",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Abfalltonnen"
   },
   {
     "w": "der Vorrat, Vorräte",
@@ -19,7 +24,12 @@
     "en": "stock, supply",
     "tag": "B2 | Ernährung & Lebensstil | Nachhaltigkeit & Lebensmittelverschwendung | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-7b57142783",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Vorräte"
   },
   {
     "w": "der Aktionstag, Aktionstage",
@@ -30,7 +40,12 @@
     "en": "day of action",
     "tag": "B2 | Ernährung & Lebensstil | Nachhaltigkeit & Lebensmittelverschwendung | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1ff259a6b2",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Aktionstage"
   },
   {
     "w": "das Mindesthaltbarkeitsdatum, Mindesthaltbarkeitsdaten (MHD)",
@@ -41,7 +56,11 @@
     "en": "best-before date",
     "tag": "B2 | Ernährung & Lebensstil | Nachhaltigkeit & Lebensmittelverschwendung | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-556860028e",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "das Verbrauchsdatum, Verbrauchsdaten",
@@ -52,7 +71,12 @@
     "en": "use-by date",
     "tag": "B2 | Ernährung & Lebensstil | Nachhaltigkeit & Lebensmittelverschwendung | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9f64600079",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Verbrauchsdaten"
   },
   {
     "w": "die Lebensmittelverschwendung (Sg.)",
@@ -63,7 +87,11 @@
     "en": "food waste",
     "tag": "B2 | Ernährung & Lebensstil | Nachhaltigkeit & Lebensmittelverschwendung | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5a1666fff0",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Nachhaltigkeit (Sg.)",
@@ -74,7 +102,11 @@
     "en": "sustainability",
     "tag": "B2 | Ernährung & Lebensstil | Nachhaltigkeit & Lebensmittelverschwendung | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-077092b771",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Mindesthaltbarkeit (Sg.)",
@@ -85,7 +117,11 @@
     "en": "minimum shelf life",
     "tag": "B2 | Ernährung & Lebensstil | Nachhaltigkeit & Lebensmittelverschwendung | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-555c4573be",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "der Überfluss (Sg.)",
@@ -96,7 +132,11 @@
     "en": "abundance, surplus",
     "tag": "B2 | Ernährung & Lebensstil | Nachhaltigkeit & Lebensmittelverschwendung | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ed3c26afea",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "etwas überschreiten",
@@ -107,7 +147,10 @@
     "en": "to exceed",
     "tag": "B2 | Ernährung & Lebensstil | Nachhaltigkeit & Lebensmittelverschwendung | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-66040c3bf8",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "etwas vernichten",
@@ -118,7 +161,10 @@
     "en": "to destroy",
     "tag": "B2 | Ernährung & Lebensstil | Nachhaltigkeit & Lebensmittelverschwendung | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1b36b6a7d3",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "jdm. etwas überlassen",
@@ -129,7 +175,10 @@
     "en": "let someone have something",
     "tag": "B2 | Ernährung & Lebensstil | Nachhaltigkeit & Lebensmittelverschwendung | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f6aac30358",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "etwas aufbrauchen",
@@ -140,7 +189,10 @@
     "en": "use up",
     "tag": "B2 | Ernährung & Lebensstil | Nachhaltigkeit & Lebensmittelverschwendung | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5acbb6e589",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "etwas verbrauchen",
@@ -151,7 +203,10 @@
     "en": "consume",
     "tag": "B2 | Ernährung & Lebensstil | Nachhaltigkeit & Lebensmittelverschwendung | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-13312fc032",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "verderben (Lebensmittel)",
@@ -162,7 +217,10 @@
     "en": "spoil",
     "tag": "B2 | Ernährung & Lebensstil | Nachhaltigkeit & Lebensmittelverschwendung | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-da06951ec5",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "etwas verschwenden",
@@ -173,7 +231,10 @@
     "en": "to waste",
     "tag": "B2 | Ernährung & Lebensstil | Nachhaltigkeit & Lebensmittelverschwendung | Wortfamilien",
     "l": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f558cd78bd",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "die Verschwendung (meist Sg.)",
@@ -184,7 +245,11 @@
     "en": "waste, wastefulness",
     "tag": "B2 | Ernährung & Lebensstil | Nachhaltigkeit & Lebensmittelverschwendung | Wortfamilien",
     "l": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f60bd9cb2a",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "genießbar",
@@ -195,7 +260,10 @@
     "en": "edible, fit to eat",
     "tag": "B2 | Ernährung & Lebensstil | Nachhaltigkeit & Lebensmittelverschwendung | Wortbildung",
     "l": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-bf318148d1",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "verderblich",
@@ -206,7 +274,10 @@
     "en": "perishable",
     "tag": "B2 | Ernährung & Lebensstil | Nachhaltigkeit & Lebensmittelverschwendung | Wortbildung",
     "l": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-27e91b95d2",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "vermeidbar",
@@ -217,7 +288,10 @@
     "en": "avoidable",
     "tag": "B2 | Ernährung & Lebensstil | Nachhaltigkeit & Lebensmittelverschwendung | Wortbildung",
     "l": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-40067fdd8a",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "die Lagerung (hier Sg.)",
@@ -228,7 +302,11 @@
     "en": "storage",
     "tag": "B2 | Ernährung & Lebensstil | Nachhaltigkeit & Lebensmittelverschwendung | Wortbildung",
     "l": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9c9d2a9803",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "das Einkaufen (Sg.)",
@@ -239,7 +317,11 @@
     "en": "shopping",
     "tag": "B2 | Ernährung & Lebensstil | Nachhaltigkeit & Lebensmittelverschwendung | Wortbildung",
     "l": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c4717e5013",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "Reste verwerten",
@@ -251,7 +333,10 @@
     "tag": "B2 | Ernährung & Lebensstil | Nachhaltigkeit & Lebensmittelverschwendung | Kollokationen",
     "l": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
     "sourceType": "library",
-    "coll": "Reste|verwerten"
+    "coll": "Reste|verwerten",
+    "id": "wq-f250d8c67e",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "in vollem Gange sein",
@@ -262,7 +347,10 @@
     "en": "to be in full swing",
     "tag": "B2 | Ernährung & Lebensstil | Nachhaltigkeit & Lebensmittelverschwendung | Redemittel",
     "l": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-413ff6daf1",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "Ich könnte … übernehmen.",
@@ -273,7 +361,10 @@
     "en": "I could take care of …",
     "tag": "B2 | Ernährung & Lebensstil | Nachhaltigkeit & Lebensmittelverschwendung | Redemittel",
     "l": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-0840fb65b7",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "der Umgang mit + Dat. (Sg.)",
@@ -284,7 +375,18 @@
     "en": "handling of",
     "tag": "B2 | Ernährung & Lebensstil | Nachhaltigkeit & Lebensmittelverschwendung | Grammatik im Kontext",
     "l": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-48b9827ea1",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: mit + Dativ"
+    ]
   },
   {
     "w": "falls + Nebensatz",
@@ -295,7 +397,13 @@
     "en": "if",
     "tag": "B2 | Ernährung & Lebensstil | Nachhaltigkeit & Lebensmittelverschwendung | Grammatik im Kontext",
     "l": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-24b6d7d7f4",
+    "pos": "other",
+    "level": "B2",
+    "grammar": [
+      "Nebensatz"
+    ]
   },
   {
     "w": "sofern + Nebensatz",
@@ -306,7 +414,13 @@
     "en": "provided that",
     "tag": "B2 | Ernährung & Lebensstil | Nachhaltigkeit & Lebensmittelverschwendung | Grammatik im Kontext",
     "l": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-310344e43f",
+    "pos": "verb",
+    "level": "B2",
+    "grammar": [
+      "Nebensatz"
+    ]
   },
   {
     "w": "bei + Dat. (Bedingung)",
@@ -317,7 +431,17 @@
     "en": "if / under the condition of",
     "tag": "B2 | Ernährung & Lebensstil | Nachhaltigkeit & Lebensmittelverschwendung | Grammatik im Kontext",
     "l": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-08c19fe17f",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "bei",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: bei + Dativ"
+    ]
   },
   {
     "w": "die Studie, Studien",
@@ -328,7 +452,12 @@
     "en": "study",
     "tag": "B2 | Ernährung & Lebensstil | Nachhaltigkeit & Lebensmittelverschwendung | Lesewortschatz",
     "l": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-eab98b4abe",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Studien"
   },
   {
     "w": "das Containern (Sg.)",
@@ -339,6 +468,10 @@
     "en": "dumpster diving for food",
     "tag": "B2 | Ernährung & Lebensstil | Nachhaltigkeit & Lebensmittelverschwendung | Lesewortschatz",
     "l": "b2-ernaehrung-lebensstil-nachhaltigkeit-lebensmittelverschwendung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-cc08818db6",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   }
 ]

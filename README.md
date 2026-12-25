@@ -2,7 +2,7 @@
 
 WortQuest is a local-first German vocabulary learning game with flashcards, quizzes and grammar practice, designed for short, focused study sessions.
 
-**Version 1.9.0 — Public beta**
+**Version 1.9.1 — Public beta**
 
 [![Live Demo](https://img.shields.io/badge/Live_Demo-WortQuest-176B70?style=for-the-badge)](https://sadrjahani.github.io/WortQuest/)
 

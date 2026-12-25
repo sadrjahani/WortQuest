@@ -8,7 +8,11 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Soziale Netzwerke | Grundwortschatz",
     "l": "b2-freundschaft-netzwerke",
     "sourceType": "library",
-    "def": "gespeicherte Angaben über Personen oder Vorgänge"
+    "def": "gespeicherte Angaben über Personen oder Vorgänge",
+    "id": "wq-4c227eb1d3",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Freundschaftsanfrage, Freundschaftsanfragen",
@@ -19,7 +23,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Soziale Netzwerke | Grundwortschatz",
     "l": "b2-freundschaft-netzwerke",
     "sourceType": "library",
-    "def": "digitale Einladung, sich als Kontakte zu verbinden"
+    "def": "digitale Einladung, sich als Kontakte zu verbinden",
+    "id": "wq-95cf18e0a3",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Freundschaftsanfragen"
   },
   {
     "w": "der Nutzer, Nutzer / die Nutzerin, Nutzerinnen",
@@ -30,7 +39,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Soziale Netzwerke | Grundwortschatz",
     "l": "b2-freundschaft-netzwerke",
     "sourceType": "library",
-    "def": "Person, die einen digitalen Dienst verwendet"
+    "def": "Person, die einen digitalen Dienst verwendet",
+    "id": "wq-630e0da988",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Nutzer"
   },
   {
     "w": "das soziale Netzwerk, soziale Netzwerke",
@@ -41,7 +55,11 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Soziale Netzwerke | Grundwortschatz",
     "l": "b2-freundschaft-netzwerke",
     "sourceType": "library",
-    "def": "Plattform, über die Menschen online Kontakte pflegen"
+    "def": "Plattform, über die Menschen online Kontakte pflegen",
+    "id": "wq-27b6852702",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "das Profil, Profile",
@@ -52,7 +70,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Soziale Netzwerke | Grundwortschatz",
     "l": "b2-freundschaft-netzwerke",
     "sourceType": "library",
-    "def": "persönliche Seite mit Angaben zu einem Nutzer"
+    "def": "persönliche Seite mit Angaben zu einem Nutzer",
+    "id": "wq-8b73f86eba",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Profile"
   },
   {
     "w": "die Privatsphäre (Sg.)",
@@ -63,7 +86,11 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Soziale Netzwerke | Grundwortschatz",
     "l": "b2-freundschaft-netzwerke",
     "sourceType": "library",
-    "def": "persönlicher Bereich, den andere respektieren sollen"
+    "def": "persönlicher Bereich, den andere respektieren sollen",
+    "id": "wq-25b11a5b51",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "etw. kommentieren",
@@ -74,7 +101,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Soziale Netzwerke | Erweiterter Wortschatz",
     "l": "b2-freundschaft-netzwerke",
     "sourceType": "library",
-    "def": "öffentlich die eigene Meinung zu etwas äußern"
+    "def": "öffentlich die eigene Meinung zu etwas äußern",
+    "id": "wq-fa0693ba2b",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "jdm. etw. ermöglichen",
@@ -85,7 +115,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Soziale Netzwerke | Erweiterter Wortschatz",
     "l": "b2-freundschaft-netzwerke",
     "sourceType": "library",
-    "def": "dafür sorgen, dass jemand etwas tun kann"
+    "def": "dafür sorgen, dass jemand etwas tun kann",
+    "id": "wq-22e989a663",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "jdn. / etw. bewerten",
@@ -96,7 +129,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Soziale Netzwerke | Erweiterter Wortschatz",
     "l": "b2-freundschaft-netzwerke",
     "sourceType": "library",
-    "def": "ein Urteil über jemanden oder etwas abgeben"
+    "def": "ein Urteil über jemanden oder etwas abgeben",
+    "id": "wq-bc87a7e4d8",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "sich mit + Dat. vertraut machen",
@@ -107,7 +143,18 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Soziale Netzwerke | Erweiterter Wortschatz",
     "l": "b2-freundschaft-netzwerke",
     "sourceType": "library",
-    "def": "lernen, wie etwas funktioniert"
+    "def": "lernen, wie etwas funktioniert",
+    "id": "wq-7a9ef73b79",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "die Reichweite, Reichweiten",
@@ -118,7 +165,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Soziale Netzwerke | Erweiterter Wortschatz",
     "l": "b2-freundschaft-netzwerke",
     "sourceType": "library",
-    "def": "Zahl der Menschen, die ein Beitrag erreicht"
+    "def": "Zahl der Menschen, die ein Beitrag erreicht",
+    "id": "wq-b9fc31b009",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Reichweiten"
   },
   {
     "w": "die Benachrichtigung, Benachrichtigungen",
@@ -129,7 +181,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Soziale Netzwerke | Erweiterter Wortschatz",
     "l": "b2-freundschaft-netzwerke",
     "sourceType": "library",
-    "def": "automatischer Hinweis auf eine neue Aktivität"
+    "def": "automatischer Hinweis auf eine neue Aktivität",
+    "id": "wq-e6353fc2b9",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Benachrichtigungen"
   },
   {
     "w": "die Kontaktanfrage, Kontaktanfragen",
@@ -140,7 +197,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Soziale Netzwerke | Erweiterter Wortschatz",
     "l": "b2-freundschaft-netzwerke",
     "sourceType": "library",
-    "def": "Bitte um eine digitale Verbindung"
+    "def": "Bitte um eine digitale Verbindung",
+    "id": "wq-fe5d5e3ff3",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Kontaktanfragen"
   },
   {
     "w": "jdm. folgen (online)",
@@ -151,7 +213,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Soziale Netzwerke | Erweiterter Wortschatz",
     "l": "b2-freundschaft-netzwerke",
     "sourceType": "library",
-    "def": "die Beiträge einer Person regelmäßig abonnieren"
+    "def": "die Beiträge einer Person regelmäßig abonnieren",
+    "id": "wq-cc158144f2",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "jdn. auf + Dat. markieren",
@@ -162,7 +227,17 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Soziale Netzwerke | Erweiterter Wortschatz",
     "l": "b2-freundschaft-netzwerke",
     "sourceType": "library",
-    "def": "eine Person auf einem Bild mit ihrem Profil verknüpfen"
+    "def": "eine Person auf einem Bild mit ihrem Profil verknüpfen",
+    "id": "wq-4028b309a3",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: auf + Dativ"
+    ]
   },
   {
     "w": "jdn. blockieren",
@@ -173,7 +248,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Soziale Netzwerke | Erweiterter Wortschatz",
     "l": "b2-freundschaft-netzwerke",
     "sourceType": "library",
-    "def": "einen Nutzer daran hindern, einen weiter zu kontaktieren"
+    "def": "einen Nutzer daran hindern, einen weiter zu kontaktieren",
+    "id": "wq-0bc3b2812b",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "etw. an + Akk. weiterleiten",
@@ -184,7 +262,17 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Soziale Netzwerke | Erweiterter Wortschatz",
     "l": "b2-freundschaft-netzwerke",
     "sourceType": "library",
-    "def": "eine erhaltene Nachricht an andere schicken"
+    "def": "eine erhaltene Nachricht an andere schicken",
+    "id": "wq-3bca892ace",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "an",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: an + Akkusativ"
+    ]
   },
   {
     "w": "Daten erfassen",
@@ -196,7 +284,10 @@
     "l": "b2-freundschaft-netzwerke",
     "sourceType": "library",
     "def": "Angaben systematisch aufnehmen",
-    "coll": "Daten|erfassen"
+    "coll": "Daten|erfassen",
+    "id": "wq-c8436dae3b",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "mit + Dat. vernetzt sein",
@@ -208,7 +299,17 @@
     "l": "b2-freundschaft-netzwerke",
     "sourceType": "library",
     "def": "über Kontakte miteinander verbunden sein",
-    "coll": "mit + Dat. vernetzt|sein"
+    "coll": "mit + Dat. vernetzt|sein",
+    "id": "wq-be818c5f7c",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: mit + Dativ"
+    ]
   },
   {
     "w": "eine Kontaktanfrage annehmen",
@@ -220,7 +321,10 @@
     "l": "b2-freundschaft-netzwerke",
     "sourceType": "library",
     "def": "einer digitalen Verbindung zustimmen",
-    "coll": "eine Kontaktanfrage|annehmen"
+    "coll": "eine Kontaktanfrage|annehmen",
+    "id": "wq-4088d2f83e",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "eine Freundschaftsanfrage ablehnen",
@@ -232,7 +336,10 @@
     "l": "b2-freundschaft-netzwerke",
     "sourceType": "library",
     "def": "eine Einladung zur Onlinefreundschaft zurückweisen",
-    "coll": "eine Freundschaftsanfrage|ablehnen"
+    "coll": "eine Freundschaftsanfrage|ablehnen",
+    "id": "wq-40d478e54a",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "einen Beitrag teilen",
@@ -244,7 +351,10 @@
     "l": "b2-freundschaft-netzwerke",
     "sourceType": "library",
     "def": "einen veröffentlichten Inhalt für andere sichtbar machen",
-    "coll": "einen Beitrag|teilen"
+    "coll": "einen Beitrag|teilen",
+    "id": "wq-317dc1b013",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "die Privatsphäre schützen",
@@ -256,7 +366,11 @@
     "l": "b2-freundschaft-netzwerke",
     "sourceType": "library",
     "def": "private Informationen vor unerwünschtem Zugriff bewahren",
-    "coll": "die Privatsphäre|schützen"
+    "coll": "die Privatsphäre|schützen",
+    "id": "wq-6d88122fed",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "Einfluss auf + Akk. nehmen",
@@ -268,7 +382,18 @@
     "l": "b2-freundschaft-netzwerke",
     "sourceType": "library",
     "def": "eine Entwicklung bewusst mitbestimmen",
-    "nvv": "Einfluss auf + Akk.|nehmen"
+    "nvv": "Einfluss auf + Akk.|nehmen",
+    "id": "wq-80c928311b",
+    "pos": "expression",
+    "level": "B2",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: auf + Akkusativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "etw. zur Sprache bringen",
@@ -280,7 +405,13 @@
     "l": "b2-freundschaft-netzwerke",
     "sourceType": "library",
     "def": "ein bisher unerwähntes Thema ansprechen",
-    "nvv": "etw. zur Sprache|bringen"
+    "nvv": "etw. zur Sprache|bringen",
+    "id": "wq-4a4ca02531",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Für Onlinefreundschaften spricht, dass …",
@@ -291,7 +422,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Soziale Netzwerke | Redemittel",
     "l": "b2-freundschaft-netzwerke",
     "sourceType": "library",
-    "def": "einen Vorteil digitaler Kontakte begründen"
+    "def": "einen Vorteil digitaler Kontakte begründen",
+    "id": "wq-9419dc292b",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Ein Nachteil besteht darin, dass …",
@@ -302,7 +436,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Soziale Netzwerke | Redemittel",
     "l": "b2-freundschaft-netzwerke",
     "sourceType": "library",
-    "def": "eine problematische Seite erklären"
+    "def": "eine problematische Seite erklären",
+    "id": "wq-04e42ac129",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "einerseits … andererseits …",
@@ -313,6 +450,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Soziale Netzwerke | Grammatik im Kontext",
     "l": "b2-freundschaft-netzwerke",
     "sourceType": "library",
-    "def": "zwei Seiten einer Frage gegenüberstellen"
+    "def": "zwei Seiten einer Frage gegenüberstellen",
+    "id": "wq-570f52e997",
+    "pos": "expression",
+    "level": "B2",
+    "grammar": [
+      "zweiteiliger Konnektor"
+    ]
   }
 ]

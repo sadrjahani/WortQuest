@@ -8,7 +8,10 @@
     "en": "self-confident",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Selbstbild & Selbstvertrauen | Grundwortschatz",
     "l": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-0e20f4ffb9",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "das Selbstbild, Selbstbilder",
@@ -19,7 +22,12 @@
     "en": "self-image",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Selbstbild & Selbstvertrauen | Grundwortschatz",
     "l": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-45c49cb993",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Selbstbilder"
   },
   {
     "w": "das Selbstwertgefühl (Sg.)",
@@ -30,7 +38,11 @@
     "en": "self-esteem",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Selbstbild & Selbstvertrauen | Grundwortschatz",
     "l": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f6fdd3b7c7",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "das Selbstvertrauen (Sg.)",
@@ -41,7 +53,11 @@
     "en": "self-confidence",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Selbstbild & Selbstvertrauen | Grundwortschatz",
     "l": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f226c42c56",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "souverän",
@@ -52,7 +68,10 @@
     "en": "confident, assured",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Selbstbild & Selbstvertrauen | Erweiterter Wortschatz",
     "l": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ef178343cd",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "sich mit + Dat. vergleichen",
@@ -63,7 +82,18 @@
     "en": "compare oneself with",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Selbstbild & Selbstvertrauen | Erweiterter Wortschatz",
     "l": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e0a0d3055e",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "auf + Akk. neidisch sein",
@@ -75,7 +105,17 @@
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Selbstbild & Selbstvertrauen | Kollokationen",
     "l": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
     "sourceType": "library",
-    "coll": "auf + Akk. neidisch|sein"
+    "coll": "auf + Akk. neidisch|sein",
+    "id": "wq-1ab59adf40",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: auf + Akkusativ"
+    ]
   },
   {
     "w": "Fortschritte machen",
@@ -87,7 +127,13 @@
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Selbstbild & Selbstvertrauen | Nomen-Verb-Verbindungen",
     "l": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
     "sourceType": "library",
-    "nvv": "Fortschritte|machen"
+    "nvv": "Fortschritte|machen",
+    "id": "wq-d03ca47118",
+    "pos": "expression",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "auf eigenen Füßen stehen",
@@ -98,7 +144,10 @@
     "en": "to stand on one's own feet",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Selbstbild & Selbstvertrauen | Redemittel",
     "l": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-0c371906fc",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "kalte Füße bekommen",
@@ -109,7 +158,10 @@
     "en": "get cold feet",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Selbstbild & Selbstvertrauen | Redemittel",
     "l": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-27d76e85c5",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "etwas selbst in die Hand nehmen",
@@ -120,7 +172,10 @@
     "en": "to take something in hand",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Selbstbild & Selbstvertrauen | Redemittel",
     "l": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6c89c2f32e",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "den Kopf verlieren",
@@ -131,7 +186,10 @@
     "en": "to lose one's head",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Selbstbild & Selbstvertrauen | Redemittel",
     "l": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f0d76929cb",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "sich (Dat.) etwas durch den Kopf gehen lassen",
@@ -142,7 +200,13 @@
     "en": "think something over",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Selbstbild & Selbstvertrauen | Redemittel",
     "l": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-055fe64e2c",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "reflexives Verb"
+    ]
   },
   {
     "w": "etwas liegt jdm. (nicht)",
@@ -153,7 +217,10 @@
     "en": "be (un)suited to something",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Selbstbild & Selbstvertrauen | Redemittel",
     "l": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-451527c48b",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "sich in seiner Haut wohlfühlen",
@@ -164,7 +231,13 @@
     "en": "feel comfortable in one’s own skin",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Selbstbild & Selbstvertrauen | Redemittel",
     "l": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-088c78739d",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "reflexives Verb"
+    ]
   },
   {
     "w": "den Kopf hängen lassen",
@@ -175,6 +248,9 @@
     "en": "lose heart",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Selbstbild & Selbstvertrauen | Redemittel",
     "l": "b2-koerperbewusstsein-selbstbild-selbstvertrauen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c11f7b692a",
+    "pos": "verb phrase",
+    "level": "B2"
   }
 ]

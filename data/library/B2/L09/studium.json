@@ -8,7 +8,12 @@
     "en": "course enrolment plan",
     "l": "demo-b2-uni-studium",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d3c29d4e67",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Belegpläne"
   },
   {
     "w": "die Fristverlängerung, -en",
@@ -19,7 +24,11 @@
     "en": "extension of a deadline",
     "l": "demo-b2-uni-studium",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-81f136043b",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "der Ausweis, -e",
@@ -30,7 +39,11 @@
     "en": "identity card",
     "l": "demo-b2-uni-studium",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-7d6c95eb8f",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "die Einschreibebescheinigung, -en",
@@ -41,7 +54,11 @@
     "en": "certificate of enrolment",
     "l": "demo-b2-uni-studium",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ddd0216744",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "der Lernraum, Lernräume",
@@ -52,6 +69,11 @@
     "en": "study room",
     "l": "demo-b2-uni-studium",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a6c1a091da",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Lernräume"
   }
 ]

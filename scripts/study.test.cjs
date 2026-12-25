@@ -84,21 +84,6 @@ test('review restore accepts valid data, rejects malformed records, bounds retai
  })()`));
  assert.deepEqual(r,[['["synthetic"]'],8000,true,false]);
 });
-test('quick start opens existing study mode with at most ten cards and no library mutation',()=>{
- const quick=html.slice(html.indexOf('function quickStudyPlan(){'),html.indexOf('function updateSessionControls('));
- const c=vm.createContext({Date});
- vm.runInContext(`
- const norm=s=>s.trim().toLowerCase();
- let chosen=Array.from({length:12},(_,i)=>({w:'Item '+i,en:'English '+i,l:'personal'}));
- const readyWords=[{w:'Fallback',en:'word',l:'library'}],translationLang='en',studyDirection='forward',studyReviews={};
- const studyPool=()=>chosen;
- const shuffle=a=>[...a];
- `+policies+quick,c);
- assert.equal(vm.runInContext('quickStudyPlan().cards.length',c),10);
- assert.equal(vm.runInContext('quickStudyPlan().fallback',c),false);
- assert.equal(vm.runInContext('chosen=[];quickStudyPlan().cards[0].l',c),'library');
- assert.equal(vm.runInContext('chosen.length',c),0);
-});
 test('study controller reveals answers before ratings, hides reverse pronunciation, and saves ratings without game events',()=>{
  const controller=html.slice(html.indexOf('function studyLabels(){'),html.indexOf('const studyApply=applyLanguage;'));
  const c=vm.createContext({Date,console});

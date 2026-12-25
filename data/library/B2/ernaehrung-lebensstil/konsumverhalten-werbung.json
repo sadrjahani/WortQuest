@@ -8,7 +8,12 @@
     "en": "illustration, figure",
     "tag": "B2 | Ernährung & Lebensstil | Konsumverhalten & Lebensmittelwerbung | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9e318c7117",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Abbildungen"
   },
   {
     "w": "das Aroma, Aromen",
@@ -19,7 +24,12 @@
     "en": "aroma and flavour",
     "tag": "B2 | Ernährung & Lebensstil | Konsumverhalten & Lebensmittelwerbung | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1d15c9ce8c",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Aromen"
   },
   {
     "w": "die Verpackung, Verpackungen",
@@ -30,7 +40,12 @@
     "en": "packaging",
     "tag": "B2 | Ernährung & Lebensstil | Konsumverhalten & Lebensmittelwerbung | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3e4e04a1c0",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Verpackungen"
   },
   {
     "w": "die Zutatenliste, Zutatenlisten",
@@ -41,7 +56,12 @@
     "en": "ingredient list",
     "tag": "B2 | Ernährung & Lebensstil | Konsumverhalten & Lebensmittelwerbung | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-8a5846ff47",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Zutatenlisten"
   },
   {
     "w": "der Grundpreis, Grundpreise",
@@ -52,7 +72,12 @@
     "en": "unit price",
     "tag": "B2 | Ernährung & Lebensstil | Konsumverhalten & Lebensmittelwerbung | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d93c66fdb5",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Grundpreise"
   },
   {
     "w": "das Werbeversprechen, Werbeversprechen",
@@ -63,7 +88,12 @@
     "en": "advertising claim",
     "tag": "B2 | Ernährung & Lebensstil | Konsumverhalten & Lebensmittelwerbung | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a5e4f61dc4",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Werbeversprechen"
   },
   {
     "w": "jdn. auf + Akk. hinweisen",
@@ -74,7 +104,17 @@
     "en": "to point to, refer to",
     "tag": "B2 | Ernährung & Lebensstil | Konsumverhalten & Lebensmittelwerbung | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ed6a20d19f",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: auf + Akkusativ"
+    ]
   },
   {
     "w": "prickelnd",
@@ -85,7 +125,10 @@
     "en": "tingly, fizzy",
     "tag": "B2 | Ernährung & Lebensstil | Konsumverhalten & Lebensmittelwerbung | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-512cdd9019",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "die Entschädigung, Entschädigungen",
@@ -96,7 +139,12 @@
     "en": "compensation",
     "tag": "B2 | Ernährung & Lebensstil | Konsumverhalten & Lebensmittelwerbung | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-235e9ac041",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Entschädigungen"
   },
   {
     "w": "die Täuschung, Täuschungen",
@@ -107,7 +155,12 @@
     "en": "deception",
     "tag": "B2 | Ernährung & Lebensstil | Konsumverhalten & Lebensmittelwerbung | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3cbd13fc3f",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Täuschungen"
   },
   {
     "w": "der Widerspruch zwischen + Dat. und + Dat., Widersprüche",
@@ -118,7 +171,12 @@
     "en": "contradiction between",
     "tag": "B2 | Ernährung & Lebensstil | Konsumverhalten & Lebensmittelwerbung | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ad5febf4fd",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Widersprüche"
   },
   {
     "w": "etwas auflisten",
@@ -129,7 +187,10 @@
     "en": "to list",
     "tag": "B2 | Ernährung & Lebensstil | Konsumverhalten & Lebensmittelwerbung | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-40f905fc97",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "die Verunsicherung (meist Sg.)",
@@ -140,7 +201,11 @@
     "en": "uncertainty",
     "tag": "B2 | Ernährung & Lebensstil | Konsumverhalten & Lebensmittelwerbung | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-59d2e1875f",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "jdn. verwirren",
@@ -151,7 +216,10 @@
     "en": "to confuse",
     "tag": "B2 | Ernährung & Lebensstil | Konsumverhalten & Lebensmittelwerbung | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-228911a66a",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "etwas spricht jdn. an",
@@ -162,7 +230,10 @@
     "en": "to appeal to someone",
     "tag": "B2 | Ernährung & Lebensstil | Konsumverhalten & Lebensmittelwerbung | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1b552137ca",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "eine Ware reklamieren",
@@ -173,7 +244,10 @@
     "en": "report a product defect",
     "tag": "B2 | Ernährung & Lebensstil | Konsumverhalten & Lebensmittelwerbung | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-0cf67c4120",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "die Kaufentscheidung, Kaufentscheidungen",
@@ -184,7 +258,12 @@
     "en": "purchasing decision",
     "tag": "B2 | Ernährung & Lebensstil | Konsumverhalten & Lebensmittelwerbung | Wortbildung",
     "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1e2d8d495d",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Kaufentscheidungen"
   },
   {
     "w": "zuckerfrei",
@@ -195,7 +274,10 @@
     "en": "sugar-free",
     "tag": "B2 | Ernährung & Lebensstil | Konsumverhalten & Lebensmittelwerbung | Wortbildung",
     "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c381c5e8ec",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "einer Bitte (Dat.) nachkommen",
@@ -207,7 +289,13 @@
     "tag": "B2 | Ernährung & Lebensstil | Konsumverhalten & Lebensmittelwerbung | Nomen-Verb-Verbindungen",
     "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
     "sourceType": "library",
-    "nvv": "einer Bitte (Dat.)|nachkommen"
+    "nvv": "einer Bitte (Dat.)|nachkommen",
+    "id": "wq-fb4d54dc86",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "eine Beschwerde bei + Dat. einreichen",
@@ -219,7 +307,18 @@
     "tag": "B2 | Ernährung & Lebensstil | Konsumverhalten & Lebensmittelwerbung | Nomen-Verb-Verbindungen",
     "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
     "sourceType": "library",
-    "nvv": "eine Beschwerde bei + Dat.|einreichen"
+    "nvv": "eine Beschwerde bei + Dat.|einreichen",
+    "id": "wq-bfbee8f91d",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "bei",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: bei + Dativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "jdn. in die Irre führen",
@@ -230,7 +329,10 @@
     "en": "to mislead",
     "tag": "B2 | Ernährung & Lebensstil | Konsumverhalten & Lebensmittelwerbung | Redemittel",
     "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-21e6287360",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "meines Erachtens",
@@ -241,7 +343,10 @@
     "en": "in my opinion",
     "tag": "B2 | Ernährung & Lebensstil | Konsumverhalten & Lebensmittelwerbung | Redemittel",
     "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-68bc7cd0e5",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "Die Verpackung erweckt den Eindruck, dass …",
@@ -252,7 +357,10 @@
     "en": "The packaging gives the impression that …",
     "tag": "B2 | Ernährung & Lebensstil | Konsumverhalten & Lebensmittelwerbung | Redemittel",
     "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-7cb750975f",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Ich bitte Sie um … (+ Akk.)",
@@ -263,7 +371,10 @@
     "en": "I kindly request …",
     "tag": "B2 | Ernährung & Lebensstil | Konsumverhalten & Lebensmittelwerbung | Redemittel",
     "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-042cfec55c",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "laut + Dat. / Gen.",
@@ -274,7 +385,10 @@
     "en": "according to",
     "tag": "B2 | Ernährung & Lebensstil | Konsumverhalten & Lebensmittelwerbung | Grammatik im Kontext",
     "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ad0f3415ae",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "+ Dat. zufolge (nachgestellt)",
@@ -285,7 +399,10 @@
     "en": "according to (post-positioned)",
     "tag": "B2 | Ernährung & Lebensstil | Konsumverhalten & Lebensmittelwerbung | Grammatik im Kontext",
     "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-af6941ed04",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "sollen + Infinitiv (Wiedergabe)",
@@ -296,7 +413,13 @@
     "en": "be said to",
     "tag": "B2 | Ernährung & Lebensstil | Konsumverhalten & Lebensmittelwerbung | Grammatik im Kontext",
     "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e69fd60745",
+    "pos": "verb",
+    "level": "B2",
+    "grammar": [
+      "Infinitivkonstruktion"
+    ]
   },
   {
     "w": "sollen + Infinitiv Perfekt",
@@ -307,7 +430,13 @@
     "en": "be said to have",
     "tag": "B2 | Ernährung & Lebensstil | Konsumverhalten & Lebensmittelwerbung | Grammatik im Kontext",
     "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d413a400eb",
+    "pos": "other",
+    "level": "B2",
+    "grammar": [
+      "Infinitivkonstruktion"
+    ]
   },
   {
     "w": "trotz + Gen.",
@@ -318,7 +447,10 @@
     "en": "despite",
     "tag": "B2 | Ernährung & Lebensstil | Konsumverhalten & Lebensmittelwerbung | Grammatik im Kontext",
     "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-008d7ccc41",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "obwohl + Nebensatz",
@@ -329,7 +461,13 @@
     "en": "although",
     "tag": "B2 | Ernährung & Lebensstil | Konsumverhalten & Lebensmittelwerbung | Grammatik im Kontext",
     "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ae666b0290",
+    "pos": "other",
+    "level": "B2",
+    "grammar": [
+      "Nebensatz"
+    ]
   },
   {
     "w": "trotzdem + Verb",
@@ -340,7 +478,10 @@
     "en": "nevertheless",
     "tag": "B2 | Ernährung & Lebensstil | Konsumverhalten & Lebensmittelwerbung | Grammatik im Kontext",
     "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ae44846065",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "ohne Zuckerzusatz",
@@ -351,6 +492,9 @@
     "en": "no added sugar",
     "tag": "B2 | Ernährung & Lebensstil | Konsumverhalten & Lebensmittelwerbung | Lesewortschatz",
     "l": "b2-ernaehrung-lebensstil-konsumverhalten-werbung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-7d5a9c6812",
+    "pos": "other",
+    "level": "B2"
   }
 ]

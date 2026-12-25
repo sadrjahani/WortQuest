@@ -8,7 +8,12 @@
     "en": "average",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittel & Essgewohnheiten | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-lebensmittel-essgewohnheiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a1959921fb",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Durchschnitte"
   },
   {
     "w": "das Fertiggericht, Fertiggerichte",
@@ -19,7 +24,12 @@
     "en": "ready-made meal",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittel & Essgewohnheiten | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-lebensmittel-essgewohnheiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-efeb2f8fe9",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Fertiggerichte"
   },
   {
     "w": "die Zutat, Zutaten",
@@ -30,7 +40,12 @@
     "en": "ingredient",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittel & Essgewohnheiten | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-lebensmittel-essgewohnheiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-469e98f418",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Zutaten"
   },
   {
     "w": "die Kohlensäure (Sg.)",
@@ -41,7 +56,11 @@
     "en": "carbonic acid, carbonation",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittel & Essgewohnheiten | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-lebensmittel-essgewohnheiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-7a97aff26e",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "roh",
@@ -52,7 +71,10 @@
     "en": "raw",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittel & Essgewohnheiten | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-lebensmittel-essgewohnheiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-4be924cece",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "das Lebensmittel, Lebensmittel",
@@ -63,7 +85,12 @@
     "en": "food item",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittel & Essgewohnheiten | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-lebensmittel-essgewohnheiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f598aa44d7",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Lebensmittel"
   },
   {
     "w": "die Mahlzeit, Mahlzeiten",
@@ -74,7 +101,12 @@
     "en": "meal",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittel & Essgewohnheiten | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-lebensmittel-essgewohnheiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-0b45c77089",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Mahlzeiten"
   },
   {
     "w": "das Gericht, Gerichte (Essen)",
@@ -85,7 +117,11 @@
     "en": "dish",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittel & Essgewohnheiten | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-lebensmittel-essgewohnheiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-fa7a298b84",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "die Essgewohnheit, Essgewohnheiten",
@@ -96,7 +132,12 @@
     "en": "eating habit",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittel & Essgewohnheiten | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-lebensmittel-essgewohnheiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5efbfd1416",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Essgewohnheiten"
   },
   {
     "w": "etwas konsumieren",
@@ -107,7 +148,10 @@
     "en": "to consume",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittel & Essgewohnheiten | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-lebensmittel-essgewohnheiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ca1eb42dd6",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "die Tendenz zu + Dat., Tendenzen",
@@ -118,7 +162,19 @@
     "en": "tendency, trend",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittel & Essgewohnheiten | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-lebensmittel-essgewohnheiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-cab26e72fa",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Tendenzen",
+    "pattern": {
+      "preposition": "zu",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: zu + Dativ"
+    ]
   },
   {
     "w": "etwas verzehren",
@@ -129,7 +185,10 @@
     "en": "to consume (eat)",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittel & Essgewohnheiten | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-lebensmittel-essgewohnheiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-94b491097d",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "etwas mit + Dat. würzen",
@@ -140,7 +199,17 @@
     "en": "to season, to spice",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittel & Essgewohnheiten | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-lebensmittel-essgewohnheiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c503e8f0b2",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ"
+    ]
   },
   {
     "w": "aromatisch",
@@ -151,7 +220,10 @@
     "en": "aromatic",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittel & Essgewohnheiten | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-lebensmittel-essgewohnheiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-49a7c12818",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "die Konsistenz, Konsistenzen",
@@ -162,7 +234,12 @@
     "en": "consistency, texture",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittel & Essgewohnheiten | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-lebensmittel-essgewohnheiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-284987b4f3",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Konsistenzen"
   },
   {
     "w": "essen → das Essen (Vorgang, Sg.)",
@@ -173,7 +250,10 @@
     "en": "eating",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittel & Essgewohnheiten | Wortbildung",
     "l": "b2-ernaehrung-lebensstil-lebensmittel-essgewohnheiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-0f8e8a573f",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "tabu sein",
@@ -185,7 +265,10 @@
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittel & Essgewohnheiten | Kollokationen",
     "l": "b2-ernaehrung-lebensstil-lebensmittel-essgewohnheiten",
     "sourceType": "library",
-    "coll": "tabu|sein"
+    "coll": "tabu|sein",
+    "id": "wq-4b4f899b30",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "ein Gericht zubereiten",
@@ -197,7 +280,10 @@
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittel & Essgewohnheiten | Kollokationen",
     "l": "b2-ernaehrung-lebensstil-lebensmittel-essgewohnheiten",
     "sourceType": "library",
-    "coll": "ein Gericht|zubereiten"
+    "coll": "ein Gericht|zubereiten",
+    "id": "wq-44d90ae723",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "eine Mahlzeit auslassen",
@@ -209,7 +295,10 @@
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittel & Essgewohnheiten | Kollokationen",
     "l": "b2-ernaehrung-lebensstil-lebensmittel-essgewohnheiten",
     "sourceType": "library",
-    "coll": "eine Mahlzeit|auslassen"
+    "coll": "eine Mahlzeit|auslassen",
+    "id": "wq-ef67e723ed",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "aus + Dat. bestehen",
@@ -221,7 +310,17 @@
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittel & Essgewohnheiten | Kollokationen",
     "l": "b2-ernaehrung-lebensstil-lebensmittel-essgewohnheiten",
     "sourceType": "library",
-    "coll": "aus + Dat.|bestehen"
+    "coll": "aus + Dat.|bestehen",
+    "id": "wq-3e7003f807",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "aus",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: aus + Dativ"
+    ]
   },
   {
     "w": "Eine Besonderheit dieses Gerichts ist, dass …",
@@ -232,7 +331,10 @@
     "en": "One distinctive feature of this dish is that …",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittel & Essgewohnheiten | Redemittel",
     "l": "b2-ernaehrung-lebensstil-lebensmittel-essgewohnheiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e70ca2bf67",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Bei uns ist es üblich, … zu …",
@@ -243,7 +345,10 @@
     "en": "It is customary for us to …",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittel & Essgewohnheiten | Redemittel",
     "l": "b2-ernaehrung-lebensstil-lebensmittel-essgewohnheiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-fa71b2d603",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "jemand soll etwas tun (Auftrag)",
@@ -254,6 +359,9 @@
     "en": "be supposed to do something",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittel & Essgewohnheiten | Grammatik im Kontext",
     "l": "b2-ernaehrung-lebensstil-lebensmittel-essgewohnheiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-563cda8e51",
+    "pos": "other",
+    "level": "B2"
   }
 ]

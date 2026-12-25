@@ -8,7 +8,12 @@
     "en": "working day",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Grundwortschatz",
     "l": "b2-arbeitswelt-bueroorganisation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-01f9a570cf",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Arbeitstage"
   },
   {
     "w": "die Ablage, Ablagen",
@@ -19,7 +24,12 @@
     "en": "filing system",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Grundwortschatz",
     "l": "b2-arbeitswelt-bueroorganisation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-59528a0bd1",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Ablagen"
   },
   {
     "w": "etw. vorbereiten",
@@ -30,7 +40,13 @@
     "en": "prepare",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Grundwortschatz",
     "l": "b2-arbeitswelt-bueroorganisation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1153d5b320",
+    "pos": "verb",
+    "level": "B2",
+    "grammar": [
+      "trennbares Verb"
+    ]
   },
   {
     "w": "die Besprechung, Besprechungen",
@@ -41,7 +57,12 @@
     "en": "meeting",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Grundwortschatz",
     "l": "b2-arbeitswelt-bueroorganisation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d1cd8803c1",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Besprechungen"
   },
   {
     "w": "die Genehmigung, Genehmigungen",
@@ -52,7 +73,12 @@
     "en": "approval",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Grundwortschatz",
     "l": "b2-arbeitswelt-bueroorganisation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ebcf91c5e5",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Genehmigungen"
   },
   {
     "w": "der Arbeitsablauf, Arbeitsabläufe",
@@ -63,7 +89,12 @@
     "en": "workflow",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Grundwortschatz",
     "l": "b2-arbeitswelt-bueroorganisation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6a770ca036",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Arbeitsabläufe"
   },
   {
     "w": "der Termin, Termine",
@@ -74,7 +105,12 @@
     "en": "appointment",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Grundwortschatz",
     "l": "b2-arbeitswelt-bueroorganisation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f1f3c016a3",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Termine"
   },
   {
     "w": "die Frist, Fristen",
@@ -85,7 +121,12 @@
     "en": "deadline",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Grundwortschatz",
     "l": "b2-arbeitswelt-bueroorganisation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-13e7af6e9a",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Fristen"
   },
   {
     "w": "die Tagesordnung, Tagesordnungen",
@@ -96,7 +137,12 @@
     "en": "agenda",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Grundwortschatz",
     "l": "b2-arbeitswelt-bueroorganisation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a7803a8562",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Tagesordnungen"
   },
   {
     "w": "das Protokoll, Protokolle",
@@ -107,7 +153,12 @@
     "en": "minutes",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Grundwortschatz",
     "l": "b2-arbeitswelt-bueroorganisation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d0b8cb6c32",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Protokolle"
   },
   {
     "w": "die Rechnung, Rechnungen",
@@ -118,7 +169,12 @@
     "en": "invoice",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Grundwortschatz",
     "l": "b2-arbeitswelt-bueroorganisation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9d596470ed",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Rechnungen"
   },
   {
     "w": "der Beleg, Belege",
@@ -129,7 +185,12 @@
     "en": "receipt",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Grundwortschatz",
     "l": "b2-arbeitswelt-bueroorganisation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5b70741eba",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Belege"
   },
   {
     "w": "der Auftrag, Aufträge",
@@ -140,7 +201,12 @@
     "en": "order",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Grundwortschatz",
     "l": "b2-arbeitswelt-bueroorganisation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-4b5102979d",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Aufträge"
   },
   {
     "w": "strukturiert",
@@ -151,7 +217,10 @@
     "en": "well structured",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-bueroorganisation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-01a2ad03dc",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "etw. nummerieren",
@@ -162,7 +231,10 @@
     "en": "number",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-bueroorganisation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3cd5e69aa4",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "der Schriftverkehr (Sg.)",
@@ -173,7 +245,11 @@
     "en": "correspondence",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-bueroorganisation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a7a3d4e20f",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "die Vertretung, Vertretungen",
@@ -184,7 +260,12 @@
     "en": "cover for an absent colleague",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-bueroorganisation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c0d3d41691",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Vertretungen"
   },
   {
     "w": "die Übergabe, Übergaben",
@@ -195,7 +276,12 @@
     "en": "handover",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-bueroorganisation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d08c7f8cc5",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Übergaben"
   },
   {
     "w": "sich um + Akk. kümmern",
@@ -206,7 +292,18 @@
     "en": "take care of",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-bueroorganisation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c8204cdfdc",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "um",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: um + Akkusativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "etw. am Laufen halten",
@@ -218,7 +315,10 @@
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Kollokationen",
     "l": "b2-arbeitswelt-bueroorganisation",
     "sourceType": "library",
-    "coll": "etw. am Laufen|halten"
+    "coll": "etw. am Laufen|halten",
+    "id": "wq-0455a42c9d",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "etw. zur Verfügung haben",
@@ -230,7 +330,10 @@
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Kollokationen",
     "l": "b2-arbeitswelt-bueroorganisation",
     "sourceType": "library",
-    "coll": "etw. zur Verfügung|haben"
+    "coll": "etw. zur Verfügung|haben",
+    "id": "wq-ca473e5fb1",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "einen Termin vereinbaren",
@@ -242,7 +345,10 @@
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Kollokationen",
     "l": "b2-arbeitswelt-bueroorganisation",
     "sourceType": "library",
-    "coll": "einen Termin|vereinbaren"
+    "coll": "einen Termin|vereinbaren",
+    "id": "wq-e6fdf1b722",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "einen Termin auf + Akk. verschieben",
@@ -254,7 +360,17 @@
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Kollokationen",
     "l": "b2-arbeitswelt-bueroorganisation",
     "sourceType": "library",
-    "coll": "einen Termin auf + Akk.|verschieben"
+    "coll": "einen Termin auf + Akk.|verschieben",
+    "id": "wq-2bbfe727e1",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: auf + Akkusativ"
+    ]
   },
   {
     "w": "eine Frist einhalten",
@@ -266,7 +382,10 @@
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Kollokationen",
     "l": "b2-arbeitswelt-bueroorganisation",
     "sourceType": "library",
-    "coll": "eine Frist|einhalten"
+    "coll": "eine Frist|einhalten",
+    "id": "wq-9731358c3a",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "eine Frist verlängern",
@@ -278,7 +397,10 @@
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Kollokationen",
     "l": "b2-arbeitswelt-bueroorganisation",
     "sourceType": "library",
-    "coll": "eine Frist|verlängern"
+    "coll": "eine Frist|verlängern",
+    "id": "wq-2557e204bb",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "Unterlagen ablegen",
@@ -290,7 +412,10 @@
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Kollokationen",
     "l": "b2-arbeitswelt-bueroorganisation",
     "sourceType": "library",
-    "coll": "Unterlagen|ablegen"
+    "coll": "Unterlagen|ablegen",
+    "id": "wq-29cac56652",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Prioritäten setzen",
@@ -302,7 +427,10 @@
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Kollokationen",
     "l": "b2-arbeitswelt-bueroorganisation",
     "sourceType": "library",
-    "coll": "Prioritäten|setzen"
+    "coll": "Prioritäten|setzen",
+    "id": "wq-11249d1fa3",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "ins Stocken geraten",
@@ -314,7 +442,13 @@
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Nomen-Verb-Verbindungen",
     "l": "b2-arbeitswelt-bueroorganisation",
     "sourceType": "library",
-    "nvv": "ins Stocken|geraten"
+    "nvv": "ins Stocken|geraten",
+    "id": "wq-e4a97295fd",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Protokoll führen",
@@ -326,7 +460,13 @@
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Nomen-Verb-Verbindungen",
     "l": "b2-arbeitswelt-bueroorganisation",
     "sourceType": "library",
-    "nvv": "Protokoll|führen"
+    "nvv": "Protokoll|führen",
+    "id": "wq-6464824305",
+    "pos": "expression",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "eine Entscheidung treffen",
@@ -338,7 +478,13 @@
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Nomen-Verb-Verbindungen",
     "l": "b2-arbeitswelt-bueroorganisation",
     "sourceType": "library",
-    "nvv": "eine Entscheidung|treffen"
+    "nvv": "eine Entscheidung|treffen",
+    "id": "wq-f8d2d35697",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "etw. in Auftrag geben",
@@ -350,7 +496,13 @@
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Nomen-Verb-Verbindungen",
     "l": "b2-arbeitswelt-bueroorganisation",
     "sourceType": "library",
-    "nvv": "etw. in Auftrag|geben"
+    "nvv": "etw. in Auftrag|geben",
+    "id": "wq-97d69b3f56",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "die Absage, Absagen (zu absagen)",
@@ -361,7 +513,11 @@
     "en": "cancellation",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Wortbildung",
     "l": "b2-arbeitswelt-bueroorganisation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-03aff357d6",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "der Umzug, Umzüge (zu umziehen)",
@@ -372,7 +528,11 @@
     "en": "relocation",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Wortbildung",
     "l": "b2-arbeitswelt-bueroorganisation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-603edbaf7e",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "der Hinweis, Hinweise (zu hinweisen)",
@@ -383,7 +543,11 @@
     "en": "tip",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Wortbildung",
     "l": "b2-arbeitswelt-bueroorganisation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a41faf4369",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "einen Termin absagen",
@@ -394,7 +558,10 @@
     "en": "cancel an appointment",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Wortfamilien",
     "l": "b2-arbeitswelt-bueroorganisation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-29d161f5ae",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "Zustandspassiv: sein + Partizip II",
@@ -405,7 +572,10 @@
     "en": "resulting state",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Grammatik im Kontext",
     "l": "b2-arbeitswelt-bueroorganisation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-8c82012742",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Vorgangspassiv: werden + Partizip II",
@@ -416,7 +586,10 @@
     "en": "process passive",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Grammatik im Kontext",
     "l": "b2-arbeitswelt-bueroorganisation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-947e64c2e1",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Partizip I als Adjektiv",
@@ -427,7 +600,10 @@
     "en": "present participle as adjective",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Grammatik im Kontext",
     "l": "b2-arbeitswelt-bueroorganisation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c879d3b640",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Partizip II als Adjektiv",
@@ -438,6 +614,9 @@
     "en": "past participle as adjective",
     "tag": "B2 | Beruf & Arbeitswelt | Arbeitsalltag & Büroorganisation | Grammatik im Kontext",
     "l": "b2-arbeitswelt-bueroorganisation",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e10631f22c",
+    "pos": "expression",
+    "level": "B2"
   }
 ]

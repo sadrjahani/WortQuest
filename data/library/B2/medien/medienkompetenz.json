@@ -8,7 +8,11 @@
     "en": "message",
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Grundwortschatz",
     "l": "b2-medien-medienkompetenz",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-75d05692df",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Sprachnachricht, Sprachnachrichten",
@@ -19,7 +23,12 @@
     "en": "voice message",
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Grundwortschatz",
     "l": "b2-medien-medienkompetenz",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a80ded9fc7",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Sprachnachrichten"
   },
   {
     "w": "der Anruf, Anrufe",
@@ -30,7 +39,12 @@
     "en": "phone call",
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Grundwortschatz",
     "l": "b2-medien-medienkompetenz",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9f3873a661",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Anrufe"
   },
   {
     "w": "die Mailbox, Mailboxen (Telefon)",
@@ -41,7 +55,11 @@
     "en": "voicemail",
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Grundwortschatz",
     "l": "b2-medien-medienkompetenz",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-4a023fabaa",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "der Beitrag, Beiträge (soziales Netzwerk)",
@@ -52,7 +70,11 @@
     "en": "post",
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Grundwortschatz",
     "l": "b2-medien-medienkompetenz",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e1241ecccc",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "die Medienkompetenz (Sg.)",
@@ -63,7 +85,11 @@
     "en": "media literacy",
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Grundwortschatz",
     "l": "b2-medien-medienkompetenz",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-694ebeec09",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Falschmeldung, Falschmeldungen",
@@ -74,7 +100,12 @@
     "en": "false report",
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Grundwortschatz",
     "l": "b2-medien-medienkompetenz",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-7c8f2d6711",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Falschmeldungen"
   },
   {
     "w": "die Befürchtung, Befürchtungen",
@@ -85,7 +116,12 @@
     "en": "fear",
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Erweiterter Wortschatz",
     "l": "b2-medien-medienkompetenz",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-62715a2f88",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Befürchtungen"
   },
   {
     "w": "die Desinformation (meist Sg.)",
@@ -96,7 +132,11 @@
     "en": "disinformation",
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Erweiterter Wortschatz",
     "l": "b2-medien-medienkompetenz",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f889a0ed75",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Behauptung, Behauptungen",
@@ -107,7 +147,12 @@
     "en": "claim",
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Erweiterter Wortschatz",
     "l": "b2-medien-medienkompetenz",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-cab173e63a",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Behauptungen"
   },
   {
     "w": "die Schleichwerbung (Sg.)",
@@ -118,7 +163,11 @@
     "en": "covert advertising",
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Erweiterter Wortschatz",
     "l": "b2-medien-medienkompetenz",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-21d6656cd4",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Rückwärtssuche, Rückwärtssuchen (Bilder)",
@@ -129,7 +178,11 @@
     "en": "reverse image search",
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Erweiterter Wortschatz",
     "l": "b2-medien-medienkompetenz",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f523e11946",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "der Datenschutz (Sg.)",
@@ -140,7 +193,11 @@
     "en": "data protection",
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Erweiterter Wortschatz",
     "l": "b2-medien-medienkompetenz",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5de30474ba",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "irreführend",
@@ -151,7 +208,10 @@
     "en": "misleading",
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Erweiterter Wortschatz",
     "l": "b2-medien-medienkompetenz",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-226c2f8679",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "reißerisch",
@@ -162,7 +222,10 @@
     "en": "sensationalist",
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Erweiterter Wortschatz",
     "l": "b2-medien-medienkompetenz",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-16e5684be3",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "jdm. etw. ausrichten",
@@ -173,7 +236,10 @@
     "en": "pass a message on to someone",
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Erweiterter Wortschatz",
     "l": "b2-medien-medienkompetenz",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a84ea65e05",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "etw. als + Akk. kennzeichnen",
@@ -184,7 +250,10 @@
     "en": "label something as",
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Erweiterter Wortschatz",
     "l": "b2-medien-medienkompetenz",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-0cc65d72f0",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "an + Dat. zweifeln",
@@ -195,7 +264,17 @@
     "en": "doubt",
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Erweiterter Wortschatz",
     "l": "b2-medien-medienkompetenz",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-60af410c33",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "an",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: an + Dativ"
+    ]
   },
   {
     "w": "etw. an + Akk. weitergeben",
@@ -206,7 +285,17 @@
     "en": "pass on",
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Erweiterter Wortschatz",
     "l": "b2-medien-medienkompetenz",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-cf41769d3e",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "an",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: an + Akkusativ"
+    ]
   },
   {
     "w": "eine Nachricht an + Akk. weiterleiten",
@@ -218,7 +307,17 @@
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Kollokationen",
     "l": "b2-medien-medienkompetenz",
     "sourceType": "library",
-    "coll": "eine Nachricht an + Akk.|weiterleiten"
+    "coll": "eine Nachricht an + Akk.|weiterleiten",
+    "id": "wq-a39044c4bc",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "an",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: an + Akkusativ"
+    ]
   },
   {
     "w": "jdm. eine Nachricht hinterlassen",
@@ -230,7 +329,10 @@
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Kollokationen",
     "l": "b2-medien-medienkompetenz",
     "sourceType": "library",
-    "coll": "jdm. eine Nachricht|hinterlassen"
+    "coll": "jdm. eine Nachricht|hinterlassen",
+    "id": "wq-621da23656",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "eine Nachricht verbreiten",
@@ -242,7 +344,10 @@
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Kollokationen",
     "l": "b2-medien-medienkompetenz",
     "sourceType": "library",
-    "coll": "eine Nachricht|verbreiten"
+    "coll": "eine Nachricht|verbreiten",
+    "id": "wq-daa8624999",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "eine Quelle überprüfen",
@@ -254,7 +359,10 @@
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Kollokationen",
     "l": "b2-medien-medienkompetenz",
     "sourceType": "library",
-    "coll": "eine Quelle|überprüfen"
+    "coll": "eine Quelle|überprüfen",
+    "id": "wq-c0140c854d",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "eine Behauptung widerlegen",
@@ -266,7 +374,10 @@
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Kollokationen",
     "l": "b2-medien-medienkompetenz",
     "sourceType": "library",
-    "coll": "eine Behauptung|widerlegen"
+    "coll": "eine Behauptung|widerlegen",
+    "id": "wq-477ab85cad",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "etw. infrage stellen",
@@ -278,7 +389,13 @@
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Nomen-Verb-Verbindungen",
     "l": "b2-medien-medienkompetenz",
     "sourceType": "library",
-    "nvv": "etw. infrage|stellen"
+    "nvv": "etw. infrage|stellen",
+    "id": "wq-26d25bdc08",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "sich (Dat.) ein Bild von + Dat. machen",
@@ -290,7 +407,19 @@
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Nomen-Verb-Verbindungen",
     "l": "b2-medien-medienkompetenz",
     "sourceType": "library",
-    "nvv": "sich (Dat.) ein Bild von + Dat.|machen"
+    "nvv": "sich (Dat.) ein Bild von + Dat.|machen",
+    "id": "wq-98d5a9c88f",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "von",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: von + Dativ",
+      "reflexives Verb",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "jdn. um Auskunft bitten",
@@ -302,7 +431,13 @@
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Nomen-Verb-Verbindungen",
     "l": "b2-medien-medienkompetenz",
     "sourceType": "library",
-    "nvv": "jdn. um Auskunft|bitten"
+    "nvv": "jdn. um Auskunft|bitten",
+    "id": "wq-b2c23c1289",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Informationen zur Verfügung stellen",
@@ -314,7 +449,13 @@
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Nomen-Verb-Verbindungen",
     "l": "b2-medien-medienkompetenz",
     "sourceType": "library",
-    "nvv": "Informationen zur Verfügung|stellen"
+    "nvv": "Informationen zur Verfügung|stellen",
+    "id": "wq-abee331cd0",
+    "pos": "expression",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Könnten Sie bitte langsamer sprechen?",
@@ -325,7 +466,10 @@
     "en": "Could you speak more slowly?",
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Redemittel",
     "l": "b2-medien-medienkompetenz",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-138d6c5fc7",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Könnten Sie ihr bitte ausrichten, dass …?",
@@ -336,7 +480,10 @@
     "en": "Could you please tell her that …?",
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Redemittel",
     "l": "b2-medien-medienkompetenz",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d60b7ee6fa",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Unter welcher Nummer erreiche ich Sie?",
@@ -347,7 +494,10 @@
     "en": "What number can I reach you on?",
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Redemittel",
     "l": "b2-medien-medienkompetenz",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-77a8eaf340",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Woher stammt diese Information?",
@@ -358,7 +508,10 @@
     "en": "Where did this information come from?",
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Redemittel",
     "l": "b2-medien-medienkompetenz",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-7d4eb9aa7b",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Ich bin skeptisch, weil …",
@@ -369,7 +522,10 @@
     "en": "I’m sceptical because …",
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Redemittel",
     "l": "b2-medien-medienkompetenz",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a12f025ca9",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "kritisch (Kritik + -isch)",
@@ -380,7 +536,10 @@
     "en": "critical",
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Wortbildung",
     "l": "b2-medien-medienkompetenz",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-df9cd801aa",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "glaubwürdig",
@@ -391,7 +550,10 @@
     "en": "credible",
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Wortfamilien",
     "l": "b2-medien-medienkompetenz",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-915c8463c1",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "die Glaubwürdigkeit (Sg.)",
@@ -402,7 +564,11 @@
     "en": "credibility",
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Wortfamilien",
     "l": "b2-medien-medienkompetenz",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ce62a47cad",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "unglaubwürdig",
@@ -413,7 +579,10 @@
     "en": "not credible",
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Wortfamilien",
     "l": "b2-medien-medienkompetenz",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-36dfb1dbe9",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "wenn …, dann …",
@@ -424,7 +593,10 @@
     "en": "if … then …",
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Grammatik im Kontext",
     "l": "b2-medien-medienkompetenz",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-42c69560a0",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Infinitiv mit zu nach bitten",
@@ -435,6 +607,9 @@
     "en": "infinitive after asking someone to act",
     "tag": "B2 | Medien & Kommunikation | Digitale Kommunikation & Medienkompetenz | Grammatik im Kontext",
     "l": "b2-medien-medienkompetenz",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-431070c738",
+    "pos": "expression",
+    "level": "B2"
   }
 ]

@@ -170,3 +170,8 @@ Dark category colors; expanded local curated verb bank. No external dataset impo
 - The review game now lists only seen words that need recall.
 - Removed 34 duplicate records (same base word and same English and Persian meaning); 1,813 remain. The library guide describes the state before this removal.
 - Removed 24 more duplicates that differed only in word order or grammar notation, and corrected seven entries. Added separate data licence and attribution files.
+
+## 1.9.1 — Guided daily practice
+- Today's practice: due cards first, up to 10 new words a day, moving from introduction to choice to typed recall. A missed item returns after three others, at most twice.
+- Navigation shows Today, Library, Flashcards, Games and Progress. Language and theme moved to Settings. New learners choose a topic.
+- Bundled records gain `id`, `pos`, `level` and, where derivable, `article`, `plural`, `pattern` and `grammar`. These are rule-derived and not editorially reviewed. Progress keys are unchanged.

@@ -8,7 +8,12 @@
     "en": "styling",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Mode & persönliche Stilentscheidungen | Grundwortschatz",
     "l": "b2-koerperbewusstsein-mode-stil",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-65fed76c28",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Stylings"
   },
   {
     "w": "der Laufsteg, Laufstege",
@@ -19,7 +24,12 @@
     "en": "catwalk, runway",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Mode & persönliche Stilentscheidungen | Grundwortschatz",
     "l": "b2-koerperbewusstsein-mode-stil",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6bf2f328c0",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Laufstege"
   },
   {
     "w": "das Model, Models",
@@ -30,7 +40,12 @@
     "en": "fashion model",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Mode & persönliche Stilentscheidungen | Grundwortschatz",
     "l": "b2-koerperbewusstsein-mode-stil",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e14ca50bbf",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Models"
   },
   {
     "w": "die Garderobe, Garderoben (Kleidung)",
@@ -41,7 +56,11 @@
     "en": "wardrobe",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Mode & persönliche Stilentscheidungen | Grundwortschatz",
     "l": "b2-koerperbewusstsein-mode-stil",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-07a4600219",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "der Schnitt, Schnitte",
@@ -52,7 +71,12 @@
     "en": "cut of a garment",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Mode & persönliche Stilentscheidungen | Grundwortschatz",
     "l": "b2-koerperbewusstsein-mode-stil",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1f1db1293d",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Schnitte"
   },
   {
     "w": "die Passform, Passformen",
@@ -63,7 +87,12 @@
     "en": "fit of a garment",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Mode & persönliche Stilentscheidungen | Grundwortschatz",
     "l": "b2-koerperbewusstsein-mode-stil",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-7311ec0141",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Passformen"
   },
   {
     "w": "sich auf + Akk. beschränken",
@@ -74,7 +103,18 @@
     "en": "to limit oneself to",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Mode & persönliche Stilentscheidungen | Erweiterter Wortschatz",
     "l": "b2-koerperbewusstsein-mode-stil",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-46666e403c",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: auf + Akkusativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "jdn. stylen",
@@ -85,7 +125,10 @@
     "en": "style someone",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Mode & persönliche Stilentscheidungen | Erweiterter Wortschatz",
     "l": "b2-koerperbewusstsein-mode-stil",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ca6d54bedd",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "etwas vorführen",
@@ -97,7 +140,10 @@
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Mode & persönliche Stilentscheidungen | Kollokationen",
     "l": "b2-koerperbewusstsein-mode-stil",
     "sourceType": "library",
-    "coll": "etwas|vorführen"
+    "coll": "etwas|vorführen",
+    "id": "wq-71936ec546",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "sich (Dat.) die Haare färben",
@@ -109,7 +155,13 @@
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Mode & persönliche Stilentscheidungen | Kollokationen",
     "l": "b2-koerperbewusstsein-mode-stil",
     "sourceType": "library",
-    "coll": "sich (Dat.) die Haare|färben"
+    "coll": "sich (Dat.) die Haare|färben",
+    "id": "wq-258636c20d",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "reflexives Verb"
+    ]
   },
   {
     "w": "etwas passt jdm.",
@@ -120,7 +172,10 @@
     "en": "fit someone",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Mode & persönliche Stilentscheidungen | Kollokationen",
     "l": "b2-koerperbewusstsein-mode-stil",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2711547791",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "etwas steht jdm. gut",
@@ -131,7 +186,10 @@
     "en": "suit someone",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Mode & persönliche Stilentscheidungen | Kollokationen",
     "l": "b2-koerperbewusstsein-mode-stil",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-4e1dc8292e",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "zu + Dat. passen",
@@ -143,7 +201,17 @@
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Mode & persönliche Stilentscheidungen | Kollokationen",
     "l": "b2-koerperbewusstsein-mode-stil",
     "sourceType": "library",
-    "coll": "zu + Dat.|passen"
+    "coll": "zu + Dat.|passen",
+    "id": "wq-fc8952d21c",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "zu",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: zu + Dativ"
+    ]
   },
   {
     "w": "Mir kommt es darauf an, dass …",
@@ -154,7 +222,10 @@
     "en": "what matters to me is …",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Mode & persönliche Stilentscheidungen | Redemittel",
     "l": "b2-koerperbewusstsein-mode-stil",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-7206fde41e",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "etwas Ausgefallenes",
@@ -165,7 +236,10 @@
     "en": "something unusual, out of the ordinary",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Mode & persönliche Stilentscheidungen | Wortbildung",
     "l": "b2-koerperbewusstsein-mode-stil",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-8a9a5bc588",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "etwas sein lassen",
@@ -176,7 +250,10 @@
     "en": "to leave it, to drop it",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Mode & persönliche Stilentscheidungen | Grammatik im Kontext",
     "l": "b2-koerperbewusstsein-mode-stil",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-bf47f043b2",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "als Talent entdeckt werden",
@@ -187,7 +264,10 @@
     "en": "to be discovered",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Mode & persönliche Stilentscheidungen | Grammatik im Kontext",
     "l": "b2-koerperbewusstsein-mode-stil",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b040e5eacb",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "etwas ändern lassen",
@@ -198,7 +278,10 @@
     "en": "have clothing altered",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Mode & persönliche Stilentscheidungen | Grammatik im Kontext",
     "l": "b2-koerperbewusstsein-mode-stil",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-cc9fa7781d",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "sich lassen + Infinitiv",
@@ -209,6 +292,13 @@
     "en": "can be done",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Mode & persönliche Stilentscheidungen | Grammatik im Kontext",
     "l": "b2-koerperbewusstsein-mode-stil",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-58481bdc1a",
+    "pos": "verb",
+    "level": "B2",
+    "grammar": [
+      "reflexives Verb",
+      "Infinitivkonstruktion"
+    ]
   }
 ]

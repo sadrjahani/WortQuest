@@ -8,7 +8,11 @@
     "en": "mobility",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Bewegung & körperliches Wohlbefinden | Grundwortschatz",
     "l": "b2-koerperbewusstsein-bewegung-wohlbefinden",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1a213507a0",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Fitness (Sg.)",
@@ -19,7 +23,11 @@
     "en": "physical fitness",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Bewegung & körperliches Wohlbefinden | Grundwortschatz",
     "l": "b2-koerperbewusstsein-bewegung-wohlbefinden",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-839e467cda",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "das Gelenk, Gelenke",
@@ -30,7 +38,12 @@
     "en": "joint",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Bewegung & körperliches Wohlbefinden | Grundwortschatz",
     "l": "b2-koerperbewusstsein-bewegung-wohlbefinden",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1dc33e8bbf",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Gelenke"
   },
   {
     "w": "das Gleichgewicht (Sg.)",
@@ -41,7 +54,11 @@
     "en": "balance",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Bewegung & körperliches Wohlbefinden | Grundwortschatz",
     "l": "b2-koerperbewusstsein-bewegung-wohlbefinden",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-8cb17ff18c",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "die Kondition (Sg.)",
@@ -52,7 +69,11 @@
     "en": "stamina, physical fitness",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Bewegung & körperliches Wohlbefinden | Grundwortschatz",
     "l": "b2-koerperbewusstsein-bewegung-wohlbefinden",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-516a318f88",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "der Muskel, Muskeln",
@@ -63,7 +84,12 @@
     "en": "muscle",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Bewegung & körperliches Wohlbefinden | Grundwortschatz",
     "l": "b2-koerperbewusstsein-bewegung-wohlbefinden",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ebc1700598",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Muskeln"
   },
   {
     "w": "das Niveau, Niveaus",
@@ -74,7 +100,12 @@
     "en": "skill level",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Bewegung & körperliches Wohlbefinden | Grundwortschatz",
     "l": "b2-koerperbewusstsein-bewegung-wohlbefinden",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2a791460d4",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Niveaus"
   },
   {
     "w": "die Sportart, Sportarten",
@@ -85,7 +116,12 @@
     "en": "sport, type of sport",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Bewegung & körperliches Wohlbefinden | Grundwortschatz",
     "l": "b2-koerperbewusstsein-bewegung-wohlbefinden",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5b08d1c9ae",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Sportarten"
   },
   {
     "w": "das Sportereignis, Sportereignisse",
@@ -96,7 +132,12 @@
     "en": "sporting event",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Bewegung & körperliches Wohlbefinden | Grundwortschatz",
     "l": "b2-koerperbewusstsein-bewegung-wohlbefinden",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a389834948",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Sportereignisse"
   },
   {
     "w": "es mit + Dat. übertreiben",
@@ -107,7 +148,17 @@
     "en": "overdo something",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Bewegung & körperliches Wohlbefinden | Erweiterter Wortschatz",
     "l": "b2-koerperbewusstsein-bewegung-wohlbefinden",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-304a068480",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ"
+    ]
   },
   {
     "w": "effektiv",
@@ -118,7 +169,10 @@
     "en": "effective",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Bewegung & körperliches Wohlbefinden | Erweiterter Wortschatz",
     "l": "b2-koerperbewusstsein-bewegung-wohlbefinden",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-513cb1bc91",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "die Koordination (hier Sg.)",
@@ -129,7 +183,11 @@
     "en": "coordination",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Bewegung & körperliches Wohlbefinden | Erweiterter Wortschatz",
     "l": "b2-koerperbewusstsein-bewegung-wohlbefinden",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-04ff48ae0f",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "sich (Akk.) vorbeugen",
@@ -140,7 +198,14 @@
     "en": "bend forward",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Bewegung & körperliches Wohlbefinden | Erweiterter Wortschatz",
     "l": "b2-koerperbewusstsein-bewegung-wohlbefinden",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-61ccbce6aa",
+    "pos": "verb",
+    "level": "B2",
+    "grammar": [
+      "reflexives Verb",
+      "trennbares Verb"
+    ]
   },
   {
     "w": "gelenkig",
@@ -151,7 +216,10 @@
     "en": "supple",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Bewegung & körperliches Wohlbefinden | Erweiterter Wortschatz",
     "l": "b2-koerperbewusstsein-bewegung-wohlbefinden",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f5df2c2a8c",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "sich vor + Dat. aufwärmen",
@@ -162,7 +230,18 @@
     "en": "warm up before",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Bewegung & körperliches Wohlbefinden | Erweiterter Wortschatz",
     "l": "b2-koerperbewusstsein-bewegung-wohlbefinden",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e51d85362d",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "vor",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: vor + Dativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "etwas (Dat.) vorbeugen",
@@ -173,7 +252,10 @@
     "en": "help prevent",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Bewegung & körperliches Wohlbefinden | Erweiterter Wortschatz",
     "l": "b2-koerperbewusstsein-bewegung-wohlbefinden",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-557bc97a09",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "sich bei + Dat. wohlfühlen",
@@ -184,7 +266,18 @@
     "en": "feel at ease during an activity",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Bewegung & körperliches Wohlbefinden | Erweiterter Wortschatz",
     "l": "b2-koerperbewusstsein-bewegung-wohlbefinden",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-736fab1834",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "bei",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: bei + Dativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "die Schultern kreisen lassen",
@@ -196,7 +289,11 @@
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Bewegung & körperliches Wohlbefinden | Kollokationen",
     "l": "b2-koerperbewusstsein-bewegung-wohlbefinden",
     "sourceType": "library",
-    "coll": "die Schultern kreisen|lassen"
+    "coll": "die Schultern kreisen|lassen",
+    "id": "wq-3d48aeacb8",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Ausdauer verbessern",
@@ -208,7 +305,11 @@
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Bewegung & körperliches Wohlbefinden | Kollokationen",
     "l": "b2-koerperbewusstsein-bewegung-wohlbefinden",
     "sourceType": "library",
-    "coll": "die Ausdauer|verbessern"
+    "coll": "die Ausdauer|verbessern",
+    "id": "wq-e3690ad7b0",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "außer Atem geraten",
@@ -220,7 +321,10 @@
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Bewegung & körperliches Wohlbefinden | Kollokationen",
     "l": "b2-koerperbewusstsein-bewegung-wohlbefinden",
     "sourceType": "library",
-    "coll": "außer Atem|geraten"
+    "coll": "außer Atem|geraten",
+    "id": "wq-f2ef849033",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "etwas auf die leichte Schulter nehmen",
@@ -231,7 +335,10 @@
     "en": "to take something lightly",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Bewegung & körperliches Wohlbefinden | Redemittel",
     "l": "b2-koerperbewusstsein-bewegung-wohlbefinden",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b3df9688dc",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "Hättest du Lust, … zu …?",
@@ -242,7 +349,10 @@
     "en": "Would you like to …?",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Bewegung & körperliches Wohlbefinden | Redemittel",
     "l": "b2-koerperbewusstsein-bewegung-wohlbefinden",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-15b2345bca",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Wäre es für dich in Ordnung, wenn …?",
@@ -253,7 +363,10 @@
     "en": "Would it be OK with you if …?",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Bewegung & körperliches Wohlbefinden | Redemittel",
     "l": "b2-koerperbewusstsein-bewegung-wohlbefinden",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d1311062d2",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "jdm. die Daumen drücken",
@@ -264,7 +377,10 @@
     "en": "keep one’s fingers crossed for someone",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Bewegung & körperliches Wohlbefinden | Redemittel",
     "l": "b2-koerperbewusstsein-bewegung-wohlbefinden",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-30b9425c1b",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "schwimmen gehen",
@@ -275,7 +391,10 @@
     "en": "go swimming",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Bewegung & körperliches Wohlbefinden | Grammatik im Kontext",
     "l": "b2-koerperbewusstsein-bewegung-wohlbefinden",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-0c4af3d420",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "tanzen lernen",
@@ -286,7 +405,10 @@
     "en": "learn to dance",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Bewegung & körperliches Wohlbefinden | Grammatik im Kontext",
     "l": "b2-koerperbewusstsein-bewegung-wohlbefinden",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-8eb476d356",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "stehen bleiben",
@@ -297,7 +419,10 @@
     "en": "come to a stop",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Bewegung & körperliches Wohlbefinden | Grammatik im Kontext",
     "l": "b2-koerperbewusstsein-bewegung-wohlbefinden",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-088cfe309d",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "jdn. laufen sehen",
@@ -308,7 +433,10 @@
     "en": "see someone run",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Bewegung & körperliches Wohlbefinden | Grammatik im Kontext",
     "l": "b2-koerperbewusstsein-bewegung-wohlbefinden",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ff9964b442",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "jdn. klatschen hören",
@@ -319,7 +447,10 @@
     "en": "hear someone clap",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Bewegung & körperliches Wohlbefinden | Grammatik im Kontext",
     "l": "b2-koerperbewusstsein-bewegung-wohlbefinden",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-8f956be70a",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "jdn. etwas tun lassen",
@@ -330,7 +461,10 @@
     "en": "let someone do something",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Bewegung & körperliches Wohlbefinden | Grammatik im Kontext",
     "l": "b2-koerperbewusstsein-bewegung-wohlbefinden",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9f9f44a128",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "werden + Partizip II + sein",
@@ -341,7 +475,10 @@
     "en": "past conjecture with sein",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Bewegung & körperliches Wohlbefinden | Grammatik im Kontext",
     "l": "b2-koerperbewusstsein-bewegung-wohlbefinden",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-038e8bff87",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "die Choreografie / Choreographie, Choreografien / Choreographien",
@@ -352,6 +489,10 @@
     "en": "choreography",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Bewegung & körperliches Wohlbefinden | Lesewortschatz",
     "l": "b2-koerperbewusstsein-bewegung-wohlbefinden",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1d6e886110",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   }
 ]

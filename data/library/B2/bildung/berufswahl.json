@@ -8,7 +8,11 @@
     "en": "career exploration",
     "tag": "B2 | Bildung & Berufsorientierung | Berufswahl & Einstieg ins Berufsleben | Grundwortschatz",
     "l": "b2-bildung-berufswahl",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d57e9787a0",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Berufsorientierungsmesse, Berufsorientierungsmessen",
@@ -19,7 +23,12 @@
     "en": "career fair",
     "tag": "B2 | Bildung & Berufsorientierung | Berufswahl & Einstieg ins Berufsleben | Grundwortschatz",
     "l": "b2-bildung-berufswahl",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1e2fde412a",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Berufsorientierungsmessen"
   },
   {
     "w": "der Ausbildungsplatz, Ausbildungsplätze",
@@ -30,7 +39,12 @@
     "en": "apprenticeship position",
     "tag": "B2 | Bildung & Berufsorientierung | Berufswahl & Einstieg ins Berufsleben | Grundwortschatz",
     "l": "b2-bildung-berufswahl",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3a28b64c1e",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Ausbildungsplätze"
   },
   {
     "w": "das Praktikum, Praktika",
@@ -41,7 +55,12 @@
     "en": "internship",
     "tag": "B2 | Bildung & Berufsorientierung | Berufswahl & Einstieg ins Berufsleben | Grundwortschatz",
     "l": "b2-bildung-berufswahl",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1960fa591e",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Praktika"
   },
   {
     "w": "vorgehen",
@@ -52,7 +71,13 @@
     "en": "to proceed",
     "tag": "B2 | Bildung & Berufsorientierung | Berufswahl & Einstieg ins Berufsleben | Erweiterter Wortschatz",
     "l": "b2-bildung-berufswahl",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ea7a17fe27",
+    "pos": "verb",
+    "level": "B2",
+    "grammar": [
+      "trennbares Verb"
+    ]
   },
   {
     "w": "sich an + Akk. wenden",
@@ -63,7 +88,18 @@
     "en": "to turn to",
     "tag": "B2 | Bildung & Berufsorientierung | Berufswahl & Einstieg ins Berufsleben | Erweiterter Wortschatz",
     "l": "b2-bildung-berufswahl",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6a40c47346",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "an",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: an + Akkusativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "einer Sache (Dat.) etwas (Akk.) beifügen",
@@ -74,7 +110,10 @@
     "en": "to enclose/attach",
     "tag": "B2 | Bildung & Berufsorientierung | Berufswahl & Einstieg ins Berufsleben | Erweiterter Wortschatz",
     "l": "b2-bildung-berufswahl",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1801e70486",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "die Vorliebe für + Akk., Vorlieben",
@@ -85,7 +124,19 @@
     "en": "preference/liking",
     "tag": "B2 | Bildung & Berufsorientierung | Berufswahl & Einstieg ins Berufsleben | Erweiterter Wortschatz",
     "l": "b2-bildung-berufswahl",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b5eec662f0",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Vorlieben",
+    "pattern": {
+      "preposition": "für",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: für + Akkusativ"
+    ]
   },
   {
     "w": "der Werkstudent, Werkstudenten / die Werkstudentin, Werkstudentinnen",
@@ -96,7 +147,12 @@
     "en": "working student",
     "tag": "B2 | Bildung & Berufsorientierung | Berufswahl & Einstieg ins Berufsleben | Erweiterter Wortschatz",
     "l": "b2-bildung-berufswahl",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1962f9fd47",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Werkstudenten"
   },
   {
     "w": "jdm. absagen",
@@ -107,7 +163,10 @@
     "en": "decline an offer",
     "tag": "B2 | Bildung & Berufsorientierung | Berufswahl & Einstieg ins Berufsleben | Erweiterter Wortschatz",
     "l": "b2-bildung-berufswahl",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ca4e36749c",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "jdm. zusagen (gefallen)",
@@ -118,7 +177,13 @@
     "en": "appeal to someone",
     "tag": "B2 | Bildung & Berufsorientierung | Berufswahl & Einstieg ins Berufsleben | Erweiterter Wortschatz",
     "l": "b2-bildung-berufswahl",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-24f17031cc",
+    "pos": "verb",
+    "level": "B2",
+    "grammar": [
+      "trennbares Verb"
+    ]
   },
   {
     "w": "jdm. zusagen (Angebot)",
@@ -129,7 +194,13 @@
     "en": "confirm acceptance",
     "tag": "B2 | Bildung & Berufsorientierung | Berufswahl & Einstieg ins Berufsleben | Erweiterter Wortschatz",
     "l": "b2-bildung-berufswahl",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2200228471",
+    "pos": "verb",
+    "level": "B2",
+    "grammar": [
+      "trennbares Verb"
+    ]
   },
   {
     "w": "für + Akk. geeignet sein",
@@ -141,7 +212,17 @@
     "tag": "B2 | Bildung & Berufsorientierung | Berufswahl & Einstieg ins Berufsleben | Kollokationen",
     "l": "b2-bildung-berufswahl",
     "sourceType": "library",
-    "coll": "für + Akk. geeignet|sein"
+    "coll": "für + Akk. geeignet|sein",
+    "id": "wq-e2e0e94caf",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "für",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: für + Akkusativ"
+    ]
   },
   {
     "w": "eine Stelle antreten",
@@ -153,7 +234,10 @@
     "tag": "B2 | Bildung & Berufsorientierung | Berufswahl & Einstieg ins Berufsleben | Kollokationen",
     "l": "b2-bildung-berufswahl",
     "sourceType": "library",
-    "coll": "eine Stelle|antreten"
+    "coll": "eine Stelle|antreten",
+    "id": "wq-8e9deffb83",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "Berufserfahrung sammeln",
@@ -165,7 +249,10 @@
     "tag": "B2 | Bildung & Berufsorientierung | Berufswahl & Einstieg ins Berufsleben | Kollokationen",
     "l": "b2-bildung-berufswahl",
     "sourceType": "library",
-    "coll": "Berufserfahrung|sammeln"
+    "coll": "Berufserfahrung|sammeln",
+    "id": "wq-3bca7cfbdb",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "für + Akk. infrage kommen",
@@ -177,7 +264,18 @@
     "tag": "B2 | Bildung & Berufsorientierung | Berufswahl & Einstieg ins Berufsleben | Nomen-Verb-Verbindungen",
     "l": "b2-bildung-berufswahl",
     "sourceType": "library",
-    "nvv": "für + Akk. infrage|kommen"
+    "nvv": "für + Akk. infrage|kommen",
+    "id": "wq-2ed2b310fb",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "für",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: für + Akkusativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Welche Voraussetzungen muss ich erfüllen?",
@@ -188,7 +286,10 @@
     "en": "What requirements must I meet?",
     "tag": "B2 | Bildung & Berufsorientierung | Berufswahl & Einstieg ins Berufsleben | Redemittel",
     "l": "b2-bildung-berufswahl",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-918a5fca18",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Darf ich nachfragen, ob …?",
@@ -199,7 +300,10 @@
     "en": "May I ask whether …?",
     "tag": "B2 | Bildung & Berufsorientierung | Berufswahl & Einstieg ins Berufsleben | Redemittel",
     "l": "b2-bildung-berufswahl",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c24d3ba9b9",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "erfreulicherweise",
@@ -210,7 +314,10 @@
     "en": "fortunately",
     "tag": "B2 | Bildung & Berufsorientierung | Berufswahl & Einstieg ins Berufsleben | Wortbildung",
     "l": "b2-bildung-berufswahl",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-58ce11fb03",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "probeweise",
@@ -221,7 +328,10 @@
     "en": "on a trial basis",
     "tag": "B2 | Bildung & Berufsorientierung | Berufswahl & Einstieg ins Berufsleben | Wortbildung",
     "l": "b2-bildung-berufswahl",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-53c75ed001",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "sobald + Nebensatz",
@@ -232,7 +342,13 @@
     "en": "as soon as",
     "tag": "B2 | Bildung & Berufsorientierung | Berufswahl & Einstieg ins Berufsleben | Grammatik im Kontext",
     "l": "b2-bildung-berufswahl",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-4b1588e711",
+    "pos": "other",
+    "level": "B2",
+    "grammar": [
+      "Nebensatz"
+    ]
   },
   {
     "w": "bis + Nebensatz",
@@ -243,6 +359,12 @@
     "en": "until",
     "tag": "B2 | Bildung & Berufsorientierung | Berufswahl & Einstieg ins Berufsleben | Grammatik im Kontext",
     "l": "b2-bildung-berufswahl",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9c0bf9920a",
+    "pos": "other",
+    "level": "B2",
+    "grammar": [
+      "Nebensatz"
+    ]
   }
 ]

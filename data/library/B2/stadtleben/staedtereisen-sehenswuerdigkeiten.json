@@ -8,7 +8,11 @@
     "en": "sense of direction",
     "tag": "B2 | Stadtleben & Mobilität | Städtereisen & Sehenswürdigkeiten | Grundwortschatz",
     "l": "b2-stadtleben-staedtereisen-sehenswuerdigkeiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-bee2ad2d0a",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "die Kuppel, Kuppeln",
@@ -19,7 +23,12 @@
     "en": "dome",
     "tag": "B2 | Stadtleben & Mobilität | Städtereisen & Sehenswürdigkeiten | Grundwortschatz",
     "l": "b2-stadtleben-staedtereisen-sehenswuerdigkeiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-32e7a6129d",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Kuppeln"
   },
   {
     "w": "der Rabatt, Rabatte",
@@ -30,7 +39,12 @@
     "en": "discount",
     "tag": "B2 | Stadtleben & Mobilität | Städtereisen & Sehenswürdigkeiten | Grundwortschatz",
     "l": "b2-stadtleben-staedtereisen-sehenswuerdigkeiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2b90af0aa4",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Rabatte"
   },
   {
     "w": "mittelalterlich",
@@ -41,7 +55,10 @@
     "en": "medieval",
     "tag": "B2 | Stadtleben & Mobilität | Städtereisen & Sehenswürdigkeiten | Grundwortschatz",
     "l": "b2-stadtleben-staedtereisen-sehenswuerdigkeiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c24934118c",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "eindrucksvoll",
@@ -52,7 +69,10 @@
     "en": "impressive",
     "tag": "B2 | Stadtleben & Mobilität | Städtereisen & Sehenswürdigkeiten | Grundwortschatz",
     "l": "b2-stadtleben-staedtereisen-sehenswuerdigkeiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b0631f3562",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "einzigartig",
@@ -63,7 +83,10 @@
     "en": "unique",
     "tag": "B2 | Stadtleben & Mobilität | Städtereisen & Sehenswürdigkeiten | Grundwortschatz",
     "l": "b2-stadtleben-staedtereisen-sehenswuerdigkeiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-43b37e135b",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "das Stadttor, Stadttore",
@@ -74,7 +97,12 @@
     "en": "city gate",
     "tag": "B2 | Stadtleben & Mobilität | Städtereisen & Sehenswürdigkeiten | Grundwortschatz",
     "l": "b2-stadtleben-staedtereisen-sehenswuerdigkeiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-303c3bcef2",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Stadttore"
   },
   {
     "w": "die Sehenswürdigkeit, Sehenswürdigkeiten",
@@ -85,7 +113,12 @@
     "en": "tourist attraction",
     "tag": "B2 | Stadtleben & Mobilität | Städtereisen & Sehenswürdigkeiten | Grundwortschatz",
     "l": "b2-stadtleben-staedtereisen-sehenswuerdigkeiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-15c1825f30",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Sehenswürdigkeiten"
   },
   {
     "w": "das Wahrzeichen, Wahrzeichen",
@@ -96,7 +129,12 @@
     "en": "landmark",
     "tag": "B2 | Stadtleben & Mobilität | Städtereisen & Sehenswürdigkeiten | Grundwortschatz",
     "l": "b2-stadtleben-staedtereisen-sehenswuerdigkeiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-cc190086d6",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Wahrzeichen"
   },
   {
     "w": "kulinarisch",
@@ -107,7 +145,10 @@
     "en": "culinary",
     "tag": "B2 | Stadtleben & Mobilität | Städtereisen & Sehenswürdigkeiten | Erweiterter Wortschatz",
     "l": "b2-stadtleben-staedtereisen-sehenswuerdigkeiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b267f46242",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "etwas aus + Dat. herausfiltern",
@@ -118,7 +159,17 @@
     "en": "select by filtering",
     "tag": "B2 | Stadtleben & Mobilität | Städtereisen & Sehenswürdigkeiten | Erweiterter Wortschatz",
     "l": "b2-stadtleben-staedtereisen-sehenswuerdigkeiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2f23cc00f2",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "aus",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: aus + Dativ"
+    ]
   },
   {
     "w": "erforderlich",
@@ -129,7 +180,10 @@
     "en": "required, necessary",
     "tag": "B2 | Stadtleben & Mobilität | Städtereisen & Sehenswürdigkeiten | Erweiterter Wortschatz",
     "l": "b2-stadtleben-staedtereisen-sehenswuerdigkeiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1259c8dc02",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "der Schwerpunkt, Schwerpunkte",
@@ -140,7 +194,12 @@
     "en": "focus, main emphasis",
     "tag": "B2 | Stadtleben & Mobilität | Städtereisen & Sehenswürdigkeiten | Erweiterter Wortschatz",
     "l": "b2-stadtleben-staedtereisen-sehenswuerdigkeiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1fb9d082b2",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Schwerpunkte"
   },
   {
     "w": "flanieren",
@@ -151,7 +210,10 @@
     "en": "to stroll",
     "tag": "B2 | Stadtleben & Mobilität | Städtereisen & Sehenswürdigkeiten | Erweiterter Wortschatz",
     "l": "b2-stadtleben-staedtereisen-sehenswuerdigkeiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3ef05394a8",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "lohnenswert",
@@ -162,7 +224,10 @@
     "en": "worthwhile",
     "tag": "B2 | Stadtleben & Mobilität | Städtereisen & Sehenswürdigkeiten | Erweiterter Wortschatz",
     "l": "b2-stadtleben-staedtereisen-sehenswuerdigkeiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-91ad846fb4",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "der Ausflügler, Ausflügler",
@@ -173,7 +238,12 @@
     "en": "day-tripper",
     "tag": "B2 | Stadtleben & Mobilität | Städtereisen & Sehenswürdigkeiten | Erweiterter Wortschatz",
     "l": "b2-stadtleben-staedtereisen-sehenswuerdigkeiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-001b6df819",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Ausflügler"
   },
   {
     "w": "es wimmelt von + Dat.",
@@ -184,7 +254,17 @@
     "en": "to teem with, be full of",
     "tag": "B2 | Stadtleben & Mobilität | Städtereisen & Sehenswürdigkeiten | Erweiterter Wortschatz",
     "l": "b2-stadtleben-staedtereisen-sehenswuerdigkeiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-fa389c3e43",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "von",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: von + Dativ"
+    ]
   },
   {
     "w": "sich bei + Dat. nach + Dat. erkundigen",
@@ -195,7 +275,18 @@
     "en": "ask someone about something",
     "tag": "B2 | Stadtleben & Mobilität | Städtereisen & Sehenswürdigkeiten | Erweiterter Wortschatz",
     "l": "b2-stadtleben-staedtereisen-sehenswuerdigkeiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-cdbcf7623a",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "bei",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: bei + Dativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "sich verlaufen",
@@ -206,7 +297,13 @@
     "en": "get lost on foot",
     "tag": "B2 | Stadtleben & Mobilität | Städtereisen & Sehenswürdigkeiten | Erweiterter Wortschatz",
     "l": "b2-stadtleben-staedtereisen-sehenswuerdigkeiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b2b8ca8783",
+    "pos": "verb",
+    "level": "B2",
+    "grammar": [
+      "reflexives Verb"
+    ]
   },
   {
     "w": "eine Stadtführung buchen",
@@ -218,7 +315,10 @@
     "tag": "B2 | Stadtleben & Mobilität | Städtereisen & Sehenswürdigkeiten | Kollokationen",
     "l": "b2-stadtleben-staedtereisen-sehenswuerdigkeiten",
     "sourceType": "library",
-    "coll": "eine Stadtführung|buchen"
+    "coll": "eine Stadtführung|buchen",
+    "id": "wq-af6d8caa5d",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "eine Stadt auf eigene Faust erkunden",
@@ -230,7 +330,10 @@
     "tag": "B2 | Stadtleben & Mobilität | Städtereisen & Sehenswürdigkeiten | Kollokationen",
     "l": "b2-stadtleben-staedtereisen-sehenswuerdigkeiten",
     "sourceType": "library",
-    "coll": "eine Stadt auf eigene Faust|erkunden"
+    "coll": "eine Stadt auf eigene Faust|erkunden",
+    "id": "wq-ac6cc8cc6d",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "Welche Stadt ist gemeint?",
@@ -241,7 +344,10 @@
     "en": "Which city is meant?",
     "tag": "B2 | Stadtleben & Mobilität | Städtereisen & Sehenswürdigkeiten | Redemittel",
     "l": "b2-stadtleben-staedtereisen-sehenswuerdigkeiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3d67536775",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "für + Akk. bekannt sein",
@@ -252,7 +358,17 @@
     "en": "be known for",
     "tag": "B2 | Stadtleben & Mobilität | Städtereisen & Sehenswürdigkeiten | Grammatik im Kontext",
     "l": "b2-stadtleben-staedtereisen-sehenswuerdigkeiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-869d9963e5",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "für",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: für + Akkusativ"
+    ]
   },
   {
     "w": "für + Akk. berühmt sein",
@@ -263,7 +379,17 @@
     "en": "to be famous for",
     "tag": "B2 | Stadtleben & Mobilität | Städtereisen & Sehenswürdigkeiten | Grammatik im Kontext",
     "l": "b2-stadtleben-staedtereisen-sehenswuerdigkeiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-748c3a8c02",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "für",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: für + Akkusativ"
+    ]
   },
   {
     "w": "über + Akk. überrascht sein",
@@ -274,7 +400,17 @@
     "en": "to be surprised about",
     "tag": "B2 | Stadtleben & Mobilität | Städtereisen & Sehenswürdigkeiten | Grammatik im Kontext",
     "l": "b2-stadtleben-staedtereisen-sehenswuerdigkeiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-82575d549a",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "über",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: über + Akkusativ"
+    ]
   },
   {
     "w": "reich an + Dat.",
@@ -285,7 +421,17 @@
     "en": "rich in",
     "tag": "B2 | Stadtleben & Mobilität | Städtereisen & Sehenswürdigkeiten | Grammatik im Kontext",
     "l": "b2-stadtleben-staedtereisen-sehenswuerdigkeiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-4907b8e7cb",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "an",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: an + Dativ"
+    ]
   },
   {
     "w": "einstig",
@@ -296,6 +442,9 @@
     "en": "former, erstwhile",
     "tag": "B2 | Stadtleben & Mobilität | Städtereisen & Sehenswürdigkeiten | Lesewortschatz",
     "l": "b2-stadtleben-staedtereisen-sehenswuerdigkeiten",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ad9fa5d46b",
+    "pos": "other",
+    "level": "B2"
   }
 ]

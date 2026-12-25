@@ -8,7 +8,12 @@
     "en": "means of transport",
     "tag": "B2 | Stadtleben & Mobilität | Verkehr & nachhaltige Mobilität | Grundwortschatz",
     "l": "b2-stadtleben-verkehr-mobilitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-cad70b6855",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Fortbewegungsmittel"
   },
   {
     "w": "das Nahverkehrssystem, Nahverkehrssysteme",
@@ -19,7 +24,12 @@
     "en": "local public transport system",
     "tag": "B2 | Stadtleben & Mobilität | Verkehr & nachhaltige Mobilität | Grundwortschatz",
     "l": "b2-stadtleben-verkehr-mobilitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5099474242",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Nahverkehrssysteme"
   },
   {
     "w": "der öffentliche Personennahverkehr (ÖPNV, Sg.)",
@@ -30,7 +40,11 @@
     "en": "local public transport",
     "tag": "B2 | Stadtleben & Mobilität | Verkehr & nachhaltige Mobilität | Grundwortschatz",
     "l": "b2-stadtleben-verkehr-mobilitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-fc49169167",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "der Anschluss, Anschlüsse (Weiterfahrt)",
@@ -41,7 +55,11 @@
     "en": "connecting service",
     "tag": "B2 | Stadtleben & Mobilität | Verkehr & nachhaltige Mobilität | Grundwortschatz",
     "l": "b2-stadtleben-verkehr-mobilitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-67e9cb4ab0",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "der Ersatzverkehr (Sg.)",
@@ -52,7 +70,11 @@
     "en": "replacement transport",
     "tag": "B2 | Stadtleben & Mobilität | Verkehr & nachhaltige Mobilität | Grundwortschatz",
     "l": "b2-stadtleben-verkehr-mobilitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6f70264222",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "die Umleitung, Umleitungen",
@@ -63,7 +85,12 @@
     "en": "diversion",
     "tag": "B2 | Stadtleben & Mobilität | Verkehr & nachhaltige Mobilität | Grundwortschatz",
     "l": "b2-stadtleben-verkehr-mobilitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-eb94a7551b",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Umleitungen"
   },
   {
     "w": "sich verfahren",
@@ -74,7 +101,13 @@
     "en": "get lost while driving or riding",
     "tag": "B2 | Stadtleben & Mobilität | Verkehr & nachhaltige Mobilität | Erweiterter Wortschatz",
     "l": "b2-stadtleben-verkehr-mobilitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2a22ade1e1",
+    "pos": "verb",
+    "level": "B2",
+    "grammar": [
+      "reflexives Verb"
+    ]
   },
   {
     "w": "in + Akk. umsteigen",
@@ -85,7 +118,17 @@
     "en": "transfer to",
     "tag": "B2 | Stadtleben & Mobilität | Verkehr & nachhaltige Mobilität | Erweiterter Wortschatz",
     "l": "b2-stadtleben-verkehr-mobilitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-84547dba0d",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "in",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: in + Akkusativ"
+    ]
   },
   {
     "w": "von + Dat. auf + Akk. umsteigen",
@@ -96,7 +139,17 @@
     "en": "switch from one mode of transport to another",
     "tag": "B2 | Stadtleben & Mobilität | Verkehr & nachhaltige Mobilität | Erweiterter Wortschatz",
     "l": "b2-stadtleben-verkehr-mobilitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2074831091",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "von",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: von + Dativ"
+    ]
   },
   {
     "w": "die Fahrgemeinschaft, Fahrgemeinschaften",
@@ -107,7 +160,12 @@
     "en": "carpool",
     "tag": "B2 | Stadtleben & Mobilität | Verkehr & nachhaltige Mobilität | Erweiterter Wortschatz",
     "l": "b2-stadtleben-verkehr-mobilitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e338e30e15",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Fahrgemeinschaften"
   },
   {
     "w": "zwischen + Dat. und + Dat. pendeln",
@@ -118,7 +176,10 @@
     "en": "commute between",
     "tag": "B2 | Stadtleben & Mobilität | Verkehr & nachhaltige Mobilität | Erweiterter Wortschatz",
     "l": "b2-stadtleben-verkehr-mobilitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-65be8e9f6e",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "den Anschluss verpassen",
@@ -130,7 +191,10 @@
     "tag": "B2 | Stadtleben & Mobilität | Verkehr & nachhaltige Mobilität | Kollokationen",
     "l": "b2-stadtleben-verkehr-mobilitaet",
     "sourceType": "library",
-    "coll": "den Anschluss|verpassen"
+    "coll": "den Anschluss|verpassen",
+    "id": "wq-186770d90e",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "einen Umweg machen",
@@ -142,7 +206,10 @@
     "tag": "B2 | Stadtleben & Mobilität | Verkehr & nachhaltige Mobilität | Kollokationen",
     "l": "b2-stadtleben-verkehr-mobilitaet",
     "sourceType": "library",
-    "coll": "einen Umweg|machen"
+    "coll": "einen Umweg|machen",
+    "id": "wq-ae6da4139d",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "im Zehn-Minuten-Takt fahren",
@@ -154,7 +221,10 @@
     "tag": "B2 | Stadtleben & Mobilität | Verkehr & nachhaltige Mobilität | Kollokationen",
     "l": "b2-stadtleben-verkehr-mobilitaet",
     "sourceType": "library",
-    "coll": "im Zehn-Minuten-Takt|fahren"
+    "coll": "im Zehn-Minuten-Takt|fahren",
+    "id": "wq-0a16f1d525",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "in Betrieb sein",
@@ -166,7 +236,13 @@
     "tag": "B2 | Stadtleben & Mobilität | Verkehr & nachhaltige Mobilität | Nomen-Verb-Verbindungen",
     "l": "b2-stadtleben-verkehr-mobilitaet",
     "sourceType": "library",
-    "nvv": "in Betrieb|sein"
+    "nvv": "in Betrieb|sein",
+    "id": "wq-9f052bc68f",
+    "pos": "other",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Könnten Sie mir sagen, wo …?",
@@ -177,7 +253,10 @@
     "en": "Could you tell me where …?",
     "tag": "B2 | Stadtleben & Mobilität | Verkehr & nachhaltige Mobilität | Redemittel",
     "l": "b2-stadtleben-verkehr-mobilitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-509d066bd8",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "einspurig",
@@ -188,7 +267,10 @@
     "en": "single-lane",
     "tag": "B2 | Stadtleben & Mobilität | Verkehr & nachhaltige Mobilität | Wortbildung",
     "l": "b2-stadtleben-verkehr-mobilitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1523829abe",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "mehrspurig",
@@ -199,7 +281,10 @@
     "en": "multi-lane",
     "tag": "B2 | Stadtleben & Mobilität | Verkehr & nachhaltige Mobilität | Wortbildung",
     "l": "b2-stadtleben-verkehr-mobilitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f07ec7622e",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "barrierefrei",
@@ -210,7 +295,10 @@
     "en": "accessible",
     "tag": "B2 | Stadtleben & Mobilität | Verkehr & nachhaltige Mobilität | Wortbildung",
     "l": "b2-stadtleben-verkehr-mobilitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-7d81b80e85",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "stufenlos",
@@ -221,7 +309,10 @@
     "en": "step-free",
     "tag": "B2 | Stadtleben & Mobilität | Verkehr & nachhaltige Mobilität | Wortbildung",
     "l": "b2-stadtleben-verkehr-mobilitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-550723f510",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "auf + Akk. angewiesen sein",
@@ -232,7 +323,17 @@
     "en": "depend on",
     "tag": "B2 | Stadtleben & Mobilität | Verkehr & nachhaltige Mobilität | Grammatik im Kontext",
     "l": "b2-stadtleben-verkehr-mobilitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e8a51bb708",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: auf + Akkusativ"
+    ]
   },
   {
     "w": "Wenn … wäre, würde ich …",
@@ -243,7 +344,10 @@
     "en": "if … were, I would …",
     "tag": "B2 | Stadtleben & Mobilität | Verkehr & nachhaltige Mobilität | Grammatik im Kontext",
     "l": "b2-stadtleben-verkehr-mobilitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-0fd43cec7e",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Wenn wir … hätten, wären wir …",
@@ -254,7 +358,10 @@
     "en": "if we had …, we would have …",
     "tag": "B2 | Stadtleben & Mobilität | Verkehr & nachhaltige Mobilität | Grammatik im Kontext",
     "l": "b2-stadtleben-verkehr-mobilitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b0ccbf0f8e",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "die Hauptverkehrsader, Hauptverkehrsadern",
@@ -265,6 +372,11 @@
     "en": "main traffic artery",
     "tag": "B2 | Stadtleben & Mobilität | Verkehr & nachhaltige Mobilität | Lesewortschatz",
     "l": "b2-stadtleben-verkehr-mobilitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-19bb4b7f46",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Hauptverkehrsadern"
   }
 ]

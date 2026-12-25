@@ -8,7 +8,11 @@
     "en": "business",
     "tag": "B2 | Stadtleben & Mobilität | Stadtteile & Wohnumfeld | Grundwortschatz",
     "l": "b2-stadtleben-stadtteile-wohnumfeld",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-fefa451c83",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "lokal",
@@ -19,7 +23,10 @@
     "en": "local",
     "tag": "B2 | Stadtleben & Mobilität | Stadtteile & Wohnumfeld | Grundwortschatz",
     "l": "b2-stadtleben-stadtteile-wohnumfeld",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-234b57b242",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "die Umgebung, Umgebungen",
@@ -30,7 +37,12 @@
     "en": "surroundings, area",
     "tag": "B2 | Stadtleben & Mobilität | Stadtteile & Wohnumfeld | Grundwortschatz",
     "l": "b2-stadtleben-stadtteile-wohnumfeld",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a557ebb969",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Umgebungen"
   },
   {
     "w": "die Fassade, Fassaden",
@@ -41,7 +53,12 @@
     "en": "facade",
     "tag": "B2 | Stadtleben & Mobilität | Stadtteile & Wohnumfeld | Grundwortschatz",
     "l": "b2-stadtleben-stadtteile-wohnumfeld",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-8995f34515",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Fassaden"
   },
   {
     "w": "der Stadtrand, Stadtränder",
@@ -52,7 +69,12 @@
     "en": "outskirts",
     "tag": "B2 | Stadtleben & Mobilität | Stadtteile & Wohnumfeld | Grundwortschatz",
     "l": "b2-stadtleben-stadtteile-wohnumfeld",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a46488ef37",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Stadtränder"
   },
   {
     "w": "die Tagesstätte, Tagesstätten",
@@ -63,7 +85,12 @@
     "en": "day centre",
     "tag": "B2 | Stadtleben & Mobilität | Stadtteile & Wohnumfeld | Grundwortschatz",
     "l": "b2-stadtleben-stadtteile-wohnumfeld",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a7df61c5c3",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Tagesstätten"
   },
   {
     "w": "die Einkaufspassage, Einkaufspassagen",
@@ -74,7 +101,12 @@
     "en": "shopping arcade",
     "tag": "B2 | Stadtleben & Mobilität | Stadtteile & Wohnumfeld | Grundwortschatz",
     "l": "b2-stadtleben-stadtteile-wohnumfeld",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-30a2d8e25b",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Einkaufspassagen"
   },
   {
     "w": "der Stadtteil, Stadtteile",
@@ -85,7 +117,12 @@
     "en": "part of a city",
     "tag": "B2 | Stadtleben & Mobilität | Stadtteile & Wohnumfeld | Grundwortschatz",
     "l": "b2-stadtleben-stadtteile-wohnumfeld",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b7413ceee9",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Stadtteile"
   },
   {
     "w": "das Viertel, Viertel (Stadt)",
@@ -96,7 +133,11 @@
     "en": "neighbourhood",
     "tag": "B2 | Stadtleben & Mobilität | Stadtteile & Wohnumfeld | Grundwortschatz",
     "l": "b2-stadtleben-stadtteile-wohnumfeld",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f5d91ee8af",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "der Bezirk, Bezirke",
@@ -107,7 +148,12 @@
     "en": "administrative district",
     "tag": "B2 | Stadtleben & Mobilität | Stadtteile & Wohnumfeld | Grundwortschatz",
     "l": "b2-stadtleben-stadtteile-wohnumfeld",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-db1475b0ba",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Bezirke"
   },
   {
     "w": "das Wohnumfeld (meist Sg.)",
@@ -118,7 +164,11 @@
     "en": "residential surroundings",
     "tag": "B2 | Stadtleben & Mobilität | Stadtteile & Wohnumfeld | Grundwortschatz",
     "l": "b2-stadtleben-stadtteile-wohnumfeld",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f1eaf0387c",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "die Anbindung an + Akk., Anbindungen",
@@ -129,7 +179,19 @@
     "en": "transport links to",
     "tag": "B2 | Stadtleben & Mobilität | Stadtteile & Wohnumfeld | Grundwortschatz",
     "l": "b2-stadtleben-stadtteile-wohnumfeld",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-891c53225c",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Anbindungen",
+    "pattern": {
+      "preposition": "an",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: an + Akkusativ"
+    ]
   },
   {
     "w": "vornehm",
@@ -140,7 +202,10 @@
     "en": "upscale",
     "tag": "B2 | Stadtleben & Mobilität | Stadtteile & Wohnumfeld | Erweiterter Wortschatz",
     "l": "b2-stadtleben-stadtteile-wohnumfeld",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e328692add",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "etwas (Akk.) mit + Dat. vereinen",
@@ -151,7 +216,17 @@
     "en": "combine with",
     "tag": "B2 | Stadtleben & Mobilität | Stadtteile & Wohnumfeld | Erweiterter Wortschatz",
     "l": "b2-stadtleben-stadtteile-wohnumfeld",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-50cf1ebeac",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ"
+    ]
   },
   {
     "w": "idyllisch",
@@ -162,7 +237,10 @@
     "en": "idyllic",
     "tag": "B2 | Stadtleben & Mobilität | Stadtteile & Wohnumfeld | Erweiterter Wortschatz",
     "l": "b2-stadtleben-stadtteile-wohnumfeld",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b477737c95",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "heruntergekommen",
@@ -173,7 +251,10 @@
     "en": "run-down, dilapidated",
     "tag": "B2 | Stadtleben & Mobilität | Stadtteile & Wohnumfeld | Erweiterter Wortschatz",
     "l": "b2-stadtleben-stadtteile-wohnumfeld",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d4685643a4",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "die Versorgung mit + Dat. (Sg.)",
@@ -184,7 +265,18 @@
     "en": "provision of",
     "tag": "B2 | Stadtleben & Mobilität | Stadtteile & Wohnumfeld | Wortfamilien",
     "l": "b2-stadtleben-stadtteile-wohnumfeld",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-8bc3db4d28",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: mit + Dativ"
+    ]
   },
   {
     "w": "jdn. mit + Dat. versorgen",
@@ -195,7 +287,17 @@
     "en": "to supply, provide for",
     "tag": "B2 | Stadtleben & Mobilität | Stadtteile & Wohnumfeld | Wortfamilien",
     "l": "b2-stadtleben-stadtteile-wohnumfeld",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d9d6c03eca",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ"
+    ]
   },
   {
     "w": "fußläufig erreichbar sein",
@@ -207,7 +309,10 @@
     "tag": "B2 | Stadtleben & Mobilität | Stadtteile & Wohnumfeld | Kollokationen",
     "l": "b2-stadtleben-stadtteile-wohnumfeld",
     "sourceType": "library",
-    "coll": "fußläufig erreichbar|sein"
+    "coll": "fußläufig erreichbar|sein",
+    "id": "wq-443815a93b",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "etwas austauschen",
@@ -219,7 +324,10 @@
     "tag": "B2 | Stadtleben & Mobilität | Stadtteile & Wohnumfeld | Kollokationen",
     "l": "b2-stadtleben-stadtteile-wohnumfeld",
     "sourceType": "library",
-    "coll": "etwas|austauschen"
+    "coll": "etwas|austauschen",
+    "id": "wq-4cb6bdebc1",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "familienfreundlich",
@@ -230,7 +338,10 @@
     "en": "family-friendly",
     "tag": "B2 | Stadtleben & Mobilität | Stadtteile & Wohnumfeld | Wortbildung",
     "l": "b2-stadtleben-stadtteile-wohnumfeld",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-59cd43a872",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "auf + Akk. stolz sein",
@@ -241,7 +352,17 @@
     "en": "be proud of",
     "tag": "B2 | Stadtleben & Mobilität | Stadtteile & Wohnumfeld | Grammatik im Kontext",
     "l": "b2-stadtleben-stadtteile-wohnumfeld",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f6c2a371fb",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: auf + Akkusativ"
+    ]
   },
   {
     "w": "mit + Dat. zufrieden sein",
@@ -252,7 +373,17 @@
     "en": "to be satisfied with",
     "tag": "B2 | Stadtleben & Mobilität | Stadtteile & Wohnumfeld | Grammatik im Kontext",
     "l": "b2-stadtleben-stadtteile-wohnumfeld",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9b5d10ad46",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: mit + Dativ"
+    ]
   },
   {
     "w": "charakteristisch für + Akk.",
@@ -263,7 +394,17 @@
     "en": "typical of",
     "tag": "B2 | Stadtleben & Mobilität | Stadtteile & Wohnumfeld | Grammatik im Kontext",
     "l": "b2-stadtleben-stadtteile-wohnumfeld",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1f27e4b55e",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "für",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: für + Akkusativ"
+    ]
   },
   {
     "w": "mit + Dat. bedeckt sein",
@@ -274,7 +415,17 @@
     "en": "to be covered with",
     "tag": "B2 | Stadtleben & Mobilität | Stadtteile & Wohnumfeld | Grammatik im Kontext",
     "l": "b2-stadtleben-stadtteile-wohnumfeld",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6062df8c08",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: mit + Dativ"
+    ]
   },
   {
     "w": "das Viertel wirkt, als ob … (Konjunktiv II)",
@@ -285,7 +436,11 @@
     "en": "the neighbourhood looks as if …",
     "tag": "B2 | Stadtleben & Mobilität | Stadtteile & Wohnumfeld | Grammatik im Kontext",
     "l": "b2-stadtleben-stadtteile-wohnumfeld",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-521a5a5a89",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "der Kiez, Kieze",
@@ -296,6 +451,11 @@
     "en": "local neighbourhood",
     "tag": "B2 | Stadtleben & Mobilität | Stadtteile & Wohnumfeld | Lesewortschatz",
     "l": "b2-stadtleben-stadtteile-wohnumfeld",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-4b0fd9ffc8",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Kieze"
   }
 ]

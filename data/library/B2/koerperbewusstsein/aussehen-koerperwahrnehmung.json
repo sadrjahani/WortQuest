@@ -8,7 +8,12 @@
     "en": "photo montage",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Aussehen & Körperwahrnehmung | Grundwortschatz",
     "l": "b2-koerperbewusstsein-aussehen-koerperwahrnehmung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-4d89481492",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Fotomontagen"
   },
   {
     "w": "attraktiv",
@@ -19,7 +24,10 @@
     "en": "attractive",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Aussehen & Körperwahrnehmung | Grundwortschatz",
     "l": "b2-koerperbewusstsein-aussehen-koerperwahrnehmung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-370b27bf1e",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "die Haltung, Haltungen (Körper)",
@@ -30,7 +38,11 @@
     "en": "posture",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Aussehen & Körperwahrnehmung | Grundwortschatz",
     "l": "b2-koerperbewusstsein-aussehen-koerperwahrnehmung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-59f3b1f8c6",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "das Körperbild, Körperbilder",
@@ -41,7 +53,12 @@
     "en": "body image",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Aussehen & Körperwahrnehmung | Grundwortschatz",
     "l": "b2-koerperbewusstsein-aussehen-koerperwahrnehmung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-fde8cddf87",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Körperbilder"
   },
   {
     "w": "die Ausstrahlung (hier Sg.)",
@@ -52,7 +69,11 @@
     "en": "personal presence",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Aussehen & Körperwahrnehmung | Grundwortschatz",
     "l": "b2-koerperbewusstsein-aussehen-koerperwahrnehmung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e80c5eaf36",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "auf jdn. … wirken",
@@ -63,7 +84,10 @@
     "en": "come across to someone",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Aussehen & Körperwahrnehmung | Erweiterter Wortschatz",
     "l": "b2-koerperbewusstsein-aussehen-koerperwahrnehmung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1f2a4d5fd8",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "jdn. irritieren",
@@ -74,7 +98,10 @@
     "en": "confuse",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Aussehen & Körperwahrnehmung | Erweiterter Wortschatz",
     "l": "b2-koerperbewusstsein-aussehen-koerperwahrnehmung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9188ac973b",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "über + Akk. staunen",
@@ -85,7 +112,17 @@
     "en": "to be amazed at",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Aussehen & Körperwahrnehmung | Erweiterter Wortschatz",
     "l": "b2-koerperbewusstsein-aussehen-koerperwahrnehmung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1c8057079c",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "über",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: über + Akkusativ"
+    ]
   },
   {
     "w": "die Körperbehaarung (Sg.)",
@@ -96,7 +133,11 @@
     "en": "body hair",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Aussehen & Körperwahrnehmung | Erweiterter Wortschatz",
     "l": "b2-koerperbewusstsein-aussehen-koerperwahrnehmung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6464582bdc",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "jdm. von + Dat. abraten",
@@ -107,7 +148,17 @@
     "en": "advise against",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Aussehen & Körperwahrnehmung | Erweiterter Wortschatz",
     "l": "b2-koerperbewusstsein-aussehen-koerperwahrnehmung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-22f3a0bd42",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "von",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: von + Dativ"
+    ]
   },
   {
     "w": "die Körperwahrnehmung (Sg.)",
@@ -118,7 +169,11 @@
     "en": "body awareness",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Aussehen & Körperwahrnehmung | Wortfamilien",
     "l": "b2-koerperbewusstsein-aussehen-koerperwahrnehmung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-952d73a2e9",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "etwas wahrnehmen",
@@ -129,7 +184,10 @@
     "en": "perceive",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Aussehen & Körperwahrnehmung | Wortfamilien",
     "l": "b2-koerperbewusstsein-aussehen-koerperwahrnehmung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-31edfa2e72",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "die Arme verschränken",
@@ -141,7 +199,11 @@
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Aussehen & Körperwahrnehmung | Kollokationen",
     "l": "b2-koerperbewusstsein-aussehen-koerperwahrnehmung",
     "sourceType": "library",
-    "coll": "die Arme|verschränken"
+    "coll": "die Arme|verschränken",
+    "id": "wq-d44d0e5e1e",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "auf + Akk. achten",
@@ -153,7 +215,17 @@
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Aussehen & Körperwahrnehmung | Kollokationen",
     "l": "b2-koerperbewusstsein-aussehen-koerperwahrnehmung",
     "sourceType": "library",
-    "coll": "auf + Akk.|achten"
+    "coll": "auf + Akk.|achten",
+    "id": "wq-5de67fc44f",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: auf + Akkusativ"
+    ]
   },
   {
     "w": "von Kopf bis Fuß",
@@ -164,7 +236,10 @@
     "en": "from head to toe",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Aussehen & Körperwahrnehmung | Redemittel",
     "l": "b2-koerperbewusstsein-aussehen-koerperwahrnehmung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-59f37af6ab",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "auf mich wirkt …, als ob …",
@@ -175,7 +250,10 @@
     "en": "it looks to me as if …",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Aussehen & Körperwahrnehmung | Redemittel",
     "l": "b2-koerperbewusstsein-aussehen-koerperwahrnehmung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e01c1419ac",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "werden + Partizip II + haben",
@@ -186,6 +264,9 @@
     "en": "past conjecture with haben",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Aussehen & Körperwahrnehmung | Grammatik im Kontext",
     "l": "b2-koerperbewusstsein-aussehen-koerperwahrnehmung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9852b446ab",
+    "pos": "other",
+    "level": "B2"
   }
 ]

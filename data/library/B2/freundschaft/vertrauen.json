@@ -8,7 +8,18 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Grundwortschatz",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "fest mit der Unterstützung einer Person rechnen"
+    "def": "fest mit der Unterstützung einer Person rechnen",
+    "id": "wq-bc57b1b0e8",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: auf + Akkusativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "der Eindruck, Eindrücke",
@@ -19,7 +30,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Grundwortschatz",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "persönliche Wahrnehmung einer Person oder Situation"
+    "def": "persönliche Wahrnehmung einer Person oder Situation",
+    "id": "wq-86598c3428",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Eindrücke"
   },
   {
     "w": "die Emotion, Emotionen",
@@ -30,7 +46,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Grundwortschatz",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "Gefühl wie Freude, Angst oder Wut"
+    "def": "Gefühl wie Freude, Angst oder Wut",
+    "id": "wq-ba9b01bf3b",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Emotionen"
   },
   {
     "w": "hilfsbereit",
@@ -41,7 +62,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Grundwortschatz",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "gern bereit, andere zu unterstützen"
+    "def": "gern bereit, andere zu unterstützen",
+    "id": "wq-3a30953dcf",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "das Vertrauen (Sg.) in + Akk.",
@@ -52,7 +76,18 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Grundwortschatz",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "Überzeugung, dass man sich auf jemanden verlassen kann"
+    "def": "Überzeugung, dass man sich auf jemanden verlassen kann",
+    "id": "wq-58eb6a9687",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "pattern": {
+      "preposition": "in",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: in + Akkusativ"
+    ]
   },
   {
     "w": "das Motiv, Motive (Beweggrund)",
@@ -63,7 +98,11 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Erweiterter Wortschatz",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "Grund, aus dem man etwas tut"
+    "def": "Grund, aus dem man etwas tut",
+    "id": "wq-89c8b9291d",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "jdm. etw. anvertrauen",
@@ -74,7 +113,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Erweiterter Wortschatz",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "jemandem etwas Persönliches im Vertrauen erzählen"
+    "def": "jemandem etwas Persönliches im Vertrauen erzählen",
+    "id": "wq-25097ed6c3",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "jdm. auffallen",
@@ -85,7 +127,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Erweiterter Wortschatz",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "von jemandem bemerkt werden"
+    "def": "von jemandem bemerkt werden",
+    "id": "wq-4a617ee7ad",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "oberflächlich",
@@ -96,7 +141,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Erweiterter Wortschatz",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "ohne tiefere persönliche Nähe"
+    "def": "ohne tiefere persönliche Nähe",
+    "id": "wq-11bc81ca5a",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "abenteuerlustig",
@@ -107,7 +155,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Erweiterter Wortschatz",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "neugierig auf ungewöhnliche Erlebnisse"
+    "def": "neugierig auf ungewöhnliche Erlebnisse",
+    "id": "wq-21f51639be",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "extrovertiert",
@@ -118,7 +169,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Erweiterter Wortschatz",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "im Umgang mit anderen nach außen orientiert"
+    "def": "im Umgang mit anderen nach außen orientiert",
+    "id": "wq-d0d32fca66",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "introvertiert",
@@ -129,7 +183,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Erweiterter Wortschatz",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "eher auf die eigene innere Welt konzentriert"
+    "def": "eher auf die eigene innere Welt konzentriert",
+    "id": "wq-5980d0b8d1",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "nachdenklich",
@@ -140,7 +197,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Erweiterter Wortschatz",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "intensiv mit eigenen Gedanken beschäftigt"
+    "def": "intensiv mit eigenen Gedanken beschäftigt",
+    "id": "wq-257f22e5c3",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "risikofreudig",
@@ -151,7 +211,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Erweiterter Wortschatz",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "bereit, sich auf unsichere Situationen einzulassen"
+    "def": "bereit, sich auf unsichere Situationen einzulassen",
+    "id": "wq-33c87e9e5e",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "mental",
@@ -162,7 +225,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Erweiterter Wortschatz",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "das Denken oder die innere Verfassung betreffend"
+    "def": "das Denken oder die innere Verfassung betreffend",
+    "id": "wq-0a24889168",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "die Handlung, Handlungen (Tat)",
@@ -173,7 +239,11 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Erweiterter Wortschatz",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "etwas, das jemand bewusst tut"
+    "def": "etwas, das jemand bewusst tut",
+    "id": "wq-8e44a4addf",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "jdm. etw. anvertrauen (Obhut)",
@@ -184,7 +254,13 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Erweiterter Wortschatz",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "jemandem die Verantwortung für etwas übergeben"
+    "def": "jemandem die Verantwortung für etwas übergeben",
+    "id": "wq-7ed85011c1",
+    "pos": "verb",
+    "level": "B2",
+    "grammar": [
+      "trennbares Verb"
+    ]
   },
   {
     "w": "einfühlsam",
@@ -195,7 +271,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Erweiterter Wortschatz",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "fähig, die Gefühle anderer gut zu verstehen"
+    "def": "fähig, die Gefühle anderer gut zu verstehen",
+    "id": "wq-07a59e81c3",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "verschwiegen",
@@ -206,7 +285,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Erweiterter Wortschatz",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "fähig, private Informationen für sich zu behalten"
+    "def": "fähig, private Informationen für sich zu behalten",
+    "id": "wq-ac104d8fb3",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "aufgeschlossen gegenüber + Dat.",
@@ -217,7 +299,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Erweiterter Wortschatz",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "bereit, sich auf neue Menschen oder Ideen einzulassen"
+    "def": "bereit, sich auf neue Menschen oder Ideen einzulassen",
+    "id": "wq-a4c24f8888",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "die Enttäuschung, Enttäuschungen",
@@ -228,7 +313,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Erweiterter Wortschatz",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "schmerzliches Gefühl nach einer unerfüllten Erwartung"
+    "def": "schmerzliches Gefühl nach einer unerfüllten Erwartung",
+    "id": "wq-5ef7e9cf99",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Enttäuschungen"
   },
   {
     "w": "das Einfühlungsvermögen (Sg.)",
@@ -239,7 +329,11 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Erweiterter Wortschatz",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "Fähigkeit, sich in andere hineinzuversetzen"
+    "def": "Fähigkeit, sich in andere hineinzuversetzen",
+    "id": "wq-2a98fc046d",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "jdm. beistehen",
@@ -250,7 +344,13 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Erweiterter Wortschatz",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "jemanden in einer belastenden Situation unterstützen"
+    "def": "jemanden in einer belastenden Situation unterstützen",
+    "id": "wq-730e9292a2",
+    "pos": "verb",
+    "level": "B2",
+    "grammar": [
+      "trennbares Verb"
+    ]
   },
   {
     "w": "sich in + Akk. hineinversetzen",
@@ -261,7 +361,18 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Erweiterter Wortschatz",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "versuchen, eine Situation aus fremder Sicht zu erleben"
+    "def": "versuchen, eine Situation aus fremder Sicht zu erleben",
+    "id": "wq-c5c1ffe892",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "in",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: in + Akkusativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "Vertrauen aufbauen",
@@ -273,7 +384,10 @@
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
     "def": "schrittweise eine sichere Beziehung entwickeln",
-    "coll": "Vertrauen|aufbauen"
+    "coll": "Vertrauen|aufbauen",
+    "id": "wq-2e7cfc289e",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "jemandes Vertrauen missbrauchen",
@@ -285,7 +399,10 @@
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
     "def": "das Vertrauen einer Person zu deren Nachteil ausnutzen",
-    "coll": "jemandes Vertrauen|missbrauchen"
+    "coll": "jemandes Vertrauen|missbrauchen",
+    "id": "wq-96cc1c3ea2",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "ein Geheimnis für sich behalten",
@@ -297,7 +414,13 @@
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
     "def": "etwas Vertrauliches niemandem erzählen",
-    "coll": "ein Geheimnis für sich|behalten"
+    "coll": "ein Geheimnis für sich|behalten",
+    "id": "wq-c0a896b513",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "reflexives Verb"
+    ]
   },
   {
     "w": "ein Versprechen halten",
@@ -309,7 +432,10 @@
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
     "def": "das tun, was man zugesagt hat",
-    "coll": "ein Versprechen|halten"
+    "coll": "ein Versprechen|halten",
+    "id": "wq-b437bb9cea",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "Rücksicht auf + Akk. nehmen",
@@ -321,7 +447,18 @@
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
     "def": "die Lage anderer beim eigenen Handeln beachten",
-    "nvv": "Rücksicht auf + Akk.|nehmen"
+    "nvv": "Rücksicht auf + Akk.|nehmen",
+    "id": "wq-a3c2daac47",
+    "pos": "expression",
+    "level": "B2",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: auf + Akkusativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "jdm. Unterstützung leisten",
@@ -333,7 +470,13 @@
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
     "def": "jemandem in einer schwierigen Lage helfen",
-    "nvv": "jdm. Unterstützung|leisten"
+    "nvv": "jdm. Unterstützung|leisten",
+    "id": "wq-5f28c47c82",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "An dir schätze ich besonders …",
@@ -344,7 +487,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Redemittel",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "einer Person sagen, was einem an ihr gefällt"
+    "def": "einer Person sagen, was einem an ihr gefällt",
+    "id": "wq-e4e759e9b1",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Du kannst jederzeit auf mich zählen.",
@@ -355,7 +501,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Redemittel",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "jemandem Hilfe zusichern"
+    "def": "jemandem Hilfe zusichern",
+    "id": "wq-d6b8118f26",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "die Dankbarkeit (Sg.)",
@@ -366,7 +515,11 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Wortbildung",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "Gefühl, dass man eine Hilfe besonders schätzt"
+    "def": "Gefühl, dass man eine Hilfe besonders schätzt",
+    "id": "wq-b4f9b428ab",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Ehrlichkeit (Sg.)",
@@ -377,7 +530,11 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Wortbildung",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "Bereitschaft, die Wahrheit zu sagen"
+    "def": "Bereitschaft, die Wahrheit zu sagen",
+    "id": "wq-261e543605",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Zuverlässigkeit (Sg.)",
@@ -388,7 +545,11 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Wortbildung",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "Eigenschaft, Absprachen einzuhalten"
+    "def": "Eigenschaft, Absprachen einzuhalten",
+    "id": "wq-a455e16f29",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "-heit / -keit (Nomensuffixe)",
@@ -399,7 +560,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Wortbildung",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "machen aus Eigenschaften feminine Nomen"
+    "def": "machen aus Eigenschaften feminine Nomen",
+    "id": "wq-51ec2055d4",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "rücksichtslos",
@@ -410,7 +574,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Wortfamilien",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "ohne auf die Bedürfnisse anderer zu achten"
+    "def": "ohne auf die Bedürfnisse anderer zu achten",
+    "id": "wq-93d3ac02d9",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "rücksichtsvoll",
@@ -421,7 +588,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Wortfamilien",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "die Bedürfnisse anderer beachtend"
+    "def": "die Bedürfnisse anderer beachtend",
+    "id": "wq-2dbbf6035c",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "jdm. vertrauen",
@@ -432,7 +602,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Wortfamilien",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "glauben, dass jemand ehrlich und zuverlässig ist"
+    "def": "glauben, dass jemand ehrlich und zuverlässig ist",
+    "id": "wq-6d6859684c",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "vertrauenswürdig",
@@ -443,7 +616,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Wortfamilien",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "so ehrlich und zuverlässig, dass man der Person vertrauen kann"
+    "def": "so ehrlich und zuverlässig, dass man der Person vertrauen kann",
+    "id": "wq-20c532724d",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "zuverlässig",
@@ -454,7 +630,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Wortfamilien",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "so, dass andere auf einen zählen können"
+    "def": "so, dass andere auf einen zählen können",
+    "id": "wq-3be5dcc42d",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "ehrlich",
@@ -465,7 +644,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Wortfamilien",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "bereit, offen die Wahrheit zu sagen"
+    "def": "bereit, offen die Wahrheit zu sagen",
+    "id": "wq-4295916bde",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "die Rücksicht (hier Sg.)",
@@ -476,7 +658,11 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Wortfamilien",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "Aufmerksamkeit für die Bedürfnisse anderer"
+    "def": "Aufmerksamkeit für die Bedürfnisse anderer",
+    "id": "wq-8db454fc9e",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "nicht nur …, sondern auch …",
@@ -487,6 +673,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Vertrauen & Persönlichkeit | Grammatik im Kontext",
     "l": "b2-freundschaft-vertrauen",
     "sourceType": "library",
-    "def": "einen zweiten Punkt besonders betonen"
+    "def": "einen zweiten Punkt besonders betonen",
+    "id": "wq-a39082c911",
+    "pos": "expression",
+    "level": "B2",
+    "grammar": [
+      "zweiteiliger Konnektor"
+    ]
   }
 ]

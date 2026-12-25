@@ -8,7 +8,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Freundschaft & Bekanntschaften | Grundwortschatz",
     "l": "b2-freundschaft-bekanntschaften",
     "sourceType": "library",
-    "def": "persönliche Vorliebe etwa für Musik oder Kleidung"
+    "def": "persönliche Vorliebe etwa für Musik oder Kleidung",
+    "id": "wq-d429b27bce",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Geschmäcker"
   },
   {
     "w": "die Neuigkeit, Neuigkeiten",
@@ -19,7 +24,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Freundschaft & Bekanntschaften | Grundwortschatz",
     "l": "b2-freundschaft-bekanntschaften",
     "sourceType": "library",
-    "def": "etwas, das jemand gerade erfahren hat"
+    "def": "etwas, das jemand gerade erfahren hat",
+    "id": "wq-c16d00329d",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Neuigkeiten"
   },
   {
     "w": "mit + Dat. befreundet sein",
@@ -30,7 +40,17 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Freundschaft & Bekanntschaften | Grundwortschatz",
     "l": "b2-freundschaft-bekanntschaften",
     "sourceType": "library",
-    "def": "eine Freundschaft mit jemandem haben"
+    "def": "eine Freundschaft mit jemandem haben",
+    "id": "wq-0b5c388d30",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: mit + Dativ"
+    ]
   },
   {
     "w": "die Freundschaft, Freundschaften",
@@ -41,7 +61,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Freundschaft & Bekanntschaften | Grundwortschatz",
     "l": "b2-freundschaft-bekanntschaften",
     "sourceType": "library",
-    "def": "persönliche Bindung, die auf gegenseitiger Zuneigung beruht"
+    "def": "persönliche Bindung, die auf gegenseitiger Zuneigung beruht",
+    "id": "wq-1a4a3b1a59",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Freundschaften"
   },
   {
     "w": "die Bekanntschaft, Bekanntschaften",
@@ -52,7 +77,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Freundschaft & Bekanntschaften | Grundwortschatz",
     "l": "b2-freundschaft-bekanntschaften",
     "sourceType": "library",
-    "def": "lockerere Verbindung zu jemandem, den man kennt"
+    "def": "lockerere Verbindung zu jemandem, den man kennt",
+    "id": "wq-20db486d83",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Bekanntschaften"
   },
   {
     "w": "der/die Bekannte, Pl. die Bekannten",
@@ -63,7 +93,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Freundschaft & Bekanntschaften | Grundwortschatz",
     "l": "b2-freundschaft-bekanntschaften",
     "sourceType": "library",
-    "def": "Person, die man kennt, ohne eng befreundet zu sein"
+    "def": "Person, die man kennt, ohne eng befreundet zu sein",
+    "id": "wq-52f83b4bfe",
+    "pos": "noun",
+    "level": "B2"
   },
   {
     "w": "der Freundeskreis, Freundeskreise",
@@ -74,7 +107,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Freundschaft & Bekanntschaften | Grundwortschatz",
     "l": "b2-freundschaft-bekanntschaften",
     "sourceType": "library",
-    "def": "Gruppe der Menschen, mit denen man befreundet ist"
+    "def": "Gruppe der Menschen, mit denen man befreundet ist",
+    "id": "wq-69703a2c37",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Freundeskreise"
   },
   {
     "w": "jdn. als + Akk. bezeichnen",
@@ -85,7 +123,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Freundschaft & Bekanntschaften | Erweiterter Wortschatz",
     "l": "b2-freundschaft-bekanntschaften",
     "sourceType": "library",
-    "def": "sagen, welche Rolle eine Person für einen hat"
+    "def": "sagen, welche Rolle eine Person für einen hat",
+    "id": "wq-88d0b9adad",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "lose",
@@ -96,7 +137,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Freundschaft & Bekanntschaften | Erweiterter Wortschatz",
     "l": "b2-freundschaft-bekanntschaften",
     "sourceType": "library",
-    "def": "ohne enge persönliche Bindung"
+    "def": "ohne enge persönliche Bindung",
+    "id": "wq-3d03c69014",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "der Konkurrent, Konkurrenten / die Konkurrentin, Konkurrentinnen",
@@ -107,7 +151,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Freundschaft & Bekanntschaften | Erweiterter Wortschatz",
     "l": "b2-freundschaft-bekanntschaften",
     "sourceType": "library",
-    "def": "Person, die dasselbe Ziel erreichen will wie man selbst"
+    "def": "Person, die dasselbe Ziel erreichen will wie man selbst",
+    "id": "wq-c5c07415d3",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Konkurrenten"
   },
   {
     "w": "außergewöhnlich",
@@ -118,7 +167,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Freundschaft & Bekanntschaften | Erweiterter Wortschatz",
     "l": "b2-freundschaft-bekanntschaften",
     "sourceType": "library",
-    "def": "deutlich anders als gewöhnlich"
+    "def": "deutlich anders als gewöhnlich",
+    "id": "wq-80d581c668",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "mit + Dat. zusammenkommen (Treffen)",
@@ -129,7 +181,17 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Freundschaft & Bekanntschaften | Erweiterter Wortschatz",
     "l": "b2-freundschaft-bekanntschaften",
     "sourceType": "library",
-    "def": "sich mit anderen an einem Ort treffen"
+    "def": "sich mit anderen an einem Ort treffen",
+    "id": "wq-25b33383f9",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ"
+    ]
   },
   {
     "w": "der Bekanntenkreis, Bekanntenkreise",
@@ -140,7 +202,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Freundschaft & Bekanntschaften | Erweiterter Wortschatz",
     "l": "b2-freundschaft-bekanntschaften",
     "sourceType": "library",
-    "def": "Gesamtheit der Menschen, die jemand persönlich kennt"
+    "def": "Gesamtheit der Menschen, die jemand persönlich kennt",
+    "id": "wq-46e452439c",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Bekanntenkreise"
   },
   {
     "w": "der Anschluss (sozial, Sg.)",
@@ -151,7 +218,11 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Freundschaft & Bekanntschaften | Erweiterter Wortschatz",
     "l": "b2-freundschaft-bekanntschaften",
     "sourceType": "library",
-    "def": "Zugehörigkeit zu einer Gruppe"
+    "def": "Zugehörigkeit zu einer Gruppe",
+    "id": "wq-e752b2d00e",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "sich mit + Dat. anfreunden",
@@ -162,7 +233,18 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Freundschaft & Bekanntschaften | Erweiterter Wortschatz",
     "l": "b2-freundschaft-bekanntschaften",
     "sourceType": "library",
-    "def": "nach und nach Freunde werden"
+    "def": "nach und nach Freunde werden",
+    "id": "wq-ee8b6df740",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "auf + Akk. zugehen",
@@ -173,7 +255,17 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Freundschaft & Bekanntschaften | Erweiterter Wortschatz",
     "l": "b2-freundschaft-bekanntschaften",
     "sourceType": "library",
-    "def": "von sich aus Kontakt zu jemandem suchen"
+    "def": "von sich aus Kontakt zu jemandem suchen",
+    "id": "wq-4f5fe2725d",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: auf + Akkusativ"
+    ]
   },
   {
     "w": "sich mit + Dat. gut verstehen",
@@ -184,7 +276,18 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Freundschaft & Bekanntschaften | Erweiterter Wortschatz",
     "l": "b2-freundschaft-bekanntschaften",
     "sourceType": "library",
-    "def": "gut miteinander auskommen"
+    "def": "gut miteinander auskommen",
+    "id": "wq-d8a18763cb",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "denselben Geschmack haben",
@@ -196,7 +299,10 @@
     "l": "b2-freundschaft-bekanntschaften",
     "sourceType": "library",
     "def": "ähnliche Dinge mögen",
-    "coll": "denselben Geschmack|haben"
+    "coll": "denselben Geschmack|haben",
+    "id": "wq-0e05a4776e",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "Neuigkeiten austauschen",
@@ -208,7 +314,10 @@
     "l": "b2-freundschaft-bekanntschaften",
     "sourceType": "library",
     "def": "einander erzählen, was sich zuletzt getan hat",
-    "coll": "Neuigkeiten|austauschen"
+    "coll": "Neuigkeiten|austauschen",
+    "id": "wq-611821db64",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "jdn. über sechs Ecken kennen",
@@ -220,7 +329,10 @@
     "l": "b2-freundschaft-bekanntschaften",
     "sourceType": "library",
     "def": "jemanden nur über eine längere Kette von Bekannten kennen",
-    "coll": "jdn. über sechs Ecken|kennen"
+    "coll": "jdn. über sechs Ecken|kennen",
+    "id": "wq-f91588f8bc",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "Kontakte pflegen",
@@ -232,7 +344,10 @@
     "l": "b2-freundschaft-bekanntschaften",
     "sourceType": "library",
     "def": "sich regelmäßig um bestehende Verbindungen kümmern",
-    "coll": "Kontakte|pflegen"
+    "coll": "Kontakte|pflegen",
+    "id": "wq-8e209c7d46",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "eine Freundschaft pflegen",
@@ -244,7 +359,10 @@
     "l": "b2-freundschaft-bekanntschaften",
     "sourceType": "library",
     "def": "Zeit und Aufmerksamkeit in eine Freundschaft investieren",
-    "coll": "eine Freundschaft|pflegen"
+    "coll": "eine Freundschaft|pflegen",
+    "id": "wq-cd921574ed",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "gemeinsame Interessen haben",
@@ -256,7 +374,10 @@
     "l": "b2-freundschaft-bekanntschaften",
     "sourceType": "library",
     "def": "sich für ähnliche Dinge begeistern",
-    "coll": "gemeinsame Interessen|haben"
+    "coll": "gemeinsame Interessen|haben",
+    "id": "wq-9ee7e0c16b",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "mit + Dat. in Kontakt bleiben",
@@ -268,7 +389,17 @@
     "l": "b2-freundschaft-bekanntschaften",
     "sourceType": "library",
     "def": "einander weiterhin schreiben oder treffen",
-    "coll": "mit + Dat. in Kontakt|bleiben"
+    "coll": "mit + Dat. in Kontakt|bleiben",
+    "id": "wq-1851e21dd9",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ"
+    ]
   },
   {
     "w": "den Kontakt zu + Dat. aufrechterhalten",
@@ -280,7 +411,17 @@
     "l": "b2-freundschaft-bekanntschaften",
     "sourceType": "library",
     "def": "verhindern, dass eine Verbindung verloren geht",
-    "coll": "den Kontakt zu + Dat.|aufrechterhalten"
+    "coll": "den Kontakt zu + Dat.|aufrechterhalten",
+    "id": "wq-f7c9ed885d",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "zu",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: zu + Dativ"
+    ]
   },
   {
     "w": "auf einer Wellenlänge sein",
@@ -292,7 +433,10 @@
     "l": "b2-freundschaft-bekanntschaften",
     "sourceType": "library",
     "def": "sehr ähnlich denken oder empfinden",
-    "coll": "auf einer Wellenlänge|sein"
+    "coll": "auf einer Wellenlänge|sein",
+    "id": "wq-99ee7ca14e",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "mit + Dat. Freundschaft schließen",
@@ -304,7 +448,18 @@
     "l": "b2-freundschaft-bekanntschaften",
     "sourceType": "library",
     "def": "eine freundschaftliche Beziehung beginnen",
-    "nvv": "mit + Dat. Freundschaft|schließen"
+    "nvv": "mit + Dat. Freundschaft|schließen",
+    "id": "wq-c45193781b",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Anschluss finden",
@@ -316,7 +471,13 @@
     "l": "b2-freundschaft-bekanntschaften",
     "sourceType": "library",
     "def": "in eine Gruppe aufgenommen werden",
-    "nvv": "Anschluss|finden"
+    "nvv": "Anschluss|finden",
+    "id": "wq-d8968236d0",
+    "pos": "expression",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "mit + Dat. Bekanntschaft schließen",
@@ -328,7 +489,18 @@
     "l": "b2-freundschaft-bekanntschaften",
     "sourceType": "library",
     "def": "jemanden neu kennenlernen",
-    "nvv": "mit + Dat. Bekanntschaft|schließen"
+    "nvv": "mit + Dat. Bekanntschaft|schließen",
+    "id": "wq-3b2903c82a",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "mit + Dat. ins Gespräch kommen",
@@ -340,7 +512,18 @@
     "l": "b2-freundschaft-bekanntschaften",
     "sourceType": "library",
     "def": "anfangen, mit jemandem zu reden",
-    "nvv": "mit + Dat. ins Gespräch|kommen"
+    "nvv": "mit + Dat. ins Gespräch|kommen",
+    "id": "wq-03f76d61a5",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Kontakt zu + Dat. aufnehmen",
@@ -352,7 +535,18 @@
     "l": "b2-freundschaft-bekanntschaften",
     "sourceType": "library",
     "def": "zum ersten Mal oder erneut jemanden ansprechen oder anschreiben",
-    "nvv": "Kontakt zu + Dat.|aufnehmen"
+    "nvv": "Kontakt zu + Dat.|aufnehmen",
+    "id": "wq-0f0470e7fb",
+    "pos": "expression",
+    "level": "B2",
+    "pattern": {
+      "preposition": "zu",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: zu + Dativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Uns verbindet vor allem …",
@@ -363,7 +557,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Freundschaft & Bekanntschaften | Redemittel",
     "l": "b2-freundschaft-bekanntschaften",
     "sourceType": "library",
-    "def": "eine wichtige Gemeinsamkeit nennen"
+    "def": "eine wichtige Gemeinsamkeit nennen",
+    "id": "wq-b7abab27db",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Das Besondere an unserer Freundschaft ist, dass …",
@@ -374,7 +571,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Freundschaft & Bekanntschaften | Redemittel",
     "l": "b2-freundschaft-bekanntschaften",
     "sourceType": "library",
-    "def": "eine Freundschaft bei einer Präsentation charakterisieren"
+    "def": "eine Freundschaft bei einer Präsentation charakterisieren",
+    "id": "wq-76bd55a4b7",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Wie wäre es mit + Dat.?",
@@ -385,7 +585,17 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Freundschaft & Bekanntschaften | Redemittel",
     "l": "b2-freundschaft-bekanntschaften",
     "sourceType": "library",
-    "def": "ein Treffen unverbindlich vorschlagen"
+    "def": "ein Treffen unverbindlich vorschlagen",
+    "id": "wq-c0ff49943e",
+    "pos": "expression",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: mit + Dativ"
+    ]
   },
   {
     "w": "-schaft (Nomensuffix)",
@@ -396,7 +606,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Freundschaft & Bekanntschaften | Wortbildung",
     "l": "b2-freundschaft-bekanntschaften",
     "sourceType": "library",
-    "def": "bildet hier aus einer Personenbezeichnung ein feminines Wort für eine Beziehung"
+    "def": "bildet hier aus einer Personenbezeichnung ein feminines Wort für eine Beziehung",
+    "id": "wq-144568b500",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "sowohl … als auch …",
@@ -407,6 +620,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Freundschaft & Bekanntschaften | Grammatik im Kontext",
     "l": "b2-freundschaft-bekanntschaften",
     "sourceType": "library",
-    "def": "zwei zutreffende Dinge verbinden"
+    "def": "zwei zutreffende Dinge verbinden",
+    "id": "wq-db8f4477fb",
+    "pos": "expression",
+    "level": "B2",
+    "grammar": [
+      "zweiteiliger Konnektor"
+    ]
   }
 ]

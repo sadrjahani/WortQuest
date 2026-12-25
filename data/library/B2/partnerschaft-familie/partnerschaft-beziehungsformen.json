@@ -8,7 +8,12 @@
     "en": "former partner",
     "tag": "B2 | Partnerschaft & Familie | Partnerschaft & Beziehungsformen | Grundwortschatz",
     "l": "b2-partnerschaft-familie-partnerschaft-beziehungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b0409925c1",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Expartner"
   },
   {
     "w": "die Exfrau, Exfrauen / der Exmann, Exmänner",
@@ -19,7 +24,12 @@
     "en": "ex-wife / ex-husband",
     "tag": "B2 | Partnerschaft & Familie | Partnerschaft & Beziehungsformen | Grundwortschatz",
     "l": "b2-partnerschaft-familie-partnerschaft-beziehungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5b1dc42f2b",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Exfrauen"
   },
   {
     "w": "der / die Alleinstehende, die Alleinstehenden",
@@ -30,7 +40,10 @@
     "en": "person without a steady partner",
     "tag": "B2 | Partnerschaft & Familie | Partnerschaft & Beziehungsformen | Grundwortschatz",
     "l": "b2-partnerschaft-familie-partnerschaft-beziehungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-79c624b301",
+    "pos": "noun",
+    "level": "B2"
   },
   {
     "w": "der Single, Singles",
@@ -41,7 +54,12 @@
     "en": "single person",
     "tag": "B2 | Partnerschaft & Familie | Partnerschaft & Beziehungsformen | Grundwortschatz",
     "l": "b2-partnerschaft-familie-partnerschaft-beziehungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-8fbded9e77",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Singles"
   },
   {
     "w": "das Fazit, Fazits",
@@ -52,7 +70,12 @@
     "en": "conclusion / summary",
     "tag": "B2 | Partnerschaft & Familie | Partnerschaft & Beziehungsformen | Grundwortschatz",
     "l": "b2-partnerschaft-familie-partnerschaft-beziehungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-750e97cb00",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Fazits"
   },
   {
     "w": "die Scheidung, Scheidungen",
@@ -63,7 +86,12 @@
     "en": "divorce",
     "tag": "B2 | Partnerschaft & Familie | Partnerschaft & Beziehungsformen | Grundwortschatz",
     "l": "b2-partnerschaft-familie-partnerschaft-beziehungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e3891b5292",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Scheidungen"
   },
   {
     "w": "die Ehe, Ehen",
@@ -74,7 +102,12 @@
     "en": "marriage",
     "tag": "B2 | Partnerschaft & Familie | Partnerschaft & Beziehungsformen | Grundwortschatz",
     "l": "b2-partnerschaft-familie-partnerschaft-beziehungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ab35e462ca",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Ehen"
   },
   {
     "w": "der Befürworter, Befürworter / die Befürworterin, Befürworterinnen",
@@ -85,7 +118,12 @@
     "en": "supporter / advocate",
     "tag": "B2 | Partnerschaft & Familie | Partnerschaft & Beziehungsformen | Erweiterter Wortschatz",
     "l": "b2-partnerschaft-familie-partnerschaft-beziehungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e3c212fa5e",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Befürworter"
   },
   {
     "w": "die Stellungnahme zu + Dat., Stellungnahmen",
@@ -96,7 +134,19 @@
     "en": "statement on",
     "tag": "B2 | Partnerschaft & Familie | Partnerschaft & Beziehungsformen | Erweiterter Wortschatz",
     "l": "b2-partnerschaft-familie-partnerschaft-beziehungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ef38ba33e4",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Stellungnahmen",
+    "pattern": {
+      "preposition": "zu",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: zu + Dativ"
+    ]
   },
   {
     "w": "etwas auf + Akk. befristen",
@@ -107,7 +157,17 @@
     "en": "to limit in time / to set a time limit",
     "tag": "B2 | Partnerschaft & Familie | Partnerschaft & Beziehungsformen | Erweiterter Wortschatz",
     "l": "b2-partnerschaft-familie-partnerschaft-beziehungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5ef0bba77e",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: auf + Akkusativ"
+    ]
   },
   {
     "w": "an + Dat. scheitern",
@@ -118,7 +178,17 @@
     "en": "to fail",
     "tag": "B2 | Partnerschaft & Familie | Partnerschaft & Beziehungsformen | Erweiterter Wortschatz",
     "l": "b2-partnerschaft-familie-partnerschaft-beziehungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-42acf4a9da",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "an",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: an + Dativ"
+    ]
   },
   {
     "w": "sich jdm. entfremden",
@@ -129,7 +199,13 @@
     "en": "become estranged from",
     "tag": "B2 | Partnerschaft & Familie | Partnerschaft & Beziehungsformen | Erweiterter Wortschatz",
     "l": "b2-partnerschaft-familie-partnerschaft-beziehungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-610000c5c9",
+    "pos": "verb",
+    "level": "B2",
+    "grammar": [
+      "reflexives Verb"
+    ]
   },
   {
     "w": "auf + Akk. aus sein",
@@ -140,7 +216,17 @@
     "en": "to be after / to aim at something",
     "tag": "B2 | Partnerschaft & Familie | Partnerschaft & Beziehungsformen | Erweiterter Wortschatz",
     "l": "b2-partnerschaft-familie-partnerschaft-beziehungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f8f5d81958",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: auf + Akkusativ"
+    ]
   },
   {
     "w": "mit + Dat. zusammenziehen",
@@ -151,7 +237,17 @@
     "en": "move in with",
     "tag": "B2 | Partnerschaft & Familie | Partnerschaft & Beziehungsformen | Erweiterter Wortschatz",
     "l": "b2-partnerschaft-familie-partnerschaft-beziehungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6cb5ea211f",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ"
+    ]
   },
   {
     "w": "die Trennung von + Dat., Trennungen",
@@ -162,7 +258,19 @@
     "en": "separation from",
     "tag": "B2 | Partnerschaft & Familie | Partnerschaft & Beziehungsformen | Wortfamilien",
     "l": "b2-partnerschaft-familie-partnerschaft-beziehungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9bcf413176",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Trennungen",
+    "pattern": {
+      "preposition": "von",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: von + Dativ"
+    ]
   },
   {
     "w": "sich scheiden lassen",
@@ -173,7 +281,13 @@
     "en": "get divorced",
     "tag": "B2 | Partnerschaft & Familie | Partnerschaft & Beziehungsformen | Wortfamilien",
     "l": "b2-partnerschaft-familie-partnerschaft-beziehungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c57b2fa03f",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "reflexives Verb"
+    ]
   },
   {
     "w": "eine feste Beziehung führen",
@@ -185,7 +299,10 @@
     "tag": "B2 | Partnerschaft & Familie | Partnerschaft & Beziehungsformen | Kollokationen",
     "l": "b2-partnerschaft-familie-partnerschaft-beziehungsformen",
     "sourceType": "library",
-    "coll": "eine feste Beziehung|führen"
+    "coll": "eine feste Beziehung|führen",
+    "id": "wq-597c07aae1",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "etwas auf sich zukommen lassen",
@@ -196,7 +313,13 @@
     "en": "wait and see what happens",
     "tag": "B2 | Partnerschaft & Familie | Partnerschaft & Beziehungsformen | Redemittel",
     "l": "b2-partnerschaft-familie-partnerschaft-beziehungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-aa948efce5",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "reflexives Verb"
+    ]
   },
   {
     "w": "Das spricht für + Akk.",
@@ -207,7 +330,17 @@
     "en": "that is an argument in favour of",
     "tag": "B2 | Partnerschaft & Familie | Partnerschaft & Beziehungsformen | Redemittel",
     "l": "b2-partnerschaft-familie-partnerschaft-beziehungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3014a76192",
+    "pos": "expression",
+    "level": "B2",
+    "pattern": {
+      "preposition": "für",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: für + Akkusativ"
+    ]
   },
   {
     "w": "Für mich ist entscheidend, dass …",
@@ -218,7 +351,10 @@
     "en": "What matters most to me is that …",
     "tag": "B2 | Partnerschaft & Familie | Partnerschaft & Beziehungsformen | Redemittel",
     "l": "b2-partnerschaft-familie-partnerschaft-beziehungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-493a58140a",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "der Bezug zu + Dat., Bezüge",
@@ -229,7 +365,19 @@
     "en": "connection with",
     "tag": "B2 | Partnerschaft & Familie | Partnerschaft & Beziehungsformen | Grammatik im Kontext",
     "l": "b2-partnerschaft-familie-partnerschaft-beziehungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-7275f15035",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Bezüge",
+    "pattern": {
+      "preposition": "zu",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: zu + Dativ"
+    ]
   },
   {
     "w": "mit + Dat. verheiratet sein",
@@ -240,7 +388,17 @@
     "en": "be married to",
     "tag": "B2 | Partnerschaft & Familie | Partnerschaft & Beziehungsformen | Grammatik im Kontext",
     "l": "b2-partnerschaft-familie-partnerschaft-beziehungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-090102efd4",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: mit + Dativ"
+    ]
   },
   {
     "w": "die Scheidungsrate, Scheidungsraten",
@@ -251,6 +409,11 @@
     "en": "divorce rate",
     "tag": "B2 | Partnerschaft & Familie | Partnerschaft & Beziehungsformen | Lesewortschatz",
     "l": "b2-partnerschaft-familie-partnerschaft-beziehungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-40293552ea",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Scheidungsraten"
   }
 ]

@@ -8,7 +8,12 @@
     "en": "component, ingredient",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittelproduktion & Herkunft | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-lebensmittelproduktion-herkunft",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-85d0e75162",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Bestandteile"
   },
   {
     "w": "die Gemüsesorte, Gemüsesorten",
@@ -19,7 +24,12 @@
     "en": "type of vegetable",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittelproduktion & Herkunft | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-lebensmittelproduktion-herkunft",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-42e6abb4c6",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Gemüsesorten"
   },
   {
     "w": "das Konzentrat, Konzentrate",
@@ -30,7 +40,12 @@
     "en": "concentrate",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittelproduktion & Herkunft | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-lebensmittelproduktion-herkunft",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b9412dbee8",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Konzentrate"
   },
   {
     "w": "das Nutztier, Nutztiere",
@@ -41,7 +56,12 @@
     "en": "farm animal",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittelproduktion & Herkunft | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-lebensmittelproduktion-herkunft",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-710f8bfcfa",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Nutztiere"
   },
   {
     "w": "die Herkunft (hier Sg.)",
@@ -52,7 +72,11 @@
     "en": "origin",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittelproduktion & Herkunft | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-lebensmittelproduktion-herkunft",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-112aaf3a7e",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "der Rohstoff, Rohstoffe",
@@ -63,7 +87,12 @@
     "en": "raw material",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittelproduktion & Herkunft | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-lebensmittelproduktion-herkunft",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5df78ba03f",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Rohstoffe"
   },
   {
     "w": "regional",
@@ -74,7 +103,10 @@
     "en": "regional",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittelproduktion & Herkunft | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-lebensmittelproduktion-herkunft",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-976f227be6",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "saisonal",
@@ -85,7 +117,10 @@
     "en": "seasonal",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittelproduktion & Herkunft | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-lebensmittelproduktion-herkunft",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-dfbe55c079",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "biologisch (Landwirtschaft)",
@@ -96,7 +131,10 @@
     "en": "organic",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittelproduktion & Herkunft | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-lebensmittelproduktion-herkunft",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-132294f013",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "die Massentierhaltung (meist Sg.)",
@@ -107,7 +145,11 @@
     "en": "factory farming",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittelproduktion & Herkunft | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-lebensmittelproduktion-herkunft",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e6de44f3f6",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "ertragreich",
@@ -118,7 +160,10 @@
     "en": "high-yielding, productive",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittelproduktion & Herkunft | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-lebensmittelproduktion-herkunft",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-91a4f0f5b3",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "etwas aus + Dat. herstellen",
@@ -129,7 +174,17 @@
     "en": "make something from",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittelproduktion & Herkunft | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-lebensmittelproduktion-herkunft",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c60d08a0e8",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "aus",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: aus + Dativ"
+    ]
   },
   {
     "w": "etwas zu + Dat. verarbeiten",
@@ -140,7 +195,17 @@
     "en": "process into",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittelproduktion & Herkunft | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-lebensmittelproduktion-herkunft",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e749e9f1d7",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "zu",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: zu + Dativ"
+    ]
   },
   {
     "w": "die Herkunftsangabe, Herkunftsangaben",
@@ -151,7 +216,12 @@
     "en": "indication of origin",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittelproduktion & Herkunft | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-lebensmittelproduktion-herkunft",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3a82e1b740",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Herkunftsangaben"
   },
   {
     "w": "etwas anbauen",
@@ -162,7 +232,10 @@
     "en": "to cultivate, to grow (crops)",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittelproduktion & Herkunft | Wortfamilien",
     "l": "b2-ernaehrung-lebensstil-lebensmittelproduktion-herkunft",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-4994e90069",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "etwas erzeugen",
@@ -173,7 +246,10 @@
     "en": "to produce, to generate",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittelproduktion & Herkunft | Wortfamilien",
     "l": "b2-ernaehrung-lebensstil-lebensmittelproduktion-herkunft",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6157cf0e34",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "der Anbau (Landwirtschaft, Sg.)",
@@ -184,7 +260,11 @@
     "en": "cultivation",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittelproduktion & Herkunft | Wortfamilien",
     "l": "b2-ernaehrung-lebensstil-lebensmittelproduktion-herkunft",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-54d24aba9b",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "der Erzeuger, Erzeuger / die Erzeugerin, Erzeugerinnen",
@@ -195,7 +275,12 @@
     "en": "agricultural producer",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittelproduktion & Herkunft | Wortfamilien",
     "l": "b2-ernaehrung-lebensstil-lebensmittelproduktion-herkunft",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-964530173c",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Erzeuger"
   },
   {
     "w": "die Verarbeitung (hier Sg.)",
@@ -206,7 +291,11 @@
     "en": "processing",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittelproduktion & Herkunft | Wortbildung",
     "l": "b2-ernaehrung-lebensstil-lebensmittelproduktion-herkunft",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-7533d27ac3",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "jdm. Schaden zufügen",
@@ -218,7 +307,10 @@
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittelproduktion & Herkunft | Kollokationen",
     "l": "b2-ernaehrung-lebensstil-lebensmittelproduktion-herkunft",
     "sourceType": "library",
-    "coll": "jdm. Schaden|zufügen"
+    "coll": "jdm. Schaden|zufügen",
+    "id": "wq-b6b71508b6",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "aus der Region stammen",
@@ -230,7 +322,10 @@
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittelproduktion & Herkunft | Kollokationen",
     "l": "b2-ernaehrung-lebensstil-lebensmittelproduktion-herkunft",
     "sourceType": "library",
-    "coll": "aus der Region|stammen"
+    "coll": "aus der Region|stammen",
+    "id": "wq-ca3edb5d79",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "das Ursprungsland, Ursprungsländer",
@@ -241,6 +336,11 @@
     "en": "country of origin",
     "tag": "B2 | Ernährung & Lebensstil | Lebensmittelproduktion & Herkunft | Lesewortschatz",
     "l": "b2-ernaehrung-lebensstil-lebensmittelproduktion-herkunft",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d8553522bd",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Ursprungsländer"
   }
 ]

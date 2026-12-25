@@ -8,7 +8,12 @@
     "en": "company",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Grundwortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-0a9ba355df",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Unternehmen"
   },
   {
     "w": "die Anforderung, Anforderungen (an + Akk.)",
@@ -19,7 +24,18 @@
     "en": "requirement",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Grundwortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3c9eb1c8dd",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "pattern": {
+      "preposition": "an",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: an + Akkusativ"
+    ]
   },
   {
     "w": "der Bereich, Bereiche",
@@ -30,7 +46,12 @@
     "en": "area",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Grundwortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-853b3248bf",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Bereiche"
   },
   {
     "w": "die Messe, Messen (Fachveranstaltung)",
@@ -41,7 +62,11 @@
     "en": "trade fair",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Grundwortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2ca1c50e53",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "kreativ",
@@ -52,7 +77,10 @@
     "en": "creative",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Grundwortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f53ddce004",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "die Arbeitskraft, Arbeitskräfte (Person)",
@@ -63,7 +91,11 @@
     "en": "worker",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Grundwortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-7a8a6fd3d8",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "der Assistent, Assistenten / die Assistentin, Assistentinnen",
@@ -74,7 +106,12 @@
     "en": "assistant",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Grundwortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-413cb29468",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Assistenten"
   },
   {
     "w": "der Projektleiter, Projektleiter / die Projektleiterin, Projektleiterinnen",
@@ -85,7 +122,12 @@
     "en": "project manager",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Grundwortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-0513e10a67",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Projektleiter"
   },
   {
     "w": "der/die Vorgesetzte, Pl. die Vorgesetzten",
@@ -96,7 +138,10 @@
     "en": "superior",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Grundwortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-20fbc57232",
+    "pos": "noun",
+    "level": "B2"
   },
   {
     "w": "der Geschäftspartner, Geschäftspartner / die Geschäftspartnerin, Geschäftspartnerinnen",
@@ -107,7 +152,12 @@
     "en": "business partner",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Grundwortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3c8535bfc2",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Geschäftspartner"
   },
   {
     "w": "teamfähig",
@@ -118,7 +168,10 @@
     "en": "good at working in a team",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Grundwortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c5809295d4",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "der Beruf, Berufe",
@@ -129,7 +182,12 @@
     "en": "occupation",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Grundwortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-226917ef49",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Berufe"
   },
   {
     "w": "die Tätigkeit, Tätigkeiten",
@@ -140,7 +198,12 @@
     "en": "activity",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Grundwortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-66cadbebca",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Tätigkeiten"
   },
   {
     "w": "die Abteilung, Abteilungen",
@@ -151,7 +214,12 @@
     "en": "department",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Grundwortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5488b27a1e",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Abteilungen"
   },
   {
     "w": "der Aufgabenbereich, Aufgabenbereiche",
@@ -162,7 +230,12 @@
     "en": "scope of duties",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Grundwortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-7e74b3ec3e",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Aufgabenbereiche"
   },
   {
     "w": "der/die Auszubildende, Pl. die Auszubildenden",
@@ -173,7 +246,10 @@
     "en": "apprentice",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Grundwortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5ab7535f0a",
+    "pos": "noun",
+    "level": "B2"
   },
   {
     "w": "die Fachkraft, Fachkräfte",
@@ -184,7 +260,12 @@
     "en": "skilled worker",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Grundwortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e15b4478be",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Fachkräfte"
   },
   {
     "w": "die Personalabteilung, Personalabteilungen",
@@ -195,7 +276,12 @@
     "en": "human resources department",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Grundwortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f030c6fdf1",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Personalabteilungen"
   },
   {
     "w": "der Vertrieb (hier Sg.)",
@@ -206,7 +292,11 @@
     "en": "sales department",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Grundwortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2f9e8b0a4d",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "die Buchhaltung, Buchhaltungen",
@@ -217,7 +307,12 @@
     "en": "accounts department",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Grundwortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-55b47dffe3",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Buchhaltungen"
   },
   {
     "w": "zu + Dat. forschen",
@@ -228,7 +323,17 @@
     "en": "conduct research on",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c2976e095c",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "zu",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: zu + Dativ"
+    ]
   },
   {
     "w": "das Konzept, Konzepte",
@@ -239,7 +344,12 @@
     "en": "concept",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2e3e5baba4",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Konzepte"
   },
   {
     "w": "der Umsatz, Umsätze",
@@ -250,7 +360,12 @@
     "en": "sales revenue",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-8f08138439",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Umsätze"
   },
   {
     "w": "die Werbeaktion, Werbeaktionen",
@@ -261,7 +376,12 @@
     "en": "promotion",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-38f3d08537",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Werbeaktionen"
   },
   {
     "w": "die Persönlichkeit, Persönlichkeiten",
@@ -272,7 +392,12 @@
     "en": "personality",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a386c0bad2",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Persönlichkeiten"
   },
   {
     "w": "die Steigerung, Steigerungen",
@@ -283,7 +408,12 @@
     "en": "increase",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-50135c07cb",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Steigerungen"
   },
   {
     "w": "in + Dat. erfahren sein",
@@ -294,7 +424,17 @@
     "en": "be experienced in",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b1f9427434",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "in",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: in + Dativ"
+    ]
   },
   {
     "w": "etw. verdreifachen",
@@ -305,7 +445,10 @@
     "en": "triple",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-7fe47a91c8",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "der Bereichsleiter, Bereichsleiter / die Bereichsleiterin, Bereichsleiterinnen",
@@ -316,7 +459,12 @@
     "en": "division manager",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-fa0e805a7b",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Bereichsleiter"
   },
   {
     "w": "der Zulieferer, Zulieferer",
@@ -327,7 +475,12 @@
     "en": "component supplier",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-8fee9ce08c",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Zulieferer"
   },
   {
     "w": "durchsetzungsstark",
@@ -338,7 +491,10 @@
     "en": "assertive",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-124d7bb902",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "ehrgeizig",
@@ -349,7 +505,10 @@
     "en": "ambitious",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-664875647f",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "unabhängig von + Dat.",
@@ -360,7 +519,17 @@
     "en": "independent of",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-da0d8d6e08",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "von",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: von + Dativ"
+    ]
   },
   {
     "w": "unkonventionell",
@@ -371,7 +540,10 @@
     "en": "unconventional",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c8d94c8160",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "sich mit + Dat. befassen",
@@ -382,7 +554,18 @@
     "en": "deal with",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5140431e7f",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "die Geschäftsführung, Geschäftsführungen",
@@ -393,7 +576,12 @@
     "en": "executive management",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3ded5a0e40",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Geschäftsführungen"
   },
   {
     "w": "die Zielgruppe, Zielgruppen",
@@ -404,7 +592,12 @@
     "en": "target audience",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-38ca7f7a4d",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Zielgruppen"
   },
   {
     "w": "die Kampagne, Kampagnen",
@@ -415,7 +608,12 @@
     "en": "campaign",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-20d3ff00e3",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Kampagnen"
   },
   {
     "w": "die Qualifikation, Qualifikationen",
@@ -426,7 +624,12 @@
     "en": "qualification",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-22039e2a9b",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Qualifikationen"
   },
   {
     "w": "die Berufserfahrung (meist Sg.)",
@@ -437,7 +640,11 @@
     "en": "work experience",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-82a3c97384",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "jdn. in + Akk. einarbeiten",
@@ -448,7 +655,17 @@
     "en": "train someone in",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-56fe0dea2c",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "in",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: in + Akkusativ"
+    ]
   },
   {
     "w": "sich bei + Dat. um + Akk. bewerben",
@@ -459,7 +676,18 @@
     "en": "apply to an employer for a position",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6729c881c4",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "bei",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: bei + Dativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "etw. einstellen (Betrieb)",
@@ -470,7 +698,13 @@
     "en": "discontinue",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Erweiterter Wortschatz",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b378a69d08",
+    "pos": "verb",
+    "level": "B2",
+    "grammar": [
+      "trennbares Verb"
+    ]
   },
   {
     "w": "für + Akk. zuständig sein",
@@ -482,7 +716,17 @@
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Kollokationen",
     "l": "b2-arbeitswelt-aufgabenbereiche",
     "sourceType": "library",
-    "coll": "für + Akk. zuständig|sein"
+    "coll": "für + Akk. zuständig|sein",
+    "id": "wq-5fc67e3cf1",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "für",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: für + Akkusativ"
+    ]
   },
   {
     "w": "eine Aufgabe übernehmen",
@@ -494,7 +738,10 @@
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Kollokationen",
     "l": "b2-arbeitswelt-aufgabenbereiche",
     "sourceType": "library",
-    "coll": "eine Aufgabe|übernehmen"
+    "coll": "eine Aufgabe|übernehmen",
+    "id": "wq-0bd66df5b3",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "Verantwortung für + Akk. übernehmen",
@@ -506,7 +753,18 @@
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Nomen-Verb-Verbindungen",
     "l": "b2-arbeitswelt-aufgabenbereiche",
     "sourceType": "library",
-    "nvv": "Verantwortung für + Akk.|übernehmen"
+    "nvv": "Verantwortung für + Akk.|übernehmen",
+    "id": "wq-7ba8834823",
+    "pos": "expression",
+    "level": "B2",
+    "pattern": {
+      "preposition": "für",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: für + Akkusativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "jdm. Bericht über + Akk. erstatten",
@@ -518,7 +776,18 @@
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Nomen-Verb-Verbindungen",
     "l": "b2-arbeitswelt-aufgabenbereiche",
     "sourceType": "library",
-    "nvv": "jdm. Bericht über + Akk.|erstatten"
+    "nvv": "jdm. Bericht über + Akk.|erstatten",
+    "id": "wq-fa86c9f1a8",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "über",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: über + Akkusativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Zu meinen Aufgaben gehört es, … zu …",
@@ -529,7 +798,10 @@
     "en": "One of my duties is to …",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Redemittel",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2e9a071fcb",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Erfahrung habe ich vor allem in …",
@@ -540,6 +812,9 @@
     "en": "My main experience is in …",
     "tag": "B2 | Beruf & Arbeitswelt | Berufe & Aufgabenbereiche | Redemittel",
     "l": "b2-arbeitswelt-aufgabenbereiche",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-679f8ac243",
+    "pos": "expression",
+    "level": "B2"
   }
 ]

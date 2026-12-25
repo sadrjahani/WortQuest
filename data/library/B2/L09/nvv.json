@@ -9,7 +9,13 @@
     "nvv": "einen Einwand|erheben",
     "l": "demo-b2-uni-nvv",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d99cb369c2",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "eine Stellungnahme abgeben",
@@ -21,7 +27,13 @@
     "nvv": "eine Stellungnahme|abgeben",
     "l": "demo-b2-uni-nvv",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e39445b026",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "einen Beitrag leisten",
@@ -33,7 +45,13 @@
     "nvv": "einen Beitrag|leisten",
     "l": "demo-b2-uni-nvv",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-7302bee860",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Kritik üben",
@@ -45,7 +63,13 @@
     "nvv": "Kritik|üben",
     "l": "demo-b2-uni-nvv",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2214dd69db",
+    "pos": "expression",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Bescheid geben",
@@ -57,7 +81,13 @@
     "nvv": "Bescheid|geben",
     "l": "demo-b2-uni-nvv",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9b88adbb33",
+    "pos": "expression",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "in Zweifel ziehen",
@@ -69,7 +99,13 @@
     "nvv": "in Zweifel|ziehen",
     "l": "demo-b2-uni-nvv",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6ea5f85fe3",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Einblick gewähren",
@@ -81,7 +117,13 @@
     "nvv": "Einblick|gewähren",
     "l": "demo-b2-uni-nvv",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-0cb58f3441",
+    "pos": "expression",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "einen Nachweis erbringen",
@@ -93,6 +135,12 @@
     "nvv": "einen Nachweis|erbringen",
     "l": "demo-b2-uni-nvv",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-8f7a5b59e9",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   }
 ]

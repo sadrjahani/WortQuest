@@ -8,7 +8,12 @@
     "en": "user account",
     "tag": "B2 | Service & Dienstleistungen | Informationsdienste & digitale Services | Grundwortschatz",
     "l": "b2-service-dienstleistungen-informationsdienste-digitale-services",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d1a1da1a5b",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Benutzerkonten"
   },
   {
     "w": "das Internetportal, Internetportale",
@@ -19,7 +24,12 @@
     "en": "web portal",
     "tag": "B2 | Service & Dienstleistungen | Informationsdienste & digitale Services | Grundwortschatz",
     "l": "b2-service-dienstleistungen-informationsdienste-digitale-services",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-fb343d1bb9",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Internetportale"
   },
   {
     "w": "die Anmeldegebühr, -en",
@@ -30,7 +40,11 @@
     "en": "registration fee",
     "tag": "B2 | Service & Dienstleistungen | Informationsdienste & digitale Services | Grundwortschatz",
     "l": "b2-service-dienstleistungen-informationsdienste-digitale-services",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d4502f436f",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Auskunft, Auskünfte",
@@ -41,7 +55,12 @@
     "en": "information",
     "tag": "B2 | Service & Dienstleistungen | Informationsdienste & digitale Services | Grundwortschatz",
     "l": "b2-service-dienstleistungen-informationsdienste-digitale-services",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3c89f2bb56",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Auskünfte"
   },
   {
     "w": "die Eingabe, -n",
@@ -52,7 +71,11 @@
     "en": "data entry",
     "tag": "B2 | Service & Dienstleistungen | Informationsdienste & digitale Services | Grundwortschatz",
     "l": "b2-service-dienstleistungen-informationsdienste-digitale-services",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-7390b6fc3e",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Leihfrist, Leihfristen",
@@ -63,7 +86,12 @@
     "en": "loan period",
     "tag": "B2 | Service & Dienstleistungen | Informationsdienste & digitale Services | Grundwortschatz",
     "l": "b2-service-dienstleistungen-informationsdienste-digitale-services",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f5f5d2b94a",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Leihfristen"
   },
   {
     "w": "die Vormerkung, Vormerkungen",
@@ -74,7 +102,12 @@
     "en": "reservation",
     "tag": "B2 | Service & Dienstleistungen | Informationsdienste & digitale Services | Grundwortschatz",
     "l": "b2-service-dienstleistungen-informationsdienste-digitale-services",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3db6b51aba",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Vormerkungen"
   },
   {
     "w": "persönlich",
@@ -85,7 +118,10 @@
     "en": "in person",
     "tag": "B2 | Service & Dienstleistungen | Informationsdienste & digitale Services | Grundwortschatz",
     "l": "b2-service-dienstleistungen-informationsdienste-digitale-services",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-197c53e81f",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "der Bearbeitungsstand, Bearbeitungsstände",
@@ -96,7 +132,12 @@
     "en": "processing status",
     "tag": "B2 | Service & Dienstleistungen | Informationsdienste & digitale Services | Erweiterter Wortschatz",
     "l": "b2-service-dienstleistungen-informationsdienste-digitale-services",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-744eb165bb",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Bearbeitungsstände"
   },
   {
     "w": "der Betreiber, -",
@@ -107,7 +148,11 @@
     "en": "operator",
     "tag": "B2 | Service & Dienstleistungen | Informationsdienste & digitale Services | Erweiterter Wortschatz",
     "l": "b2-service-dienstleistungen-informationsdienste-digitale-services",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-79fde2d624",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "die Benutzungsordnung, Benutzungsordnungen",
@@ -118,7 +163,12 @@
     "en": "rules of use",
     "tag": "B2 | Service & Dienstleistungen | Informationsdienste & digitale Services | Erweiterter Wortschatz",
     "l": "b2-service-dienstleistungen-informationsdienste-digitale-services",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6d694cd375",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Benutzungsordnungen"
   },
   {
     "w": "die Störung, Störungen",
@@ -129,7 +179,12 @@
     "en": "service disruption",
     "tag": "B2 | Service & Dienstleistungen | Informationsdienste & digitale Services | Erweiterter Wortschatz",
     "l": "b2-service-dienstleistungen-informationsdienste-digitale-services",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b86f007be5",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Störungen"
   },
   {
     "w": "die Leihfrist online verlängern",
@@ -141,7 +196,11 @@
     "tag": "B2 | Service & Dienstleistungen | Informationsdienste & digitale Services | Kollokationen",
     "l": "b2-service-dienstleistungen-informationsdienste-digitale-services",
     "sourceType": "library",
-    "coll": "die Leihfrist online|verlängern"
+    "coll": "die Leihfrist online|verlängern",
+    "id": "wq-019cd28ba3",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "ein Buch zurückgeben",
@@ -153,7 +212,10 @@
     "tag": "B2 | Service & Dienstleistungen | Informationsdienste & digitale Services | Kollokationen",
     "l": "b2-service-dienstleistungen-informationsdienste-digitale-services",
     "sourceType": "library",
-    "coll": "ein Buch|zurückgeben"
+    "coll": "ein Buch|zurückgeben",
+    "id": "wq-2d07c2b546",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "ein Passwort zurücksetzen",
@@ -165,7 +227,10 @@
     "tag": "B2 | Service & Dienstleistungen | Informationsdienste & digitale Services | Kollokationen",
     "l": "b2-service-dienstleistungen-informationsdienste-digitale-services",
     "sourceType": "library",
-    "coll": "ein Passwort|zurücksetzen"
+    "coll": "ein Passwort|zurücksetzen",
+    "id": "wq-36289bcc18",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "sich mit + Dat. ausweisen",
@@ -177,7 +242,18 @@
     "tag": "B2 | Service & Dienstleistungen | Informationsdienste & digitale Services | Kollokationen",
     "l": "b2-service-dienstleistungen-informationsdienste-digitale-services",
     "sourceType": "library",
-    "coll": "sich mit + Dat.|ausweisen"
+    "coll": "sich mit + Dat.|ausweisen",
+    "id": "wq-2b3f39e5c5",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "jdm. Auskunft über + Akk. erteilen",
@@ -189,7 +265,18 @@
     "tag": "B2 | Service & Dienstleistungen | Informationsdienste & digitale Services | Nomen-Verb-Verbindungen",
     "l": "b2-service-dienstleistungen-informationsdienste-digitale-services",
     "sourceType": "library",
-    "nvv": "jdm. Auskunft über + Akk.|erteilen"
+    "nvv": "jdm. Auskunft über + Akk.|erteilen",
+    "id": "wq-5cbfe3b9b7",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "über",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: über + Akkusativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Im Mittelpunkt des Berichts steht …",
@@ -200,7 +287,10 @@
     "en": "the report focuses on …",
     "tag": "B2 | Service & Dienstleistungen | Informationsdienste & digitale Services | Redemittel",
     "l": "b2-service-dienstleistungen-informationsdienste-digitale-services",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-4aa00c803a",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "erreichbar",
@@ -211,7 +301,10 @@
     "en": "contactable",
     "tag": "B2 | Service & Dienstleistungen | Informationsdienste & digitale Services | Wortbildung",
     "l": "b2-service-dienstleistungen-informationsdienste-digitale-services",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e355c02d81",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "der/die Erziehungsberechtigte, die Erziehungsberechtigten",
@@ -222,7 +315,10 @@
     "en": "legal guardian",
     "tag": "B2 | Service & Dienstleistungen | Informationsdienste & digitale Services | Lesewortschatz",
     "l": "b2-service-dienstleistungen-informationsdienste-digitale-services",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e429b106b9",
+    "pos": "noun",
+    "level": "B2"
   },
   {
     "w": "sein + zu + Infinitiv (Möglichkeit)",
@@ -233,6 +329,12 @@
     "en": "can be done",
     "tag": "B2 | Service & Dienstleistungen | Informationsdienste & digitale Services | Grammatik im Kontext",
     "l": "b2-service-dienstleistungen-informationsdienste-digitale-services",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6f7435fb5c",
+    "pos": "other",
+    "level": "B2",
+    "grammar": [
+      "Infinitivkonstruktion"
+    ]
   }
 ]

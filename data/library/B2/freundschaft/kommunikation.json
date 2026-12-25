@@ -8,7 +8,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Grundwortschatz",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "Situation, in der jemand etwas anders versteht als gemeint"
+    "def": "Situation, in der jemand etwas anders versteht als gemeint",
+    "id": "wq-bd41db9107",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Missverständnisse"
   },
   {
     "w": "das Feedback, Feedbacks",
@@ -19,7 +24,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Grundwortschatz",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "Reaktion auf das Verhalten oder die Leistung einer Person"
+    "def": "Reaktion auf das Verhalten oder die Leistung einer Person",
+    "id": "wq-c27a839a5e",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Feedbacks"
   },
   {
     "w": "der Konflikt, Konflikte",
@@ -30,7 +40,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Grundwortschatz",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "Spannung durch unterschiedliche Wünsche oder Ziele"
+    "def": "Spannung durch unterschiedliche Wünsche oder Ziele",
+    "id": "wq-e9ccf526a9",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Konflikte"
   },
   {
     "w": "der Streit (meist Sg., Pl. Streite)",
@@ -41,7 +56,11 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Grundwortschatz",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "heftige Auseinandersetzung mit Worten"
+    "def": "heftige Auseinandersetzung mit Worten",
+    "id": "wq-7bc3f97a71",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "der Vorwurf, Vorwürfe",
@@ -52,7 +71,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Grundwortschatz",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "Äußerung, die jemandem die Schuld an etwas gibt"
+    "def": "Äußerung, die jemandem die Schuld an etwas gibt",
+    "id": "wq-85111fe2cc",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Vorwürfe"
   },
   {
     "w": "der Kompromiss, Kompromisse",
@@ -63,7 +87,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Grundwortschatz",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "Lösung, bei der beide Seiten etwas nachgeben"
+    "def": "Lösung, bei der beide Seiten etwas nachgeben",
+    "id": "wq-9fe442a0b1",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Kompromisse"
   },
   {
     "w": "die Alternative, Alternativen (zu + Dat.)",
@@ -74,7 +103,18 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Erweiterter Wortschatz",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "andere Möglichkeit anstelle eines Vorschlags"
+    "def": "andere Möglichkeit anstelle eines Vorschlags",
+    "id": "wq-e88a7d5731",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "pattern": {
+      "preposition": "zu",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: zu + Dativ"
+    ]
   },
   {
     "w": "die Einschränkung, Einschränkungen",
@@ -85,7 +125,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Erweiterter Wortschatz",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "Punkt, der die Gültigkeit einer Aussage begrenzt"
+    "def": "Punkt, der die Gültigkeit einer Aussage begrenzt",
+    "id": "wq-086e7b8578",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Einschränkungen"
   },
   {
     "w": "der Gegensatz, Gegensätze",
@@ -96,7 +141,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Erweiterter Wortschatz",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "deutlicher Unterschied zwischen zwei Seiten"
+    "def": "deutlicher Unterschied zwischen zwei Seiten",
+    "id": "wq-b2605a13fe",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Gegensätze"
   },
   {
     "w": "jdm. etwas ausmachen",
@@ -107,7 +157,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Erweiterter Wortschatz",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "jemanden stören oder belasten"
+    "def": "jemanden stören oder belasten",
+    "id": "wq-7a9b6307be",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "unter + Dat. etw. verstehen",
@@ -118,7 +171,17 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Erweiterter Wortschatz",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "einem Begriff eine bestimmte Bedeutung geben"
+    "def": "einem Begriff eine bestimmte Bedeutung geben",
+    "id": "wq-991a66b831",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "unter",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: unter + Dativ"
+    ]
   },
   {
     "w": "die Gesprächsrunde, Gesprächsrunden",
@@ -129,7 +192,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Erweiterter Wortschatz",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "Gruppe, die gemeinsam ein Thema bespricht"
+    "def": "Gruppe, die gemeinsam ein Thema bespricht",
+    "id": "wq-05a788eb41",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Gesprächsrunden"
   },
   {
     "w": "die Verwirrung (hier Sg.)",
@@ -140,7 +208,11 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Erweiterter Wortschatz",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "Zustand, in dem etwas unklar geworden ist"
+    "def": "Zustand, in dem etwas unklar geworden ist",
+    "id": "wq-26dc08a335",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "etw. feststellen",
@@ -151,7 +223,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Erweiterter Wortschatz",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "durch Beobachten oder Prüfen erkennen"
+    "def": "durch Beobachten oder Prüfen erkennen",
+    "id": "wq-d06a29e5ec",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "jdn. / etw. erwähnen",
@@ -162,7 +237,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Erweiterter Wortschatz",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "im Gespräch kurz auf jemanden oder etwas kommen"
+    "def": "im Gespräch kurz auf jemanden oder etwas kommen",
+    "id": "wq-b8e3e1be5c",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "für + Akk. sorgen (bewirken)",
@@ -173,7 +251,17 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Erweiterter Wortschatz",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "bewirken, dass etwas eintritt"
+    "def": "bewirken, dass etwas eintritt",
+    "id": "wq-ef3b5e21c3",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "für",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: für + Akkusativ"
+    ]
   },
   {
     "w": "die Meinungsverschiedenheit, Meinungsverschiedenheiten",
@@ -184,7 +272,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Erweiterter Wortschatz",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "Unterschied zwischen den Ansichten zweier Menschen"
+    "def": "Unterschied zwischen den Ansichten zweier Menschen",
+    "id": "wq-71e9dccdc7",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Meinungsverschiedenheiten"
   },
   {
     "w": "die Aussprache, Aussprachen (Gespräch)",
@@ -195,7 +288,11 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Erweiterter Wortschatz",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "offenes Gespräch über einen Konflikt"
+    "def": "offenes Gespräch über einen Konflikt",
+    "id": "wq-4f2e376c35",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "sich mit + Dat. über + Akk. streiten",
@@ -206,7 +303,18 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Erweiterter Wortschatz",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "mit jemandem heftig über ein Thema diskutieren"
+    "def": "mit jemandem heftig über ein Thema diskutieren",
+    "id": "wq-0b96602f6e",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "sich bei + Dat. für + Akk. entschuldigen",
@@ -217,7 +325,18 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Erweiterter Wortschatz",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "jemandem sagen, dass einem das eigene Verhalten leidtut"
+    "def": "jemandem sagen, dass einem das eigene Verhalten leidtut",
+    "id": "wq-8a5efaff68",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "bei",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: bei + Dativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "jdm. etw. verzeihen",
@@ -228,7 +347,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Erweiterter Wortschatz",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "jemandem etwas nicht länger übel nehmen"
+    "def": "jemandem etwas nicht länger übel nehmen",
+    "id": "wq-d18981eb38",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "auf + Akk. eingehen",
@@ -239,7 +361,17 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Erweiterter Wortschatz",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "eine Äußerung aufgreifen und darauf reagieren"
+    "def": "eine Äußerung aufgreifen und darauf reagieren",
+    "id": "wq-e31a8dce51",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: auf + Akkusativ"
+    ]
   },
   {
     "w": "aneinander vorbeireden",
@@ -250,7 +382,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Erweiterter Wortschatz",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "einander nicht verstehen, weil man verschiedene Dinge meint"
+    "def": "einander nicht verstehen, weil man verschiedene Dinge meint",
+    "id": "wq-46ee885917",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "ein Missverständnis klären",
@@ -262,7 +397,10 @@
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
     "def": "herausfinden, was falsch verstanden wurde",
-    "coll": "ein Missverständnis|klären"
+    "coll": "ein Missverständnis|klären",
+    "id": "wq-fa5ef6cdec",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "eine Grenze setzen",
@@ -274,7 +412,10 @@
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
     "def": "deutlich machen, was man nicht mehr akzeptiert",
-    "coll": "eine Grenze|setzen"
+    "coll": "eine Grenze|setzen",
+    "id": "wq-8472e176d2",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "jdm. einen Vorwurf machen",
@@ -286,7 +427,13 @@
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
     "def": "jemanden wegen eines Verhaltens kritisieren",
-    "nvv": "jdm. einen Vorwurf|machen"
+    "nvv": "jdm. einen Vorwurf|machen",
+    "id": "wq-8b6418353c",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "einen Kompromiss eingehen",
@@ -298,7 +445,13 @@
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
     "def": "einem Vorschlag zustimmen, obwohl er eigene Wünsche nur teilweise erfüllt",
-    "nvv": "einen Kompromiss|eingehen"
+    "nvv": "einen Kompromiss|eingehen",
+    "id": "wq-2487fcd4d1",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Verständnis für + Akk. zeigen",
@@ -310,7 +463,18 @@
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
     "def": "deutlich machen, dass man fremde Gründe nachvollziehen kann",
-    "nvv": "Verständnis für + Akk.|zeigen"
+    "nvv": "Verständnis für + Akk.|zeigen",
+    "id": "wq-13352e66b1",
+    "pos": "expression",
+    "level": "B2",
+    "pattern": {
+      "preposition": "für",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: für + Akkusativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Kritik an + Dat. üben",
@@ -322,7 +486,18 @@
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
     "def": "deutlich sagen, was man an etwas nicht gut findet",
-    "nvv": "Kritik an + Dat.|üben"
+    "nvv": "Kritik an + Dat.|üben",
+    "id": "wq-4f17e128b3",
+    "pos": "expression",
+    "level": "B2",
+    "pattern": {
+      "preposition": "an",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: an + Dativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "ein Gespräch mit + Dat. über + Akk. führen",
@@ -334,7 +509,18 @@
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
     "def": "mit einer Person über ein Thema sprechen",
-    "nvv": "ein Gespräch mit + Dat. über + Akk.|führen"
+    "nvv": "ein Gespräch mit + Dat. über + Akk.|führen",
+    "id": "wq-e4fe930c73",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "den Eindruck haben, dass …",
@@ -345,7 +531,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Redemittel",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "eine Beobachtung vorsichtig als Vermutung äußern"
+    "def": "eine Beobachtung vorsichtig als Vermutung äußern",
+    "id": "wq-dacf9e6ed9",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Wenn ich dich richtig verstehe, …",
@@ -356,7 +545,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Redemittel",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "prüfen, ob man die andere Person verstanden hat"
+    "def": "prüfen, ob man die andere Person verstanden hat",
+    "id": "wq-ee65620819",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "So war das nicht gemeint.",
@@ -367,7 +559,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Redemittel",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "eine unbeabsichtigte Wirkung der eigenen Worte erklären"
+    "def": "eine unbeabsichtigte Wirkung der eigenen Worte erklären",
+    "id": "wq-68c5643e4f",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Ich sehe das etwas anders, weil …",
@@ -378,7 +573,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Redemittel",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "höflich widersprechen und einen Grund nennen"
+    "def": "höflich widersprechen und einen Grund nennen",
+    "id": "wq-12a4f2b59c",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Mir wäre wichtig, dass …",
@@ -389,7 +587,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Redemittel",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "einen Wunsch ohne direkten Befehl äußern"
+    "def": "einen Wunsch ohne direkten Befehl äußern",
+    "id": "wq-2b253b7968",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "-ung (Nomensuffix)",
@@ -400,7 +601,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Wortbildung",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "bildet aus vielen Verben ein feminines Nomen"
+    "def": "bildet aus vielen Verben ein feminines Nomen",
+    "id": "wq-8534c8c147",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "die Versöhnung, Versöhnungen",
@@ -411,7 +615,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Wortfamilien",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "Rückkehr zu einem friedlichen Verhältnis nach einem Streit"
+    "def": "Rückkehr zu einem friedlichen Verhältnis nach einem Streit",
+    "id": "wq-9fb5b0d672",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Versöhnungen"
   },
   {
     "w": "sich mit + Dat. versöhnen",
@@ -422,7 +631,18 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Wortfamilien",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "nach einem Konflikt wieder Frieden schließen"
+    "def": "nach einem Konflikt wieder Frieden schließen",
+    "id": "wq-d035a7c6a1",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "das Verständnis (hier Sg.) für + Akk.",
@@ -433,7 +653,18 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Wortfamilien",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "Fähigkeit, die Gründe anderer nachzuvollziehen"
+    "def": "Fähigkeit, die Gründe anderer nachzuvollziehen",
+    "id": "wq-d5a30f0721",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "pattern": {
+      "preposition": "für",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: für + Akkusativ"
+    ]
   },
   {
     "w": "sich mit + Dat. verständigen",
@@ -444,7 +675,18 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Wortfamilien",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "sich trotz Unterschieden miteinander austauschen können"
+    "def": "sich trotz Unterschieden miteinander austauschen können",
+    "id": "wq-00e2381cc0",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "entweder … oder …",
@@ -455,7 +697,13 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Grammatik im Kontext",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "eine Wahl zwischen zwei Möglichkeiten ausdrücken"
+    "def": "eine Wahl zwischen zwei Möglichkeiten ausdrücken",
+    "id": "wq-442091434b",
+    "pos": "expression",
+    "level": "B2",
+    "grammar": [
+      "zweiteiliger Konnektor"
+    ]
   },
   {
     "w": "weder … noch …",
@@ -466,7 +714,13 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Grammatik im Kontext",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "beide Möglichkeiten verneinen"
+    "def": "beide Möglichkeiten verneinen",
+    "id": "wq-3f3055d795",
+    "pos": "expression",
+    "level": "B2",
+    "grammar": [
+      "zweiteiliger Konnektor"
+    ]
   },
   {
     "w": "Mittelfeld: zwei Pronomen (Akk. vor Dat.)",
@@ -477,7 +731,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Grammatik im Kontext",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "bei zwei unbetonten Objektpronomen meist das Akkusativpronomen zuerst setzen"
+    "def": "bei zwei unbetonten Objektpronomen meist das Akkusativpronomen zuerst setzen",
+    "id": "wq-9a5bf03816",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Mittelfeld: Pronomen vor Nomen",
@@ -488,6 +745,9 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Konflikte & Kommunikation | Grammatik im Kontext",
     "l": "b2-freundschaft-kommunikation",
     "sourceType": "library",
-    "def": "ein unbetontes Objektpronomen meist vor das nominale Objekt stellen"
+    "def": "ein unbetontes Objektpronomen meist vor das nominale Objekt stellen",
+    "id": "wq-116d47f49e",
+    "pos": "expression",
+    "level": "B2"
   }
 ]

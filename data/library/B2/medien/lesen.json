@@ -8,7 +8,12 @@
     "en": "bookshop",
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Grundwortschatz",
     "l": "b2-medien-lesen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9465148996",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Buchhandlungen"
   },
   {
     "w": "der Buchhändler, Buchhändler / die Buchhändlerin, Buchhändlerinnen",
@@ -19,7 +24,12 @@
     "en": "bookseller",
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Grundwortschatz",
     "l": "b2-medien-lesen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a70c147d3d",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Buchhändler"
   },
   {
     "w": "die Bibliothek, Bibliotheken",
@@ -30,7 +40,12 @@
     "en": "library",
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Grundwortschatz",
     "l": "b2-medien-lesen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-94d773658e",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Bibliotheken"
   },
   {
     "w": "der Verlag, Verlage",
@@ -41,7 +56,12 @@
     "en": "publisher",
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Grundwortschatz",
     "l": "b2-medien-lesen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3a92ee8449",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Verlage"
   },
   {
     "w": "das Sachbuch, Sachbücher",
@@ -52,7 +72,12 @@
     "en": "non-fiction book",
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Grundwortschatz",
     "l": "b2-medien-lesen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-da9037030b",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Sachbücher"
   },
   {
     "w": "der Roman, Romane",
@@ -63,7 +88,12 @@
     "en": "novel",
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Grundwortschatz",
     "l": "b2-medien-lesen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9c43162624",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Romane"
   },
   {
     "w": "der Bildband, Bildbände",
@@ -74,7 +104,12 @@
     "en": "illustrated volume",
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Grundwortschatz",
     "l": "b2-medien-lesen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1961a534cd",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Bildbände"
   },
   {
     "w": "das Hörbuch, Hörbücher",
@@ -85,7 +120,12 @@
     "en": "audiobook",
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Grundwortschatz",
     "l": "b2-medien-lesen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ea71e56570",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Hörbücher"
   },
   {
     "w": "das E-Book, E-Books",
@@ -96,7 +136,12 @@
     "en": "electronic book",
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Grundwortschatz",
     "l": "b2-medien-lesen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-857032c048",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "E-Books"
   },
   {
     "w": "die Lesegewohnheit, Lesegewohnheiten",
@@ -107,7 +152,12 @@
     "en": "reading habit",
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Grundwortschatz",
     "l": "b2-medien-lesen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-51e00d722b",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Lesegewohnheiten"
   },
   {
     "w": "der/die Heranwachsende, Pl. die Heranwachsenden",
@@ -118,7 +168,10 @@
     "en": "young person",
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Erweiterter Wortschatz",
     "l": "b2-medien-lesen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-26528b43ee",
+    "pos": "noun",
+    "level": "B2"
   },
   {
     "w": "ansprechend",
@@ -129,7 +182,10 @@
     "en": "appealing",
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Erweiterter Wortschatz",
     "l": "b2-medien-lesen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c32d4466cb",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "die Leseratte, Leseratten (ugs.)",
@@ -140,7 +196,11 @@
     "en": "bookworm",
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Erweiterter Wortschatz",
     "l": "b2-medien-lesen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d2237cdf1a",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Neuerscheinung, Neuerscheinungen",
@@ -151,7 +211,12 @@
     "en": "new release",
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Erweiterter Wortschatz",
     "l": "b2-medien-lesen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-31856b323f",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Neuerscheinungen"
   },
   {
     "w": "die Rezension, Rezensionen",
@@ -162,7 +227,12 @@
     "en": "review",
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Erweiterter Wortschatz",
     "l": "b2-medien-lesen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-51396d9f6c",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Rezensionen"
   },
   {
     "w": "der/die Gleichaltrige, Pl. die Gleichaltrigen",
@@ -173,7 +243,10 @@
     "en": "peer of the same age",
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Erweiterter Wortschatz",
     "l": "b2-medien-lesen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3ec20ecd4f",
+    "pos": "noun",
+    "level": "B2"
   },
   {
     "w": "das Vorbild, Vorbilder",
@@ -184,7 +257,12 @@
     "en": "role model",
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Erweiterter Wortschatz",
     "l": "b2-medien-lesen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b55be55011",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Vorbilder"
   },
   {
     "w": "rückläufig",
@@ -195,7 +273,10 @@
     "en": "declining",
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Erweiterter Wortschatz",
     "l": "b2-medien-lesen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-bbb0194ebe",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "jdn. zu + Dat. animieren",
@@ -206,7 +287,17 @@
     "en": "encourage someone to",
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Erweiterter Wortschatz",
     "l": "b2-medien-lesen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1f47110c14",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "zu",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: zu + Dativ"
+    ]
   },
   {
     "w": "zu + Dat. greifen",
@@ -217,7 +308,17 @@
     "en": "reach for",
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Erweiterter Wortschatz",
     "l": "b2-medien-lesen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-19a6239ee0",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "zu",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: zu + Dativ"
+    ]
   },
   {
     "w": "etw. an + Dat. schätzen",
@@ -228,7 +329,17 @@
     "en": "appreciate something about",
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Erweiterter Wortschatz",
     "l": "b2-medien-lesen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d7ba352348",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "an",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: an + Dativ"
+    ]
   },
   {
     "w": "sich für + Akk. interessieren",
@@ -239,7 +350,18 @@
     "en": "be interested in",
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Erweiterter Wortschatz",
     "l": "b2-medien-lesen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-cec0ad571e",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "für",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: für + Akkusativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "die Aufnahme, Aufnahmen (Ton)",
@@ -250,7 +372,11 @@
     "en": "recording",
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Erweiterter Wortschatz",
     "l": "b2-medien-lesen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-43b0ff3f7a",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "etw. beurteilen",
@@ -261,7 +387,10 @@
     "en": "assess",
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Erweiterter Wortschatz",
     "l": "b2-medien-lesen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-781faa7407",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "die Lektüre, Lektüren",
@@ -272,7 +401,12 @@
     "en": "reading material",
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Erweiterter Wortschatz",
     "l": "b2-medien-lesen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d18d0047a2",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Lektüren"
   },
   {
     "w": "in + Dat. blättern",
@@ -284,7 +418,17 @@
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Kollokationen",
     "l": "b2-medien-lesen",
     "sourceType": "library",
-    "coll": "in + Dat.|blättern"
+    "coll": "in + Dat.|blättern",
+    "id": "wq-4f95eebc54",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "in",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: in + Dativ"
+    ]
   },
   {
     "w": "sich (Dat.) ein Buch ausleihen",
@@ -296,7 +440,13 @@
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Kollokationen",
     "l": "b2-medien-lesen",
     "sourceType": "library",
-    "coll": "sich (Dat.) ein Buch|ausleihen"
+    "coll": "sich (Dat.) ein Buch|ausleihen",
+    "id": "wq-f308726e0e",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "reflexives Verb"
+    ]
   },
   {
     "w": "jdm. ein Buch ausleihen",
@@ -308,7 +458,10 @@
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Kollokationen",
     "l": "b2-medien-lesen",
     "sourceType": "library",
-    "coll": "jdm. ein Buch|ausleihen"
+    "coll": "jdm. ein Buch|ausleihen",
+    "id": "wq-5f4017a17f",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "eine Rezension verfassen",
@@ -320,7 +473,10 @@
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Kollokationen",
     "l": "b2-medien-lesen",
     "sourceType": "library",
-    "coll": "eine Rezension|verfassen"
+    "coll": "eine Rezension|verfassen",
+    "id": "wq-c86e18274c",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "ein Buch verschenken",
@@ -332,7 +488,10 @@
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Kollokationen",
     "l": "b2-medien-lesen",
     "sourceType": "library",
-    "coll": "ein Buch|verschenken"
+    "coll": "ein Buch|verschenken",
+    "id": "wq-c74f870b47",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "ein Buch zur Hand nehmen",
@@ -344,7 +503,10 @@
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Kollokationen",
     "l": "b2-medien-lesen",
     "sourceType": "library",
-    "coll": "ein Buch zur Hand|nehmen"
+    "coll": "ein Buch zur Hand|nehmen",
+    "id": "wq-dd7439e5c6",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "jdm. eine Empfehlung geben",
@@ -356,7 +518,13 @@
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Nomen-Verb-Verbindungen",
     "l": "b2-medien-lesen",
     "sourceType": "library",
-    "nvv": "jdm. eine Empfehlung|geben"
+    "nvv": "jdm. eine Empfehlung|geben",
+    "id": "wq-b23c62326b",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Wirkung zeigen",
@@ -368,7 +536,13 @@
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Nomen-Verb-Verbindungen",
     "l": "b2-medien-lesen",
     "sourceType": "library",
-    "nvv": "Wirkung|zeigen"
+    "nvv": "Wirkung|zeigen",
+    "id": "wq-faacac6493",
+    "pos": "expression",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "auf Interesse stoßen",
@@ -380,7 +554,13 @@
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Nomen-Verb-Verbindungen",
     "l": "b2-medien-lesen",
     "sourceType": "library",
-    "nvv": "auf Interesse|stoßen"
+    "nvv": "auf Interesse|stoßen",
+    "id": "wq-de6bd4ae47",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Ich würde dir … empfehlen, weil …",
@@ -391,7 +571,10 @@
     "en": "I would recommend … because …",
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Redemittel",
     "l": "b2-medien-lesen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3bc3f96303",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Was hältst du davon, … zu …?",
@@ -402,7 +585,10 @@
     "en": "How about …?",
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Redemittel",
     "l": "b2-medien-lesen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b68861aed5",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Das ist nicht jedermanns Sache.",
@@ -413,7 +599,10 @@
     "en": "It’s not everyone’s cup of tea.",
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Redemittel",
     "l": "b2-medien-lesen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-fde9a7db4c",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "lesbar (lesen + -bar)",
@@ -424,7 +613,10 @@
     "en": "legible",
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Wortbildung",
     "l": "b2-medien-lesen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-7a4fcdbc82",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "die Lesung, Lesungen",
@@ -435,7 +627,12 @@
     "en": "public reading",
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Wortfamilien",
     "l": "b2-medien-lesen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2900eeefc3",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Lesungen"
   },
   {
     "w": "der Leser, Leser / die Leserin, Leserinnen",
@@ -446,7 +643,12 @@
     "en": "reader",
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Wortfamilien",
     "l": "b2-medien-lesen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5df135c273",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Leser"
   },
   {
     "w": "Infinitiv mit zu bei gleichem Subjekt",
@@ -457,6 +659,9 @@
     "en": "infinitive with a shared subject",
     "tag": "B2 | Medien & Kommunikation | Bücher & Lesegewohnheiten | Grammatik im Kontext",
     "l": "b2-medien-lesen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9632d9077d",
+    "pos": "expression",
+    "level": "B2"
   }
 ]

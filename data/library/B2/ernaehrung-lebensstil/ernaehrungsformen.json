@@ -8,7 +8,12 @@
     "en": "mineral (nutrient)",
     "tag": "B2 | Ernährung & Lebensstil | Ernährungsformen & ausgewogene Ernährung | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-ernaehrungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-4e8e76f190",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Mineralstoffe"
   },
   {
     "w": "der Veganer, Veganer / die Veganerin, Veganerinnen",
@@ -19,7 +24,12 @@
     "en": "vegan",
     "tag": "B2 | Ernährung & Lebensstil | Ernährungsformen & ausgewogene Ernährung | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-ernaehrungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-0a71cec945",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Veganer"
   },
   {
     "w": "der Vegetarier, Vegetarier / die Vegetarierin, Vegetarierinnen",
@@ -30,7 +40,12 @@
     "en": "vegetarian",
     "tag": "B2 | Ernährung & Lebensstil | Ernährungsformen & ausgewogene Ernährung | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-ernaehrungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6bbd0b97b6",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Vegetarier"
   },
   {
     "w": "das Vitamin, Vitamine",
@@ -41,7 +56,12 @@
     "en": "vitamin",
     "tag": "B2 | Ernährung & Lebensstil | Ernährungsformen & ausgewogene Ernährung | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-ernaehrungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a35db0b6c0",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Vitamine"
   },
   {
     "w": "vegetarisch",
@@ -52,7 +72,10 @@
     "en": "vegetarian",
     "tag": "B2 | Ernährung & Lebensstil | Ernährungsformen & ausgewogene Ernährung | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-ernaehrungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3d2e67365c",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "die Ernährung (meist Sg.)",
@@ -63,7 +86,11 @@
     "en": "nutrition, diet",
     "tag": "B2 | Ernährung & Lebensstil | Ernährungsformen & ausgewogene Ernährung | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-ernaehrungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-55f059ba4a",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "das Vollkornprodukt, Vollkornprodukte",
@@ -74,7 +101,12 @@
     "en": "wholegrain product",
     "tag": "B2 | Ernährung & Lebensstil | Ernährungsformen & ausgewogene Ernährung | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-ernaehrungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ab0244a9f3",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Vollkornprodukte"
   },
   {
     "w": "vegan",
@@ -85,7 +117,10 @@
     "en": "vegan",
     "tag": "B2 | Ernährung & Lebensstil | Ernährungsformen & ausgewogene Ernährung | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-ernaehrungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-de7c8d3999",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "das Kohlenhydrat, Kohlenhydrate",
@@ -96,7 +131,12 @@
     "en": "carbohydrate",
     "tag": "B2 | Ernährung & Lebensstil | Ernährungsformen & ausgewogene Ernährung | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-ernaehrungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-04fb920338",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Kohlenhydrate"
   },
   {
     "w": "die Vielfalt (Sg.)",
@@ -107,7 +147,11 @@
     "en": "diversity, variety",
     "tag": "B2 | Ernährung & Lebensstil | Ernährungsformen & ausgewogene Ernährung | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-ernaehrungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a8d31e14ec",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Ernährungsweise, Ernährungsweisen",
@@ -118,7 +162,12 @@
     "en": "dietary pattern",
     "tag": "B2 | Ernährung & Lebensstil | Ernährungsformen & ausgewogene Ernährung | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-ernaehrungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6b95cb739e",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Ernährungsweisen"
   },
   {
     "w": "der Nährstoff, Nährstoffe",
@@ -129,7 +178,12 @@
     "en": "nutrient",
     "tag": "B2 | Ernährung & Lebensstil | Ernährungsformen & ausgewogene Ernährung | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-ernaehrungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6503d6c6b8",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Nährstoffe"
   },
   {
     "w": "der Ballaststoff, Ballaststoffe",
@@ -140,7 +194,12 @@
     "en": "dietary fibre",
     "tag": "B2 | Ernährung & Lebensstil | Ernährungsformen & ausgewogene Ernährung | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-ernaehrungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-93db235b5d",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Ballaststoffe"
   },
   {
     "w": "die Hülsenfrucht, Hülsenfrüchte",
@@ -151,7 +210,12 @@
     "en": "legume",
     "tag": "B2 | Ernährung & Lebensstil | Ernährungsformen & ausgewogene Ernährung | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-ernaehrungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-73a4434c08",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Hülsenfrüchte"
   },
   {
     "w": "pflanzlich",
@@ -162,7 +226,10 @@
     "en": "plant-based",
     "tag": "B2 | Ernährung & Lebensstil | Ernährungsformen & ausgewogene Ernährung | Grundwortschatz",
     "l": "b2-ernaehrung-lebensstil-ernaehrungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-fa70eba91d",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "der Beweggrund, Beweggründe",
@@ -173,7 +240,12 @@
     "en": "motive, reason",
     "tag": "B2 | Ernährung & Lebensstil | Ernährungsformen & ausgewogene Ernährung | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-ernaehrungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-372f7e6f7b",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Beweggründe"
   },
   {
     "w": "die Debatte über + Akk., Debatten",
@@ -184,7 +256,19 @@
     "en": "debate",
     "tag": "B2 | Ernährung & Lebensstil | Ernährungsformen & ausgewogene Ernährung | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-ernaehrungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1fb673c996",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Debatten",
+    "pattern": {
+      "preposition": "über",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: über + Akkusativ"
+    ]
   },
   {
     "w": "der Nährstoffmangel, Nährstoffmängel",
@@ -195,7 +279,12 @@
     "en": "nutrient deficiency",
     "tag": "B2 | Ernährung & Lebensstil | Ernährungsformen & ausgewogene Ernährung | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-ernaehrungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-83cb961d5a",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Nährstoffmängel"
   },
   {
     "w": "ethisch",
@@ -206,7 +295,10 @@
     "en": "ethical",
     "tag": "B2 | Ernährung & Lebensstil | Ernährungsformen & ausgewogene Ernährung | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-ernaehrungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b4f5e8db53",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "maßvoll",
@@ -217,7 +309,10 @@
     "en": "moderate, measured",
     "tag": "B2 | Ernährung & Lebensstil | Ernährungsformen & ausgewogene Ernährung | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-ernaehrungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-565d9aef2b",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "sich von + Dat. ernähren",
@@ -228,7 +323,18 @@
     "en": "live on",
     "tag": "B2 | Ernährung & Lebensstil | Ernährungsformen & ausgewogene Ernährung | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-ernaehrungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-078c025a8c",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "von",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: von + Dativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "die Unverträglichkeit, Unverträglichkeiten",
@@ -239,7 +345,12 @@
     "en": "food intolerance",
     "tag": "B2 | Ernährung & Lebensstil | Ernährungsformen & ausgewogene Ernährung | Erweiterter Wortschatz",
     "l": "b2-ernaehrung-lebensstil-ernaehrungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6468613423",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Unverträglichkeiten"
   },
   {
     "w": "der Verzicht auf + Akk. (Sg.)",
@@ -250,7 +361,18 @@
     "en": "doing without",
     "tag": "B2 | Ernährung & Lebensstil | Ernährungsformen & ausgewogene Ernährung | Wortfamilien",
     "l": "b2-ernaehrung-lebensstil-ernaehrungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5dd727b0e4",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: auf + Akkusativ"
+    ]
   },
   {
     "w": "sich ausgewogen ernähren",
@@ -262,7 +384,13 @@
     "tag": "B2 | Ernährung & Lebensstil | Ernährungsformen & ausgewogene Ernährung | Kollokationen",
     "l": "b2-ernaehrung-lebensstil-ernaehrungsformen",
     "sourceType": "library",
-    "coll": "sich ausgewogen|ernähren"
+    "coll": "sich ausgewogen|ernähren",
+    "id": "wq-0af9998c3b",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "reflexives Verb"
+    ]
   },
   {
     "w": "den Bedarf an + Dat. decken",
@@ -274,7 +402,17 @@
     "tag": "B2 | Ernährung & Lebensstil | Ernährungsformen & ausgewogene Ernährung | Kollokationen",
     "l": "b2-ernaehrung-lebensstil-ernaehrungsformen",
     "sourceType": "library",
-    "coll": "den Bedarf an + Dat.|decken"
+    "coll": "den Bedarf an + Dat.|decken",
+    "id": "wq-11cfd3602a",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "an",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: an + Dativ"
+    ]
   },
   {
     "w": "allergisch gegen + Akk.",
@@ -285,7 +423,17 @@
     "en": "allergic to",
     "tag": "B2 | Ernährung & Lebensstil | Ernährungsformen & ausgewogene Ernährung | Grammatik im Kontext",
     "l": "b2-ernaehrung-lebensstil-ernaehrungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-66f497a5be",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "gegen",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: gegen + Akkusativ"
+    ]
   },
   {
     "w": "auch wenn + Nebensatz",
@@ -296,7 +444,13 @@
     "en": "even if",
     "tag": "B2 | Ernährung & Lebensstil | Ernährungsformen & ausgewogene Ernährung | Grammatik im Kontext",
     "l": "b2-ernaehrung-lebensstil-ernaehrungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-258e6ec4a6",
+    "pos": "other",
+    "level": "B2",
+    "grammar": [
+      "Nebensatz"
+    ]
   },
   {
     "w": "die Mangelerscheinung, Mangelerscheinungen",
@@ -307,6 +461,11 @@
     "en": "deficiency symptom",
     "tag": "B2 | Ernährung & Lebensstil | Ernährungsformen & ausgewogene Ernährung | Lesewortschatz",
     "l": "b2-ernaehrung-lebensstil-ernaehrungsformen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-dd86350ca9",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Mangelerscheinungen"
   }
 ]

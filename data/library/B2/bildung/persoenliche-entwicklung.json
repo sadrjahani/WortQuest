@@ -8,7 +8,11 @@
     "en": "federal voluntary service",
     "tag": "B2 | Bildung & Berufsorientierung | Freiwilligenarbeit & persönliche Entwicklung | Grundwortschatz",
     "l": "b2-bildung-persoenliche-entwicklung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-314f8e7279",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "die Einrichtung, Einrichtungen",
@@ -19,7 +23,12 @@
     "en": "institution/facility",
     "tag": "B2 | Bildung & Berufsorientierung | Freiwilligenarbeit & persönliche Entwicklung | Grundwortschatz",
     "l": "b2-bildung-persoenliche-entwicklung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5586b5e894",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Einrichtungen"
   },
   {
     "w": "das Ehrenamt, Ehrenämter",
@@ -30,7 +39,12 @@
     "en": "voluntary role",
     "tag": "B2 | Bildung & Berufsorientierung | Freiwilligenarbeit & persönliche Entwicklung | Grundwortschatz",
     "l": "b2-bildung-persoenliche-entwicklung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e76b2197b9",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Ehrenämter"
   },
   {
     "w": "die Einsatzstelle, Einsatzstellen",
@@ -41,7 +55,12 @@
     "en": "placement site",
     "tag": "B2 | Bildung & Berufsorientierung | Freiwilligenarbeit & persönliche Entwicklung | Grundwortschatz",
     "l": "b2-bildung-persoenliche-entwicklung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-8630e16a9e",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Einsatzstellen"
   },
   {
     "w": "gemeinnützig",
@@ -52,7 +71,10 @@
     "en": "non-profit",
     "tag": "B2 | Bildung & Berufsorientierung | Freiwilligenarbeit & persönliche Entwicklung | Erweiterter Wortschatz",
     "l": "b2-bildung-persoenliche-entwicklung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5b81ab67db",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "die Bereicherung, Bereicherungen",
@@ -63,7 +85,12 @@
     "en": "an enriching experience",
     "tag": "B2 | Bildung & Berufsorientierung | Freiwilligenarbeit & persönliche Entwicklung | Erweiterter Wortschatz",
     "l": "b2-bildung-persoenliche-entwicklung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c86be01839",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Bereicherungen"
   },
   {
     "w": "etwas zugeben",
@@ -74,7 +101,10 @@
     "en": "to admit",
     "tag": "B2 | Bildung & Berufsorientierung | Freiwilligenarbeit & persönliche Entwicklung | Erweiterter Wortschatz",
     "l": "b2-bildung-persoenliche-entwicklung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-fc4d968cc2",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "sich für + Akk. engagieren",
@@ -85,7 +115,18 @@
     "en": "actively support a cause",
     "tag": "B2 | Bildung & Berufsorientierung | Freiwilligenarbeit & persönliche Entwicklung | Erweiterter Wortschatz",
     "l": "b2-bildung-persoenliche-entwicklung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-bb9dbe98af",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "für",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: für + Akkusativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "auf Gegenseitigkeit beruhen",
@@ -97,7 +138,10 @@
     "tag": "B2 | Bildung & Berufsorientierung | Freiwilligenarbeit & persönliche Entwicklung | Kollokationen",
     "l": "b2-bildung-persoenliche-entwicklung",
     "sourceType": "library",
-    "coll": "auf Gegenseitigkeit|beruhen"
+    "coll": "auf Gegenseitigkeit|beruhen",
+    "id": "wq-ce5b66ce3f",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "sich (Dat.) etwas zutrauen",
@@ -109,7 +153,13 @@
     "tag": "B2 | Bildung & Berufsorientierung | Freiwilligenarbeit & persönliche Entwicklung | Kollokationen",
     "l": "b2-bildung-persoenliche-entwicklung",
     "sourceType": "library",
-    "coll": "sich (Dat.) etwas|zutrauen"
+    "coll": "sich (Dat.) etwas|zutrauen",
+    "id": "wq-2860d7489b",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "reflexives Verb"
+    ]
   },
   {
     "w": "sich mit + Dat. auseinandersetzen",
@@ -121,7 +171,18 @@
     "tag": "B2 | Bildung & Berufsorientierung | Freiwilligenarbeit & persönliche Entwicklung | Kollokationen",
     "l": "b2-bildung-persoenliche-entwicklung",
     "sourceType": "library",
-    "coll": "sich mit + Dat.|auseinandersetzen"
+    "coll": "sich mit + Dat.|auseinandersetzen",
+    "id": "wq-352279ce36",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "Freiwilligendienst leisten",
@@ -133,7 +194,13 @@
     "tag": "B2 | Bildung & Berufsorientierung | Freiwilligenarbeit & persönliche Entwicklung | Nomen-Verb-Verbindungen",
     "l": "b2-bildung-persoenliche-entwicklung",
     "sourceType": "library",
-    "nvv": "Freiwilligendienst|leisten"
+    "nvv": "Freiwilligendienst|leisten",
+    "id": "wq-2da77483c1",
+    "pos": "expression",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "einen Beitrag zu + Dat. leisten",
@@ -145,7 +212,18 @@
     "tag": "B2 | Bildung & Berufsorientierung | Freiwilligenarbeit & persönliche Entwicklung | Nomen-Verb-Verbindungen",
     "l": "b2-bildung-persoenliche-entwicklung",
     "sourceType": "library",
-    "nvv": "einen Beitrag zu + Dat.|leisten"
+    "nvv": "einen Beitrag zu + Dat.|leisten",
+    "id": "wq-71666f9069",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "zu",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: zu + Dativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Dabei habe ich gelernt, … zu …",
@@ -156,7 +234,10 @@
     "en": "In the process I learned to …",
     "tag": "B2 | Bildung & Berufsorientierung | Freiwilligenarbeit & persönliche Entwicklung | Redemittel",
     "l": "b2-bildung-persoenliche-entwicklung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-46f8166cdc",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "verständlicherweise",
@@ -167,7 +248,10 @@
     "en": "understandably",
     "tag": "B2 | Bildung & Berufsorientierung | Freiwilligenarbeit & persönliche Entwicklung | Wortbildung",
     "l": "b2-bildung-persoenliche-entwicklung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-4384967436",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "schrittweise",
@@ -178,6 +262,9 @@
     "en": "gradually",
     "tag": "B2 | Bildung & Berufsorientierung | Freiwilligenarbeit & persönliche Entwicklung | Wortbildung",
     "l": "b2-bildung-persoenliche-entwicklung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-20c24a7ad3",
+    "pos": "other",
+    "level": "B2"
   }
 ]

@@ -8,7 +8,11 @@
     "en": "cover letter",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Grundwortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-0ac58eb07e",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "das Motivationsschreiben, –",
@@ -19,7 +23,11 @@
     "en": "motivation letter",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Grundwortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9af08ffad6",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "der Eignungstest, -s",
@@ -30,7 +38,11 @@
     "en": "aptitude test",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Grundwortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-026774540a",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "der Lebenslauf, Lebensläufe",
@@ -41,7 +53,12 @@
     "en": "résumé",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Grundwortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-114f78b735",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Lebensläufe"
   },
   {
     "w": "der Numerus clausus (NC), Numeri clausi",
@@ -52,7 +69,11 @@
     "en": "restricted admission",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Grundwortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-156ff5895e",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "der Studienanfänger, – / die Studienanfängerin, -nen",
@@ -63,7 +84,11 @@
     "en": "first-year student",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Grundwortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-bdedd68493",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "der Studienplatz, Studienplätze",
@@ -74,7 +99,12 @@
     "en": "university place",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Grundwortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d2c654a667",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Studienplätze"
   },
   {
     "w": "der Studienwunsch, Studienwünsche",
@@ -85,7 +115,12 @@
     "en": "study aspiration",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Grundwortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1441e5daae",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Studienwünsche"
   },
   {
     "w": "die Arbeitsprobe, -n",
@@ -96,7 +131,11 @@
     "en": "work sample",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Grundwortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f32a0b0380",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Bewerbung um + Akk., -en",
@@ -107,7 +146,18 @@
     "en": "application for",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Grundwortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b6734fcf20",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "pattern": {
+      "preposition": "um",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: um + Akkusativ"
+    ]
   },
   {
     "w": "die Bewerbungsfrist, -en",
@@ -118,7 +168,11 @@
     "en": "application period",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Grundwortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-501d3c3efc",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Studienberatung, -en",
@@ -129,7 +183,11 @@
     "en": "academic advising",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Grundwortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-12c2983b02",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Studienbescheinigung, -en",
@@ -140,7 +198,11 @@
     "en": "certificate of enrolment",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Grundwortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-0deff7be31",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Unterlage, -n (meist Pl.)",
@@ -151,7 +213,11 @@
     "en": "supporting documents",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Grundwortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-dfca115ae9",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Zulassung, Zulassungen",
@@ -162,7 +228,12 @@
     "en": "admission",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Grundwortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-472f479841",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Zulassungen"
   },
   {
     "w": "die Zulassungsvoraussetzung, Zulassungsvoraussetzungen",
@@ -173,7 +244,12 @@
     "en": "admission requirement",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Grundwortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f548fa6a14",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Zulassungsvoraussetzungen"
   },
   {
     "w": "die Zusage, -n",
@@ -184,7 +260,11 @@
     "en": "acceptance",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Grundwortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-26f0aa17b3",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "beantragen",
@@ -195,7 +275,10 @@
     "en": "apply for",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-97b91b9ea9",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "beeindruckt sein von (+ Dat.)",
@@ -206,7 +289,10 @@
     "en": "be impressed by",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-21bbb5fe28",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "bekannt geben",
@@ -217,7 +303,10 @@
     "en": "announce",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e062261f7b",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "bestätigen",
@@ -228,7 +317,10 @@
     "en": "confirm",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a16c5aa35c",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "das Interesse, -n (an + Dat.)",
@@ -239,7 +331,18 @@
     "en": "interest in",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3a7429d527",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "pattern": {
+      "preposition": "an",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: an + Dativ"
+    ]
   },
   {
     "w": "das Kriterium, Kriterien",
@@ -250,7 +353,12 @@
     "en": "criterion",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-0c19b5d53a",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Kriterien"
   },
   {
     "w": "der Andrang (Sg.)",
@@ -261,7 +369,11 @@
     "en": "rush, high demand",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-fdbd40c21f",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "der Antrag, Anträge",
@@ -272,7 +384,12 @@
     "en": "application",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-8f64dc6cd3",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Anträge"
   },
   {
     "w": "der Sprachnachweis, Sprachnachweise",
@@ -283,7 +400,12 @@
     "en": "proof of language proficiency",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b68080403c",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Sprachnachweise"
   },
   {
     "w": "der Werdegang, Werdegänge",
@@ -294,7 +416,12 @@
     "en": "career path",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-78d1cccdee",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Werdegänge"
   },
   {
     "w": "der Zulassungsbescheid, -e",
@@ -305,7 +432,11 @@
     "en": "admission letter",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-961f1f91fe",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "die Anlage, -n",
@@ -316,7 +447,11 @@
     "en": "attachment",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1b6ef27f86",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Erwartung an + Akk., -en",
@@ -327,7 +462,18 @@
     "en": "expectation of",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-dd44738a3d",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "pattern": {
+      "preposition": "an",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: an + Akkusativ"
+    ]
   },
   {
     "w": "die Fachkenntnisse (Pl.)",
@@ -338,7 +484,11 @@
     "en": "specialist knowledge",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1dd1aecb13",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Hochschulaufnahmeprüfung, -en",
@@ -349,7 +499,11 @@
     "en": "university entrance exam",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-72612f3ebc",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Hürde, -n",
@@ -360,7 +514,11 @@
     "en": "obstacle",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f1bf47d456",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Mappe, -n",
@@ -371,7 +529,11 @@
     "en": "folder, portfolio",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-497c525003",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Sprachhürde, -n",
@@ -382,7 +544,11 @@
     "en": "language barrier",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9a88f6e54c",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Sprachkenntnisse (Pl.)",
@@ -393,7 +559,11 @@
     "en": "language skills",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-fd8dff23f4",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Studienvoraussetzung, -en",
@@ -404,7 +574,11 @@
     "en": "entry requirement",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-48d4fa2638",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Studienwahl (Sg.)",
@@ -415,7 +589,11 @@
     "en": "choice of degree course",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d0c1646458",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Terminverschiebung, -en",
@@ -426,7 +604,11 @@
     "en": "rescheduling",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-8674a87be3",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Voraussetzung, -en",
@@ -437,7 +619,11 @@
     "en": "prerequisite",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-666655b992",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Zulassungsregelung, -en",
@@ -448,7 +634,11 @@
     "en": "admission rule",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5b1d125ee1",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "erfüllen",
@@ -459,7 +649,10 @@
     "en": "fulfil",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9c9b5142d8",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "hervorragend",
@@ -470,7 +663,10 @@
     "en": "excellent, outstanding",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-bfde41ff6f",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "sich (Dat.) etw. von + Dat. versprechen",
@@ -481,7 +677,18 @@
     "en": "hope to gain from",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e7811bcb8c",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "von",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: von + Dativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "sich an + Dat. für + Akk. / in + Akk. einschreiben",
@@ -492,7 +699,18 @@
     "en": "enrol at a university in a subject",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9722b31d8f",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "an",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: an + Dativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "sich an + Dat. immatrikulieren",
@@ -503,7 +721,18 @@
     "en": "enroll",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b679d236bc",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "an",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: an + Dativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "sich entscheiden für + Akk.",
@@ -514,7 +743,17 @@
     "en": "opt for",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1d8972edfe",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "für",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: für + Akkusativ"
+    ]
   },
   {
     "w": "sich festlegen auf + Akk.",
@@ -525,7 +764,17 @@
     "en": "commit to",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2a17afd430",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: auf + Akkusativ"
+    ]
   },
   {
     "w": "sich richten an + Akk.",
@@ -536,7 +785,17 @@
     "en": "be aimed at",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a972134a3a",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "an",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: an + Akkusativ"
+    ]
   },
   {
     "w": "verfügen über (+ Akk.)",
@@ -547,7 +806,10 @@
     "en": "have, possess, have at one's disposal",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-4d992f0299",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "wechseln",
@@ -558,7 +820,10 @@
     "en": "change, switch",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ce904c5c5b",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "weiterbringen",
@@ -569,7 +834,10 @@
     "en": "help progress, advance",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-fe2736fec2",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "zulassungsfrei",
@@ -580,7 +848,10 @@
     "en": "open admission",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-0e8f34d56f",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "ein Studienfach wechseln",
@@ -592,7 +863,10 @@
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Kollokationen",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
     "sourceType": "library",
-    "coll": "ein Studienfach|wechseln"
+    "coll": "ein Studienfach|wechseln",
+    "id": "wq-75e1f99199",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "ein Studienfach wählen",
@@ -604,7 +878,10 @@
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Kollokationen",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
     "sourceType": "library",
-    "coll": "ein Studienfach|wählen"
+    "coll": "ein Studienfach|wählen",
+    "id": "wq-e3feb368a4",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "einen Studienplatz annehmen",
@@ -616,7 +893,10 @@
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Kollokationen",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
     "sourceType": "library",
-    "coll": "einen Studienplatz|annehmen"
+    "coll": "einen Studienplatz|annehmen",
+    "id": "wq-497120caa9",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "einen Studienwunsch formulieren",
@@ -628,7 +908,10 @@
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Kollokationen",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
     "sourceType": "library",
-    "coll": "einen Studienwunsch|formulieren"
+    "coll": "einen Studienwunsch|formulieren",
+    "id": "wq-0c1e189b1e",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "Lust wecken auf (+ Akk.)",
@@ -639,7 +922,10 @@
     "en": "spark interest in, arouse enthusiasm for",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Kollokationen",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2b311516fd",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "seine Chancen verbessern",
@@ -651,7 +937,10 @@
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Kollokationen",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
     "sourceType": "library",
-    "coll": "seine Chancen|verbessern"
+    "coll": "seine Chancen|verbessern",
+    "id": "wq-54f848d529",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "sich um einen Studienplatz bewerben",
@@ -663,7 +952,13 @@
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Kollokationen",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
     "sourceType": "library",
-    "coll": "sich um einen Studienplatz|bewerben"
+    "coll": "sich um einen Studienplatz|bewerben",
+    "id": "wq-be354cdadf",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "reflexives Verb"
+    ]
   },
   {
     "w": "Sprachkenntnisse auffrischen",
@@ -675,7 +970,10 @@
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Kollokationen",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
     "sourceType": "library",
-    "coll": "Sprachkenntnisse|auffrischen"
+    "coll": "Sprachkenntnisse|auffrischen",
+    "id": "wq-b4e48d8a78",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Termine bekannt geben",
@@ -687,7 +985,10 @@
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Kollokationen",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
     "sourceType": "library",
-    "coll": "Termine bekannt|geben"
+    "coll": "Termine bekannt|geben",
+    "id": "wq-93e1c78951",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Unterlagen nachreichen",
@@ -699,7 +1000,10 @@
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Kollokationen",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
     "sourceType": "library",
-    "coll": "Unterlagen|nachreichen"
+    "coll": "Unterlagen|nachreichen",
+    "id": "wq-9c54ec2e5f",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "eine Auswahl treffen",
@@ -711,7 +1015,13 @@
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Nomen-Verb-Verbindungen",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
     "sourceType": "library",
-    "nvv": "eine Auswahl|treffen"
+    "nvv": "eine Auswahl|treffen",
+    "id": "wq-1b7a203067",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "einen Eindruck von + Dat. gewinnen",
@@ -723,7 +1033,18 @@
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Nomen-Verb-Verbindungen",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
     "sourceType": "library",
-    "nvv": "einen Eindruck von + Dat.|gewinnen"
+    "nvv": "einen Eindruck von + Dat.|gewinnen",
+    "id": "wq-93906ea624",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "von",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: von + Dativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "einen Entschluss fassen",
@@ -735,7 +1056,13 @@
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Nomen-Verb-Verbindungen",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
     "sourceType": "library",
-    "nvv": "einen Entschluss|fassen"
+    "nvv": "einen Entschluss|fassen",
+    "id": "wq-af20fc2c7a",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "etw. in Betracht ziehen",
@@ -747,7 +1074,13 @@
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Nomen-Verb-Verbindungen",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
     "sourceType": "library",
-    "nvv": "etw. in Betracht|ziehen"
+    "nvv": "etw. in Betracht|ziehen",
+    "id": "wq-c39c04cc3e",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "An Ihrem Studiengang interessiert mich besonders, dass …",
@@ -758,7 +1091,10 @@
     "en": "what particularly interests me about your programme is that …",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Redemittel",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6079a6781e",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Bis wann kann ich … nachreichen?",
@@ -769,7 +1105,10 @@
     "en": "what is the deadline for submitting … later?",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Redemittel",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-910ac0e5ac",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "die Vorteile überwiegen",
@@ -780,7 +1119,11 @@
     "en": "the advantages outweigh the disadvantages",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Redemittel",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-4de4bcf87f",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "Für diesen Studiengang spricht aus meiner Sicht …",
@@ -791,7 +1134,10 @@
     "en": "In my view, one argument for this programme is …",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Redemittel",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9df8fbb4ce",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Könnten Sie mir bitte mitteilen, ob …?",
@@ -802,7 +1148,10 @@
     "en": "Could you please let me know whether …?",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Redemittel",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d2ea423027",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Mir wäre … am liebsten.",
@@ -813,7 +1162,10 @@
     "en": "I would prefer …",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Redemittel",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-8617e6f098",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "erfolglos",
@@ -824,7 +1176,10 @@
     "en": "unsuccessful",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Wortbildung",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-812ba14857",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "irrelevant für (+ Akk.)",
@@ -835,7 +1190,10 @@
     "en": "irrelevant, immaterial",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Wortbildung",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b162a31d01",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "unvollständig",
@@ -846,7 +1204,10 @@
     "en": "incomplete",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Wortbildung",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1485056986",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "vollständig",
@@ -857,7 +1218,10 @@
     "en": "complete",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Wortbildung",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d97637845d",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "die Einschreibung, Einschreibungen",
@@ -868,7 +1232,12 @@
     "en": "enrolment",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Wortfamilien",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-7ea3f26d5c",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Einschreibungen"
   },
   {
     "w": "die Kenntnis, -se",
@@ -879,7 +1248,11 @@
     "en": "knowledge, understanding",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Wortfamilien",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b08fb63287",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die beglaubigte Kopie, beglaubigte Kopien",
@@ -890,7 +1263,11 @@
     "en": "certified copy",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Lesewortschatz",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-68cb9793be",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "im Gegensatz zu + Dat.",
@@ -901,6 +1278,16 @@
     "en": "in contrast to",
     "tag": "B2 | Studium & Hochschule | Studienwahl, Bewerbung & Zulassung | Grammatik im Kontext",
     "l": "b2-studium-hochschule-studienwahl-bewerbung-zulassung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-7521f2cdab",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "zu",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: zu + Dativ"
+    ]
   }
 ]

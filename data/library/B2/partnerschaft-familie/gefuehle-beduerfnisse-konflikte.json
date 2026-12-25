@@ -8,7 +8,18 @@
     "en": "rage / anger / fury",
     "tag": "B2 | Partnerschaft & Familie | Gefühle, Bedürfnisse & Konfliktlösung | Grundwortschatz",
     "l": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1988bb2a2a",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: auf + Akkusativ"
+    ]
   },
   {
     "w": "die Geste, Gesten",
@@ -19,7 +30,12 @@
     "en": "gesture",
     "tag": "B2 | Partnerschaft & Familie | Gefühle, Bedürfnisse & Konfliktlösung | Grundwortschatz",
     "l": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c69e313609",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Gesten"
   },
   {
     "w": "die Geborgenheit (Sg.)",
@@ -30,7 +46,11 @@
     "en": "sense of security and warmth",
     "tag": "B2 | Partnerschaft & Familie | Gefühle, Bedürfnisse & Konfliktlösung | Grundwortschatz",
     "l": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-06a17d7e8f",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "jdn. / etwas akzeptieren",
@@ -41,7 +61,10 @@
     "en": "to accept",
     "tag": "B2 | Partnerschaft & Familie | Gefühle, Bedürfnisse & Konfliktlösung | Erweiterter Wortschatz",
     "l": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b1a3b39b33",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "die Rechtfertigung für + Akk., Rechtfertigungen",
@@ -52,7 +75,19 @@
     "en": "justification / excuse",
     "tag": "B2 | Partnerschaft & Familie | Gefühle, Bedürfnisse & Konfliktlösung | Erweiterter Wortschatz",
     "l": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5fb2edce2e",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Rechtfertigungen",
+    "pattern": {
+      "preposition": "für",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: für + Akkusativ"
+    ]
   },
   {
     "w": "etwas äußern",
@@ -63,7 +98,10 @@
     "en": "to express / to voice",
     "tag": "B2 | Partnerschaft & Familie | Gefühle, Bedürfnisse & Konfliktlösung | Erweiterter Wortschatz",
     "l": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a0c85e0428",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "etwas überhören",
@@ -74,7 +112,10 @@
     "en": "fail to hear",
     "tag": "B2 | Partnerschaft & Familie | Gefühle, Bedürfnisse & Konfliktlösung | Erweiterter Wortschatz",
     "l": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6f050bd828",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "beiläufig",
@@ -85,7 +126,10 @@
     "en": "in passing / casually",
     "tag": "B2 | Partnerschaft & Familie | Gefühle, Bedürfnisse & Konfliktlösung | Erweiterter Wortschatz",
     "l": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c646693664",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "die Harmonie (hier Sg.)",
@@ -96,7 +140,11 @@
     "en": "harmony",
     "tag": "B2 | Partnerschaft & Familie | Gefühle, Bedürfnisse & Konfliktlösung | Erweiterter Wortschatz",
     "l": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b80a63ec7a",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Perspektive, Perspektiven (Sichtweise)",
@@ -107,7 +155,11 @@
     "en": "perspective / point of view",
     "tag": "B2 | Partnerschaft & Familie | Gefühle, Bedürfnisse & Konfliktlösung | Erweiterter Wortschatz",
     "l": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-17b9c96a08",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "mit + Dat. umgehen",
@@ -118,7 +170,17 @@
     "en": "to deal with / to handle",
     "tag": "B2 | Partnerschaft & Familie | Gefühle, Bedürfnisse & Konfliktlösung | Erweiterter Wortschatz",
     "l": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9e5a201ff0",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ"
+    ]
   },
   {
     "w": "sich mit + Dat. vertragen",
@@ -129,7 +191,18 @@
     "en": "get along with",
     "tag": "B2 | Partnerschaft & Familie | Gefühle, Bedürfnisse & Konfliktlösung | Erweiterter Wortschatz",
     "l": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c38ba1c165",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "etwas absichtlich überhören",
@@ -140,7 +213,10 @@
     "en": "deliberately ignore a remark",
     "tag": "B2 | Partnerschaft & Familie | Gefühle, Bedürfnisse & Konfliktlösung | Erweiterter Wortschatz",
     "l": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-564002b99e",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "ausgeglichen sein",
@@ -152,7 +228,10 @@
     "tag": "B2 | Partnerschaft & Familie | Gefühle, Bedürfnisse & Konfliktlösung | Kollokationen",
     "l": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
     "sourceType": "library",
-    "coll": "ausgeglichen|sein"
+    "coll": "ausgeglichen|sein",
+    "id": "wq-e5557f33d8",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "Grenzen setzen",
@@ -164,7 +243,10 @@
     "tag": "B2 | Partnerschaft & Familie | Gefühle, Bedürfnisse & Konfliktlösung | Kollokationen",
     "l": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
     "sourceType": "library",
-    "coll": "Grenzen|setzen"
+    "coll": "Grenzen|setzen",
+    "id": "wq-a18bfe5102",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "einen Kompromiss schließen",
@@ -176,7 +258,13 @@
     "tag": "B2 | Partnerschaft & Familie | Gefühle, Bedürfnisse & Konfliktlösung | Nomen-Verb-Verbindungen",
     "l": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
     "sourceType": "library",
-    "nvv": "einen Kompromiss|schließen"
+    "nvv": "einen Kompromiss|schließen",
+    "id": "wq-f1ca8001cf",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "aus meiner / Ihrer Sicht",
@@ -187,7 +275,10 @@
     "en": "from my / your point of view",
     "tag": "B2 | Partnerschaft & Familie | Gefühle, Bedürfnisse & Konfliktlösung | Redemittel",
     "l": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c230530f70",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "Habe ich dich richtig verstanden, dass …?",
@@ -198,7 +289,10 @@
     "en": "Did I understand you correctly that …?",
     "tag": "B2 | Partnerschaft & Familie | Gefühle, Bedürfnisse & Konfliktlösung | Redemittel",
     "l": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-801453d452",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Ich wünsche mir, dass …",
@@ -209,7 +303,10 @@
     "en": "I would like …",
     "tag": "B2 | Partnerschaft & Familie | Gefühle, Bedürfnisse & Konfliktlösung | Redemittel",
     "l": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-87c9424ff8",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "das Bedürfnis nach + Dat., Bedürfnisse",
@@ -220,7 +317,19 @@
     "en": "need for",
     "tag": "B2 | Partnerschaft & Familie | Gefühle, Bedürfnisse & Konfliktlösung | Grammatik im Kontext",
     "l": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-89b0194c4a",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Bedürfnisse",
+    "pattern": {
+      "preposition": "nach",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: nach + Dativ"
+    ]
   },
   {
     "w": "der Respekt vor + Dat. (Sg.)",
@@ -231,7 +340,18 @@
     "en": "respect / esteem",
     "tag": "B2 | Partnerschaft & Familie | Gefühle, Bedürfnisse & Konfliktlösung | Grammatik im Kontext",
     "l": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6e62fce387",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "pattern": {
+      "preposition": "vor",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: vor + Dativ"
+    ]
   },
   {
     "w": "die Reaktion auf + Akk., Reaktionen",
@@ -242,7 +362,19 @@
     "en": "reaction / response",
     "tag": "B2 | Partnerschaft & Familie | Gefühle, Bedürfnisse & Konfliktlösung | Grammatik im Kontext",
     "l": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-02abcf14a6",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Reaktionen",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: auf + Akkusativ"
+    ]
   },
   {
     "w": "die Bitte um + Akk., Bitten",
@@ -253,7 +385,19 @@
     "en": "request for",
     "tag": "B2 | Partnerschaft & Familie | Gefühle, Bedürfnisse & Konfliktlösung | Grammatik im Kontext",
     "l": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2671e2aed5",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Bitten",
+    "pattern": {
+      "preposition": "um",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: um + Akkusativ"
+    ]
   },
   {
     "w": "anders, als …",
@@ -264,7 +408,10 @@
     "en": "differently from what …",
     "tag": "B2 | Partnerschaft & Familie | Gefühle, Bedürfnisse & Konfliktlösung | Grammatik im Kontext",
     "l": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-67afb773c7",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "genauso … wie …",
@@ -275,6 +422,9 @@
     "en": "as … as …",
     "tag": "B2 | Partnerschaft & Familie | Gefühle, Bedürfnisse & Konfliktlösung | Grammatik im Kontext",
     "l": "b2-partnerschaft-familie-gefuehle-beduerfnisse-konflikte",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-0b323a4e27",
+    "pos": "expression",
+    "level": "B2"
   }
 ]

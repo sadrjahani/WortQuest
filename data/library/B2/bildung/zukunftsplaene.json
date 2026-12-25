@@ -8,7 +8,12 @@
     "en": "school leaver",
     "tag": "B2 | Bildung & Berufsorientierung | Schulabschluss & Zukunftspläne | Grundwortschatz",
     "l": "b2-bildung-zukunftsplaene",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-fd1095644d",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Schulabgänger"
   },
   {
     "w": "die Auszeit, Auszeiten",
@@ -19,7 +24,12 @@
     "en": "break/time out",
     "tag": "B2 | Bildung & Berufsorientierung | Schulabschluss & Zukunftspläne | Grundwortschatz",
     "l": "b2-bildung-zukunftsplaene",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-730fe5bc47",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Auszeiten"
   },
   {
     "w": "der Notendurchschnitt, Notendurchschnitte",
@@ -30,7 +40,12 @@
     "en": "grade point average",
     "tag": "B2 | Bildung & Berufsorientierung | Schulabschluss & Zukunftspläne | Grundwortschatz",
     "l": "b2-bildung-zukunftsplaene",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-69811b2e38",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Notendurchschnitte"
   },
   {
     "w": "die Aufnahmeprüfung, Aufnahmeprüfungen",
@@ -41,7 +56,12 @@
     "en": "entrance exam",
     "tag": "B2 | Bildung & Berufsorientierung | Schulabschluss & Zukunftspläne | Grundwortschatz",
     "l": "b2-bildung-zukunftsplaene",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9e05402f05",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Aufnahmeprüfungen"
   },
   {
     "w": "der Studiengang, Studiengänge",
@@ -52,7 +72,12 @@
     "en": "degree programme/course of study",
     "tag": "B2 | Bildung & Berufsorientierung | Schulabschluss & Zukunftspläne | Grundwortschatz",
     "l": "b2-bildung-zukunftsplaene",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6f7892d5be",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Studiengänge"
   },
   {
     "w": "der Schulabschluss, Schulabschlüsse",
@@ -63,7 +88,12 @@
     "en": "school-leaving qualification",
     "tag": "B2 | Bildung & Berufsorientierung | Schulabschluss & Zukunftspläne | Grundwortschatz",
     "l": "b2-bildung-zukunftsplaene",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-25229d329e",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Schulabschlüsse"
   },
   {
     "w": "das Brückenjahr, Brückenjahre",
@@ -74,7 +104,12 @@
     "en": "bridging year",
     "tag": "B2 | Bildung & Berufsorientierung | Schulabschluss & Zukunftspläne | Erweiterter Wortschatz",
     "l": "b2-bildung-zukunftsplaene",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-91b6585191",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Brückenjahre"
   },
   {
     "w": "der Leistungsdruck (Sg.)",
@@ -85,7 +120,11 @@
     "en": "performance pressure",
     "tag": "B2 | Bildung & Berufsorientierung | Schulabschluss & Zukunftspläne | Erweiterter Wortschatz",
     "l": "b2-bildung-zukunftsplaene",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b3ca81ad64",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "einen Schulabschluss nachholen",
@@ -97,7 +136,10 @@
     "tag": "B2 | Bildung & Berufsorientierung | Schulabschluss & Zukunftspläne | Kollokationen",
     "l": "b2-bildung-zukunftsplaene",
     "sourceType": "library",
-    "coll": "einen Schulabschluss|nachholen"
+    "coll": "einen Schulabschluss|nachholen",
+    "id": "wq-e6254c139c",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "etwas in Betracht ziehen",
@@ -109,7 +151,13 @@
     "tag": "B2 | Bildung & Berufsorientierung | Schulabschluss & Zukunftspläne | Nomen-Verb-Verbindungen",
     "l": "b2-bildung-zukunftsplaene",
     "sourceType": "library",
-    "nvv": "etwas in Betracht|ziehen"
+    "nvv": "etwas in Betracht|ziehen",
+    "id": "wq-1429de205d",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Es bleibt jedem selbst überlassen, ob …",
@@ -120,7 +168,10 @@
     "en": "it is up to each person",
     "tag": "B2 | Bildung & Berufsorientierung | Schulabschluss & Zukunftspläne | Redemittel",
     "l": "b2-bildung-zukunftsplaene",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-fc1f87eba3",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Für … spricht, dass …",
@@ -131,7 +182,10 @@
     "en": "one argument in favour of … is that",
     "tag": "B2 | Bildung & Berufsorientierung | Schulabschluss & Zukunftspläne | Redemittel",
     "l": "b2-bildung-zukunftsplaene",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5fca544149",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "sinnvollerweise",
@@ -142,7 +196,10 @@
     "en": "sensibly",
     "tag": "B2 | Bildung & Berufsorientierung | Schulabschluss & Zukunftspläne | Wortbildung",
     "l": "b2-bildung-zukunftsplaene",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-4d7a1ee4df",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "ehe + Nebensatz",
@@ -153,7 +210,13 @@
     "en": "before",
     "tag": "B2 | Bildung & Berufsorientierung | Schulabschluss & Zukunftspläne | Grammatik im Kontext",
     "l": "b2-bildung-zukunftsplaene",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2bc955812c",
+    "pos": "other",
+    "level": "B2",
+    "grammar": [
+      "Nebensatz"
+    ]
   },
   {
     "w": "nachdem + Nebensatz",
@@ -164,7 +227,13 @@
     "en": "after",
     "tag": "B2 | Bildung & Berufsorientierung | Schulabschluss & Zukunftspläne | Grammatik im Kontext",
     "l": "b2-bildung-zukunftsplaene",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-15d8406851",
+    "pos": "other",
+    "level": "B2",
+    "grammar": [
+      "Nebensatz"
+    ]
   },
   {
     "w": "als + Nebensatz",
@@ -175,7 +244,13 @@
     "en": "when (past event)",
     "tag": "B2 | Bildung & Berufsorientierung | Schulabschluss & Zukunftspläne | Grammatik im Kontext",
     "l": "b2-bildung-zukunftsplaene",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-83d14893ad",
+    "pos": "other",
+    "level": "B2",
+    "grammar": [
+      "Nebensatz"
+    ]
   },
   {
     "w": "wenn + Nebensatz",
@@ -186,7 +261,13 @@
     "en": "whenever",
     "tag": "B2 | Bildung & Berufsorientierung | Schulabschluss & Zukunftspläne | Grammatik im Kontext",
     "l": "b2-bildung-zukunftsplaene",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b6d4ab3b92",
+    "pos": "other",
+    "level": "B2",
+    "grammar": [
+      "Nebensatz"
+    ]
   },
   {
     "w": "vor + Dat.",
@@ -197,6 +278,16 @@
     "en": "before",
     "tag": "B2 | Bildung & Berufsorientierung | Schulabschluss & Zukunftspläne | Grammatik im Kontext",
     "l": "b2-bildung-zukunftsplaene",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9466dd9870",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "vor",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: vor + Dativ"
+    ]
   }
 ]

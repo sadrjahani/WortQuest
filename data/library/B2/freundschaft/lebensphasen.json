@@ -8,7 +8,18 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Beziehungen & Lebensphasen | Grundwortschatz",
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
-    "def": "innerer Wunsch nach etwas Wichtigem"
+    "def": "innerer Wunsch nach etwas Wichtigem",
+    "id": "wq-90dc25a057",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "pattern": {
+      "preposition": "nach",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: nach + Dativ"
+    ]
   },
   {
     "w": "die Beziehung, Beziehungen zu + Dat.",
@@ -19,7 +30,18 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Beziehungen & Lebensphasen | Grundwortschatz",
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
-    "def": "persönliche Verbindung zu einem Menschen"
+    "def": "persönliche Verbindung zu einem Menschen",
+    "id": "wq-2a3806c846",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "pattern": {
+      "preposition": "zu",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: zu + Dativ"
+    ]
   },
   {
     "w": "der Lebensabschnitt, Lebensabschnitte",
@@ -30,7 +52,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Beziehungen & Lebensphasen | Grundwortschatz",
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
-    "def": "Teil des Lebens zwischen wichtigen Veränderungen"
+    "def": "Teil des Lebens zwischen wichtigen Veränderungen",
+    "id": "wq-1b7562f409",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Lebensabschnitte"
   },
   {
     "w": "die Lebensphase, Lebensphasen",
@@ -41,7 +68,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Beziehungen & Lebensphasen | Grundwortschatz",
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
-    "def": "Zeit im Leben mit bestimmten Bedürfnissen und Erfahrungen"
+    "def": "Zeit im Leben mit bestimmten Bedürfnissen und Erfahrungen",
+    "id": "wq-c64a9be528",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Lebensphasen"
   },
   {
     "w": "der Teenager, Teenager",
@@ -52,7 +84,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Beziehungen & Lebensphasen | Grundwortschatz",
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
-    "def": "Person zwischen dreizehn und neunzehn Jahren"
+    "def": "Person zwischen dreizehn und neunzehn Jahren",
+    "id": "wq-900e32395e",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Teenager"
   },
   {
     "w": "der Altersunterschied, Altersunterschiede",
@@ -63,7 +100,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Beziehungen & Lebensphasen | Grundwortschatz",
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
-    "def": "Abstand zwischen zwei Lebensaltern"
+    "def": "Abstand zwischen zwei Lebensaltern",
+    "id": "wq-740466cf8a",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Altersunterschiede"
   },
   {
     "w": "die Kindheit, Kindheiten (meist Sg.)",
@@ -74,7 +116,11 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Beziehungen & Lebensphasen | Grundwortschatz",
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
-    "def": "Zeit vor dem Jugendalter"
+    "def": "Zeit vor dem Jugendalter",
+    "id": "wq-f93bfc4953",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Jugend (Lebensphase, Sg.)",
@@ -85,7 +131,11 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Beziehungen & Lebensphasen | Grundwortschatz",
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
-    "def": "Zeit zwischen Kindheit und Erwachsensein"
+    "def": "Zeit zwischen Kindheit und Erwachsensein",
+    "id": "wq-28620cdfc9",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "das Erwachsenenalter (Sg.)",
@@ -96,7 +146,11 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Beziehungen & Lebensphasen | Grundwortschatz",
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
-    "def": "Lebenszeit nach der Jugend"
+    "def": "Lebenszeit nach der Jugend",
+    "id": "wq-c4315577fa",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "der Ruhestand (meist Sg.)",
@@ -107,7 +161,11 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Beziehungen & Lebensphasen | Grundwortschatz",
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
-    "def": "Lebensphase nach dem Ende der Berufstätigkeit"
+    "def": "Lebensphase nach dem Ende der Berufstätigkeit",
+    "id": "wq-4e30055af5",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "die Trennung, Trennungen",
@@ -118,7 +176,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Beziehungen & Lebensphasen | Grundwortschatz",
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
-    "def": "Ende einer Paarbeziehung"
+    "def": "Ende einer Paarbeziehung",
+    "id": "wq-e9f52e5952",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Trennungen"
   },
   {
     "w": "sich in + Akk. verlieben",
@@ -129,7 +192,18 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Beziehungen & Lebensphasen | Grundwortschatz",
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
-    "def": "romantische Gefühle für jemanden entwickeln"
+    "def": "romantische Gefühle für jemanden entwickeln",
+    "id": "wq-1033b44447",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "in",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: in + Akkusativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "sich mit + Dat. verloben",
@@ -140,7 +214,18 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Beziehungen & Lebensphasen | Grundwortschatz",
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
-    "def": "einander versprechen zu heiraten"
+    "def": "einander versprechen zu heiraten",
+    "id": "wq-aed341b10d",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "jdn. heiraten",
@@ -151,7 +236,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Beziehungen & Lebensphasen | Grundwortschatz",
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
-    "def": "mit jemandem eine Ehe eingehen"
+    "def": "mit jemandem eine Ehe eingehen",
+    "id": "wq-1e035667eb",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "mittlerweile",
@@ -162,7 +250,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Beziehungen & Lebensphasen | Erweiterter Wortschatz",
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
-    "def": "in der Zeit bis heute"
+    "def": "in der Zeit bis heute",
+    "id": "wq-365112b65a",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "mit + Dat. zusammenkommen (Paar)",
@@ -173,7 +264,17 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Beziehungen & Lebensphasen | Erweiterter Wortschatz",
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
-    "def": "eine Liebesbeziehung beginnen"
+    "def": "eine Liebesbeziehung beginnen",
+    "id": "wq-2563379799",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ"
+    ]
   },
   {
     "w": "der Einblick, Einblicke in + Akk.",
@@ -184,7 +285,18 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Beziehungen & Lebensphasen | Erweiterter Wortschatz",
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
-    "def": "erste oder begrenzte Kenntnis eines fremden Bereichs"
+    "def": "erste oder begrenzte Kenntnis eines fremden Bereichs",
+    "id": "wq-810d9e2ac4",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "pattern": {
+      "preposition": "in",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: in + Akkusativ"
+    ]
   },
   {
     "w": "der Übergang, Übergänge von + Dat. zu + Dat.",
@@ -195,7 +307,18 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Beziehungen & Lebensphasen | Erweiterter Wortschatz",
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
-    "def": "Wechsel zwischen zwei Phasen"
+    "def": "Wechsel zwischen zwei Phasen",
+    "id": "wq-1bc3b01646",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "pattern": {
+      "preposition": "von",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: von + Dativ"
+    ]
   },
   {
     "w": "für + Akk. sorgen (Fürsorge)",
@@ -206,7 +329,17 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Beziehungen & Lebensphasen | Erweiterter Wortschatz",
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
-    "def": "sich um das Wohl einer Person kümmern"
+    "def": "sich um das Wohl einer Person kümmern",
+    "id": "wq-f887723076",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "für",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: für + Akkusativ"
+    ]
   },
   {
     "w": "die Nähe (emotional, Sg.)",
@@ -217,7 +350,11 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Beziehungen & Lebensphasen | Erweiterter Wortschatz",
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
-    "def": "Gefühl einer engen persönlichen Verbindung"
+    "def": "Gefühl einer engen persönlichen Verbindung",
+    "id": "wq-a969bfadc0",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Distanz (emotional, Sg.)",
@@ -228,7 +365,11 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Beziehungen & Lebensphasen | Erweiterter Wortschatz",
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
-    "def": "innerer Abstand zwischen Menschen"
+    "def": "innerer Abstand zwischen Menschen",
+    "id": "wq-55b2242a48",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Fernbeziehung, Fernbeziehungen",
@@ -239,7 +380,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Beziehungen & Lebensphasen | Erweiterter Wortschatz",
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
-    "def": "Liebesbeziehung über eine große Entfernung"
+    "def": "Liebesbeziehung über eine große Entfernung",
+    "id": "wq-be1cc0a80f",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Fernbeziehungen"
   },
   {
     "w": "jdm. nahestehen",
@@ -250,7 +396,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Beziehungen & Lebensphasen | Erweiterter Wortschatz",
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
-    "def": "mit jemandem emotional eng verbunden sein"
+    "def": "mit jemandem emotional eng verbunden sein",
+    "id": "wq-13ac3e1bc0",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "sich von + Dat. trennen",
@@ -261,7 +410,18 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Beziehungen & Lebensphasen | Erweiterter Wortschatz",
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
-    "def": "eine Beziehung mit jemandem beenden"
+    "def": "eine Beziehung mit jemandem beenden",
+    "id": "wq-94c189c6c2",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "von",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: von + Dativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "sich von + Dat. scheiden lassen",
@@ -272,7 +432,18 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Beziehungen & Lebensphasen | Erweiterter Wortschatz",
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
-    "def": "die eigene Ehe rechtlich beenden lassen"
+    "def": "die eigene Ehe rechtlich beenden lassen",
+    "id": "wq-60106b1e4c",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "von",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: von + Dativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "sich auseinanderleben",
@@ -283,7 +454,13 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Beziehungen & Lebensphasen | Erweiterter Wortschatz",
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
-    "def": "mit der Zeit immer weniger miteinander teilen"
+    "def": "mit der Zeit immer weniger miteinander teilen",
+    "id": "wq-dd7219d812",
+    "pos": "verb",
+    "level": "B2",
+    "grammar": [
+      "reflexives Verb"
+    ]
   },
   {
     "w": "zwischen + Dat. und + Dat. hin- und hergerissen sein",
@@ -295,7 +472,10 @@
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
     "def": "sich zwischen zwei Wünschen kaum entscheiden können",
-    "coll": "zwischen + Dat. und + Dat. hin- und hergerissen|sein"
+    "coll": "zwischen + Dat. und + Dat. hin- und hergerissen|sein",
+    "id": "wq-a71f2ad166",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "sich aus den Augen verlieren",
@@ -307,7 +487,13 @@
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
     "def": "allmählich keinen Kontakt mehr haben",
-    "coll": "sich aus den Augen|verlieren"
+    "coll": "sich aus den Augen|verlieren",
+    "id": "wq-e34003c242",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "reflexives Verb"
+    ]
   },
   {
     "w": "eine Beziehung mit + Dat. haben",
@@ -319,7 +505,17 @@
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
     "def": "mit jemandem ein Paar sein",
-    "coll": "eine Beziehung mit + Dat.|haben"
+    "coll": "eine Beziehung mit + Dat.|haben",
+    "id": "wq-f7391b0967",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ"
+    ]
   },
   {
     "w": "den Kontakt zu + Dat. wieder aufnehmen",
@@ -331,7 +527,17 @@
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
     "def": "nach einer Pause wieder mit jemandem sprechen oder schreiben",
-    "coll": "den Kontakt zu + Dat. wieder|aufnehmen"
+    "coll": "den Kontakt zu + Dat. wieder|aufnehmen",
+    "id": "wq-dce226263f",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "zu",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: zu + Dativ"
+    ]
   },
   {
     "w": "den Kontakt zu + Dat. abbrechen",
@@ -343,7 +549,17 @@
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
     "def": "bewusst jede weitere Verbindung beenden",
-    "coll": "den Kontakt zu + Dat.|abbrechen"
+    "coll": "den Kontakt zu + Dat.|abbrechen",
+    "id": "wq-e00283a40f",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "zu",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: zu + Dativ"
+    ]
   },
   {
     "w": "Herzlichen Glückwunsch zu + Dat.!",
@@ -354,7 +570,17 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Beziehungen & Lebensphasen | Redemittel",
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
-    "def": "schriftlich oder mündlich zu einem Anlass gratulieren"
+    "def": "schriftlich oder mündlich zu einem Anlass gratulieren",
+    "id": "wq-874dea7ffd",
+    "pos": "expression",
+    "level": "B2",
+    "pattern": {
+      "preposition": "zu",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: zu + Dativ"
+    ]
   },
   {
     "w": "Für euren gemeinsamen Weg wünsche ich euch …",
@@ -365,7 +591,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Beziehungen & Lebensphasen | Redemittel",
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
-    "def": "einem Paar gute Wünsche mitgeben"
+    "def": "einem Paar gute Wünsche mitgeben",
+    "id": "wq-67b371d6c1",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Es ist lange her, dass …",
@@ -376,7 +605,10 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Beziehungen & Lebensphasen | Redemittel",
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
-    "def": "nach einer längeren Pause an ein gemeinsames Erlebnis erinnern"
+    "def": "nach einer längeren Pause an ein gemeinsames Erlebnis erinnern",
+    "id": "wq-18f99dff9c",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "die Partnerschaft, Partnerschaften",
@@ -387,7 +619,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Beziehungen & Lebensphasen | Wortbildung",
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
-    "def": "dauerhafte Beziehung zweier Menschen als Paar"
+    "def": "dauerhafte Beziehung zweier Menschen als Paar",
+    "id": "wq-41f16e87a2",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Partnerschaften"
   },
   {
     "w": "die Einsamkeit (Sg.)",
@@ -398,7 +635,11 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Beziehungen & Lebensphasen | Wortbildung",
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
-    "def": "schmerzhaftes Gefühl fehlender Verbundenheit"
+    "def": "schmerzhaftes Gefühl fehlender Verbundenheit",
+    "id": "wq-489df11683",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "zwar …, aber …",
@@ -409,6 +650,12 @@
     "tag": "B2 | Freundschaft & soziale Kontakte | Beziehungen & Lebensphasen | Grammatik im Kontext",
     "l": "b2-freundschaft-lebensphasen",
     "sourceType": "library",
-    "def": "eine Aussage durch einen Gegenpunkt ergänzen"
+    "def": "eine Aussage durch einen Gegenpunkt ergänzen",
+    "id": "wq-cb969c69c5",
+    "pos": "expression",
+    "level": "B2",
+    "grammar": [
+      "zweiteiliger Konnektor"
+    ]
   }
 ]

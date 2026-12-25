@@ -57,3 +57,5 @@ Before 1.8, the 1.7.5 public beta separates demo content from personal course im
 1.8.9 is a maintenance release: due-only schedule advancement, same-class quiz options, more forgiving typed-answer grading and shuffled quick start. Vocabulary is unchanged.
 
 1.9.0 unifies flashcard and game review with FSRS. A guided daily session is next.
+
+1.9.1 adds the guided daily session, simpler navigation and structured lexical fields. Regrouping the B2 topics remains open.

@@ -8,7 +8,11 @@
     "en": "oral report",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Grundwortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ba9bd40b8b",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "das Seminar, -e",
@@ -19,7 +23,11 @@
     "en": "seminar",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Grundwortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-7c11667fea",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "das Tutorium, Tutorien",
@@ -30,7 +38,12 @@
     "en": "tutorial",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Grundwortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-813977a5e9",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Tutorien"
   },
   {
     "w": "das Vorlesungsverzeichnis, -se",
@@ -41,7 +54,11 @@
     "en": "course catalog, lecture directory",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Grundwortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-06646660ed",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "der Arbeitsaufwand (Sg.)",
@@ -52,7 +69,11 @@
     "en": "workload, amount of work",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Grundwortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6018e8eb10",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "der Campus, Campus / Campusse",
@@ -63,7 +84,12 @@
     "en": "campus",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Grundwortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-84af54c8e8",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Campus"
   },
   {
     "w": "der Hörsaal, Hörsäle",
@@ -74,7 +100,12 @@
     "en": "lecture hall",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Grundwortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b8a0b1d32a",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Hörsäle"
   },
   {
     "w": "der Kommilitone, -n",
@@ -85,7 +116,11 @@
     "en": "fellow student (male)",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Grundwortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-bef9c912b8",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "der Stoff (hier Sg.)",
@@ -96,7 +131,11 @@
     "en": "course material",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Grundwortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b57f1914e0",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "der Vortrag, Vorträge",
@@ -107,7 +146,12 @@
     "en": "talk",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Grundwortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-8d59afd565",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Vorträge"
   },
   {
     "w": "der/die Studierende, Pl. die Studierenden",
@@ -118,7 +162,10 @@
     "en": "student",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Grundwortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e5222758e3",
+    "pos": "noun",
+    "level": "B2"
   },
   {
     "w": "die Betreuung (Sg.)",
@@ -129,7 +176,11 @@
     "en": "support, supervision",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Grundwortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-13dbd16101",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Dozentin, -nen / der Dozent, -en",
@@ -140,7 +191,11 @@
     "en": "lecturer",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Grundwortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2e4a8f9823",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Einführungsveranstaltung, -en",
@@ -151,7 +206,11 @@
     "en": "orientation session",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Grundwortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-8d78c2101a",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Exkursion, -en",
@@ -162,7 +221,11 @@
     "en": "field trip",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Grundwortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1e11d62509",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Kommilitonin, -nen",
@@ -173,7 +236,11 @@
     "en": "fellow student (female)",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Grundwortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9b47408e11",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Lehrveranstaltung, -en",
@@ -184,7 +251,11 @@
     "en": "course, class",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Grundwortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5b68cb83cc",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Lernplattform, -en",
@@ -195,7 +266,11 @@
     "en": "learning platform",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Grundwortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-86a2d5fb6b",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Professorin, -nen / der Professor, -en",
@@ -206,7 +281,11 @@
     "en": "professor",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Grundwortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-011f20667d",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Rückmeldung, -en (Studium)",
@@ -217,7 +296,11 @@
     "en": "re-registration",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Grundwortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ce6a4b8d2b",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Semesterferien (Pl.)",
@@ -228,7 +311,11 @@
     "en": "semester break",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Grundwortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5367510ab9",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Sprechstunde, -n",
@@ -239,7 +326,11 @@
     "en": "office hours",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Grundwortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-93797d6ed4",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Vorlesung, -en",
@@ -250,7 +341,11 @@
     "en": "lecture",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Grundwortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-4f4939bffb",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Warteliste, Wartelisten",
@@ -261,7 +356,12 @@
     "en": "waiting list",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Grundwortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-4f61596eb7",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Wartelisten"
   },
   {
     "w": "die Übung, -en",
@@ -272,7 +372,11 @@
     "en": "practical class",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Grundwortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-353eaaca2f",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "anwenden",
@@ -283,7 +387,13 @@
     "en": "apply",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d90ddc6fa1",
+    "pos": "verb",
+    "level": "B2",
+    "grammar": [
+      "trennbares Verb"
+    ]
   },
   {
     "w": "begrüßenswert",
@@ -294,7 +404,10 @@
     "en": "welcome, desirable",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-29a4f117cd",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "beraten",
@@ -305,7 +418,10 @@
     "en": "advise",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d78ebb803a",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "berücksichtigen",
@@ -316,7 +432,10 @@
     "en": "take into account",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-dd89f170da",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "bestehen in + Dat.",
@@ -327,7 +446,17 @@
     "en": "consist in",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-99c4a6abdb",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "in",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: in + Dativ"
+    ]
   },
   {
     "w": "das Lehrvideo, -s",
@@ -338,7 +467,11 @@
     "en": "instructional video",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-164d6c64ec",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "der Standpunkt, -e",
@@ -349,7 +482,11 @@
     "en": "viewpoint",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-41c100c32c",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "der Studienalltag (Sg.)",
@@ -360,7 +497,11 @@
     "en": "everyday university life",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-926c130ebc",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "der Verbesserungsbedarf (Sg.)",
@@ -371,7 +512,11 @@
     "en": "room for improvement",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-dbd7e154b2",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "der/die Lehrende, Pl. die Lehrenden",
@@ -382,7 +527,10 @@
     "en": "instructor",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-61916bb365",
+    "pos": "noun",
+    "level": "B2"
   },
   {
     "w": "die Anlaufstelle, -n",
@@ -393,7 +541,11 @@
     "en": "point of contact",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-47e61fe74b",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Anwesenheitspflicht, Anwesenheitspflichten",
@@ -404,7 +556,12 @@
     "en": "compulsory attendance",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-4cc2ae0491",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Anwesenheitspflichten"
   },
   {
     "w": "die Aufzeichnung, Aufzeichnungen",
@@ -415,7 +572,12 @@
     "en": "recording",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-60bc607b47",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Aufzeichnungen"
   },
   {
     "w": "die Digitalisierung (Sg.)",
@@ -426,7 +588,11 @@
     "en": "digitalisation",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-660ac4500e",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Einführung, -en",
@@ -437,7 +603,11 @@
     "en": "introduction",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-95f2512a0c",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Fertigkeit, -en",
@@ -448,7 +618,11 @@
     "en": "skill",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-7bb65f9dd1",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Grundlage, -n",
@@ -459,7 +633,11 @@
     "en": "basis, foundation",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2c58aa473d",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Präsenzphase, -n",
@@ -470,7 +648,11 @@
     "en": "in-person phase",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-644440a158",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Studierendenschaft, -en",
@@ -481,7 +663,11 @@
     "en": "student body",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-10eede9d56",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die technische Ausstattung, -en",
@@ -492,7 +678,11 @@
     "en": "technical equipment",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-4519b2afb2",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Wissensvermittlung (Sg.)",
@@ -503,7 +693,11 @@
     "en": "knowledge transfer",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e467de00e7",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Zuständigkeit, -en",
@@ -514,7 +708,11 @@
     "en": "responsibility, jurisdiction",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-eef5f9e6de",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "festlegen",
@@ -525,7 +723,13 @@
     "en": "determine, establish",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1f4849b94c",
+    "pos": "verb",
+    "level": "B2",
+    "grammar": [
+      "trennbares Verb"
+    ]
   },
   {
     "w": "ins Gewicht fallen",
@@ -536,7 +740,10 @@
     "en": "carry weight",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-860b0f63f7",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "jdm. schwerfallen",
@@ -547,7 +754,10 @@
     "en": "find difficult",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ef8ba28727",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "mitschreiben",
@@ -558,7 +768,10 @@
     "en": "take notes",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-43026c35fc",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "nachfragen bei + Dat.",
@@ -569,7 +782,17 @@
     "en": "ask for clarification",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-27eec10cfb",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "bei",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: bei + Dativ"
+    ]
   },
   {
     "w": "reagieren auf + Akk.",
@@ -580,7 +803,17 @@
     "en": "respond to",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3a43128fad",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: auf + Akkusativ"
+    ]
   },
   {
     "w": "sich (Dat.) den Stoff erschließen",
@@ -591,7 +824,13 @@
     "en": "work through the material",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a08abd3298",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "reflexives Verb"
+    ]
   },
   {
     "w": "sich (Dat.) etw. aneignen",
@@ -602,7 +841,14 @@
     "en": "acquire, learn",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-be4fc84436",
+    "pos": "verb",
+    "level": "B2",
+    "grammar": [
+      "reflexives Verb",
+      "trennbares Verb"
+    ]
   },
   {
     "w": "sich (Dat.) etw. erarbeiten",
@@ -613,7 +859,13 @@
     "en": "acquire through effort, work out",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-aba1887efc",
+    "pos": "verb",
+    "level": "B2",
+    "grammar": [
+      "reflexives Verb"
+    ]
   },
   {
     "w": "sich beschäftigen mit (+ Dat.)",
@@ -624,7 +876,10 @@
     "en": "deal with, study",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b5ffbf2d7e",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "sich beteiligen an + Dat.",
@@ -635,7 +890,17 @@
     "en": "participate in",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e0f6dbae25",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "an",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: an + Dativ"
+    ]
   },
   {
     "w": "sich für + Akk. zurückmelden",
@@ -646,7 +911,18 @@
     "en": "re-register",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6fce87c910",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "für",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: für + Akkusativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "sich mit + Dat. überschneiden",
@@ -657,7 +933,18 @@
     "en": "overlap with",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-62228ed572",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "sich schwertun mit + Dat.",
@@ -668,7 +955,17 @@
     "en": "struggle with",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-41e960ad15",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: mit + Dativ"
+    ]
   },
   {
     "w": "umfangreich",
@@ -679,7 +976,10 @@
     "en": "extensive",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-bf8834d258",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "verpflichtend",
@@ -690,7 +990,10 @@
     "en": "mandatory",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2eeec56951",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "vorgesehen für + Akk.",
@@ -701,7 +1004,17 @@
     "en": "intended for",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-39262f1750",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "für",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: für + Akkusativ"
+    ]
   },
   {
     "w": "vorlesungsfrei",
@@ -712,7 +1025,10 @@
     "en": "lecture-free",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a9af31a6d7",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "an einer Exkursion teilnehmen",
@@ -724,7 +1040,10 @@
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Kollokationen",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library",
-    "coll": "an einer Exkursion|teilnehmen"
+    "coll": "an einer Exkursion|teilnehmen",
+    "id": "wq-96ad8394c0",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "an Projekten teilnehmen",
@@ -736,7 +1055,10 @@
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Kollokationen",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library",
-    "coll": "an Projekten|teilnehmen"
+    "coll": "an Projekten|teilnehmen",
+    "id": "wq-41e75a0924",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "Argumente austauschen",
@@ -748,7 +1070,10 @@
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Kollokationen",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library",
-    "coll": "Argumente|austauschen"
+    "coll": "Argumente|austauschen",
+    "id": "wq-0c1f361bf1",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Belastungen bewältigen",
@@ -760,7 +1085,10 @@
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Kollokationen",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library",
-    "coll": "Belastungen|bewältigen"
+    "coll": "Belastungen|bewältigen",
+    "id": "wq-7eefd2549c",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "ein Fach belegen",
@@ -772,7 +1100,10 @@
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Kollokationen",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library",
-    "coll": "ein Fach|belegen"
+    "coll": "ein Fach|belegen",
+    "id": "wq-f0bc74bb10",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "ein Referat halten",
@@ -784,7 +1115,10 @@
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Kollokationen",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library",
-    "coll": "ein Referat|halten"
+    "coll": "ein Referat|halten",
+    "id": "wq-7e2b54ece7",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "ein Seminar belegen",
@@ -796,7 +1130,10 @@
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Kollokationen",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library",
-    "coll": "ein Seminar|belegen"
+    "coll": "ein Seminar|belegen",
+    "id": "wq-108db80843",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "eine Lösung für + Akk. finden",
@@ -808,7 +1145,17 @@
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Kollokationen",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library",
-    "coll": "eine Lösung für + Akk.|finden"
+    "coll": "eine Lösung für + Akk.|finden",
+    "id": "wq-0346c544f9",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "für",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: für + Akkusativ"
+    ]
   },
   {
     "w": "einer Lehrveranstaltung folgen (Dat.)",
@@ -819,7 +1166,10 @@
     "en": "follow a class",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Kollokationen",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-920f5e0f8f",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "etw. in die Praxis umsetzen",
@@ -831,7 +1181,10 @@
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Kollokationen",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library",
-    "coll": "etw. in die Praxis|umsetzen"
+    "coll": "etw. in die Praxis|umsetzen",
+    "id": "wq-ed5ed7cdf7",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "Herausforderungen mit sich bringen",
@@ -843,7 +1196,10 @@
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Kollokationen",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library",
-    "coll": "Herausforderungen mit sich|bringen"
+    "coll": "Herausforderungen mit sich|bringen",
+    "id": "wq-6bb778b495",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Informationen abrufen",
@@ -855,7 +1211,10 @@
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Kollokationen",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library",
-    "coll": "Informationen|abrufen"
+    "coll": "Informationen|abrufen",
+    "id": "wq-d78c8754f4",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Kenntnisse erweitern",
@@ -867,7 +1226,10 @@
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Kollokationen",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library",
-    "coll": "Kenntnisse|erweitern"
+    "coll": "Kenntnisse|erweitern",
+    "id": "wq-7ea3c4f6d3",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Kenntnisse vermitteln",
@@ -879,7 +1241,10 @@
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Kollokationen",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library",
-    "coll": "Kenntnisse|vermitteln"
+    "coll": "Kenntnisse|vermitteln",
+    "id": "wq-208016c4f6",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Kenntnisse vertiefen",
@@ -891,7 +1256,10 @@
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Kollokationen",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library",
-    "coll": "Kenntnisse|vertiefen"
+    "coll": "Kenntnisse|vertiefen",
+    "id": "wq-067d7ad47c",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "seinen Stundenplan zusammenstellen",
@@ -903,7 +1271,10 @@
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Kollokationen",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library",
-    "coll": "seinen Stundenplan|zusammenstellen"
+    "coll": "seinen Stundenplan|zusammenstellen",
+    "id": "wq-40ae7ef9dc",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "sich (Dat.) die Zeit einteilen",
@@ -915,7 +1286,13 @@
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Kollokationen",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library",
-    "coll": "sich (Dat.) die Zeit|einteilen"
+    "coll": "sich (Dat.) die Zeit|einteilen",
+    "id": "wq-048b59ebd0",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "reflexives Verb"
+    ]
   },
   {
     "w": "sich (Dat.) theoretische Grundlagen aneignen",
@@ -927,7 +1304,13 @@
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Kollokationen",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library",
-    "coll": "sich (Dat.) theoretische Grundlagen|aneignen"
+    "coll": "sich (Dat.) theoretische Grundlagen|aneignen",
+    "id": "wq-71ea3718bd",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "reflexives Verb"
+    ]
   },
   {
     "w": "Studieninhalte zusammenfassen",
@@ -939,7 +1322,10 @@
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Kollokationen",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library",
-    "coll": "Studieninhalte|zusammenfassen"
+    "coll": "Studieninhalte|zusammenfassen",
+    "id": "wq-582df55586",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "über Kenntnisse verfügen",
@@ -951,7 +1337,10 @@
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Kollokationen",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library",
-    "coll": "über Kenntnisse|verfügen"
+    "coll": "über Kenntnisse|verfügen",
+    "id": "wq-147abd791a",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "Auskunft über + Akk. geben",
@@ -963,7 +1352,18 @@
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Nomen-Verb-Verbindungen",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library",
-    "nvv": "Auskunft über + Akk.|geben"
+    "nvv": "Auskunft über + Akk.|geben",
+    "id": "wq-dba391a776",
+    "pos": "expression",
+    "level": "B2",
+    "pattern": {
+      "preposition": "über",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: über + Akkusativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Beachtung finden",
@@ -975,7 +1375,13 @@
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Nomen-Verb-Verbindungen",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library",
-    "nvv": "Beachtung|finden"
+    "nvv": "Beachtung|finden",
+    "id": "wq-93d11c2470",
+    "pos": "expression",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "eine Belastung darstellen",
@@ -987,7 +1393,13 @@
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Nomen-Verb-Verbindungen",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library",
-    "nvv": "eine Belastung|darstellen"
+    "nvv": "eine Belastung|darstellen",
+    "id": "wq-b1af90e1da",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "eine Meinung vertreten",
@@ -999,7 +1411,13 @@
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Nomen-Verb-Verbindungen",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library",
-    "nvv": "eine Meinung|vertreten"
+    "nvv": "eine Meinung|vertreten",
+    "id": "wq-f22314685e",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "eine Vereinbarung mit + Dat. über + Akk. treffen",
@@ -1011,7 +1429,18 @@
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Nomen-Verb-Verbindungen",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library",
-    "nvv": "eine Vereinbarung mit + Dat. über + Akk.|treffen"
+    "nvv": "eine Vereinbarung mit + Dat. über + Akk.|treffen",
+    "id": "wq-9e91c0a8e6",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Einfluss auf + Akk. haben",
@@ -1023,7 +1452,18 @@
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Nomen-Verb-Verbindungen",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library",
-    "nvv": "Einfluss auf + Akk.|haben"
+    "nvv": "Einfluss auf + Akk.|haben",
+    "id": "wq-3fcf027c9f",
+    "pos": "expression",
+    "level": "B2",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: auf + Akkusativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "etw. in Anspruch nehmen",
@@ -1035,7 +1475,13 @@
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Nomen-Verb-Verbindungen",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library",
-    "nvv": "etw. in Anspruch|nehmen"
+    "nvv": "etw. in Anspruch|nehmen",
+    "id": "wq-71267f37d4",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "etw. infrage stellen / in Frage stellen",
@@ -1047,7 +1493,13 @@
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Nomen-Verb-Verbindungen",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library",
-    "nvv": "etw. infrage|stellen"
+    "nvv": "etw. infrage|stellen",
+    "id": "wq-b1eae97c98",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "jdm. eine Frage stellen",
@@ -1059,7 +1511,13 @@
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Nomen-Verb-Verbindungen",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library",
-    "nvv": "jdm. eine Frage|stellen"
+    "nvv": "jdm. eine Frage|stellen",
+    "id": "wq-07cc294de5",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Maßnahmen ergreifen",
@@ -1071,7 +1529,13 @@
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Nomen-Verb-Verbindungen",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library",
-    "nvv": "Maßnahmen|ergreifen"
+    "nvv": "Maßnahmen|ergreifen",
+    "id": "wq-5fbe85dfff",
+    "pos": "expression",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "seine Meinung äußern",
@@ -1083,7 +1547,13 @@
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Nomen-Verb-Verbindungen",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library",
-    "nvv": "seine Meinung|äußern"
+    "nvv": "seine Meinung|äußern",
+    "id": "wq-1ec0a0f71e",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "sich (Dat.) Gedanken machen über (+ Akk.)",
@@ -1094,7 +1564,13 @@
     "en": "give thought to",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Nomen-Verb-Verbindungen",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1bb0ec10d6",
+    "pos": "other",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Verantwortung für + Akk. tragen",
@@ -1106,7 +1582,18 @@
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Nomen-Verb-Verbindungen",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library",
-    "nvv": "Verantwortung für + Akk.|tragen"
+    "nvv": "Verantwortung für + Akk.|tragen",
+    "id": "wq-ac54cf1e95",
+    "pos": "expression",
+    "level": "B2",
+    "pattern": {
+      "preposition": "für",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: für + Akkusativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "zum Einsatz kommen",
@@ -1118,7 +1605,13 @@
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Nomen-Verb-Verbindungen",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library",
-    "nvv": "zum Einsatz|kommen"
+    "nvv": "zum Einsatz|kommen",
+    "id": "wq-082493fc1c",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "zur Diskussion stehen",
@@ -1130,7 +1623,13 @@
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Nomen-Verb-Verbindungen",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
     "sourceType": "library",
-    "nvv": "zur Diskussion|stehen"
+    "nvv": "zur Diskussion|stehen",
+    "id": "wq-2e92d31ca1",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "ganz deiner Meinung sein",
@@ -1141,7 +1640,10 @@
     "en": "agree completely",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Redemittel",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-7378a053ba",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "Ich bin nicht sicher, ob …",
@@ -1152,7 +1654,10 @@
     "en": "I’m not sure whether …",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Redemittel",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-742a95a352",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "in Bezug auf + Akk.",
@@ -1163,7 +1668,17 @@
     "en": "with regard to",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Redemittel",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a7a5b140a1",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: auf + Akkusativ"
+    ]
   },
   {
     "w": "In diesem Punkt kann ich dir nicht zustimmen.",
@@ -1174,7 +1689,10 @@
     "en": "I disagree on this point",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Redemittel",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-7f3d2293e6",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Was … betrifft, … (+ Akk.)",
@@ -1185,7 +1703,10 @@
     "en": "as far as … is concerned",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Redemittel",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-748283868b",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Wenn ich Sie richtig verstanden habe, …",
@@ -1196,7 +1717,10 @@
     "en": "If I understood you correctly, …",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Redemittel",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a299180967",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Wie sind Sie mit … zurechtgekommen?",
@@ -1207,7 +1731,10 @@
     "en": "how did you manage …?",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Redemittel",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-8fe2ba72f4",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "anspruchslos",
@@ -1218,7 +1745,10 @@
     "en": "undemanding, modest",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Wortbildung",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b8fb69022f",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "asynchron",
@@ -1229,7 +1759,10 @@
     "en": "asynchronous",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Wortbildung",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f4a32d91df",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "atypisch",
@@ -1240,7 +1773,10 @@
     "en": "atypical, unusual",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Wortbildung",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6f1314f266",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "desillusioniert",
@@ -1251,7 +1787,10 @@
     "en": "disillusioned, disenchanted",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Wortbildung",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2ad9c69079",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "mühelos",
@@ -1262,7 +1801,10 @@
     "en": "effortless, easily",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Wortbildung",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-69c4cef6e3",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "nonverbal",
@@ -1273,7 +1815,10 @@
     "en": "nonverbal",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Wortbildung",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-12ceb64077",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "unübertroffen",
@@ -1284,7 +1829,10 @@
     "en": "unsurpassed, unrivaled",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Wortbildung",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1c49e1027c",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "vertiefen",
@@ -1295,7 +1843,10 @@
     "en": "deepen, intensify",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Wortfamilien",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-77041eac49",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "deshalb",
@@ -1306,7 +1857,10 @@
     "en": "therefore",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Grammatik im Kontext",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f80b9e2ebb",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "im Anschluss an + Akk.",
@@ -1317,7 +1871,17 @@
     "en": "following",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Grammatik im Kontext",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e2edc06fa4",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "an",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: an + Akkusativ"
+    ]
   },
   {
     "w": "so / derartig …, dass …",
@@ -1328,7 +1892,10 @@
     "en": "so … that",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Grammatik im Kontext",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2d592cac9f",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "sodass / so dass",
@@ -1339,6 +1906,9 @@
     "en": "so that, with the result that",
     "tag": "B2 | Studium & Hochschule | Lehrveranstaltungen & Studienalltag | Grammatik im Kontext",
     "l": "b2-studium-hochschule-lehrveranstaltungen-studienalltag",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-20f79154f7",
+    "pos": "other",
+    "level": "B2"
   }
 ]

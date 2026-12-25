@@ -8,7 +8,11 @@
     "en": "dual vocational training",
     "tag": "B2 | Bildung & Berufsorientierung | Ausbildung & berufliche Qualifizierung | Grundwortschatz",
     "l": "b2-bildung-ausbildung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-00cd1c3cfb",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Berufsschule, Berufsschulen",
@@ -19,7 +23,12 @@
     "en": "vocational school",
     "tag": "B2 | Bildung & Berufsorientierung | Ausbildung & berufliche Qualifizierung | Grundwortschatz",
     "l": "b2-bildung-ausbildung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-db3f699c83",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Berufsschulen"
   },
   {
     "w": "die Weiterbildung, Weiterbildungen",
@@ -30,7 +39,12 @@
     "en": "further training",
     "tag": "B2 | Bildung & Berufsorientierung | Ausbildung & berufliche Qualifizierung | Grundwortschatz",
     "l": "b2-bildung-ausbildung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-0222dc93a7",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Weiterbildungen"
   },
   {
     "w": "die Ausbildungsvergütung, Ausbildungsvergütungen",
@@ -41,7 +55,12 @@
     "en": "apprentice pay",
     "tag": "B2 | Bildung & Berufsorientierung | Ausbildung & berufliche Qualifizierung | Grundwortschatz",
     "l": "b2-bildung-ausbildung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-29d7d095c0",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Ausbildungsvergütungen"
   },
   {
     "w": "zu + Dat. berechtigt sein",
@@ -52,7 +71,17 @@
     "en": "to be entitled",
     "tag": "B2 | Bildung & Berufsorientierung | Ausbildung & berufliche Qualifizierung | Erweiterter Wortschatz",
     "l": "b2-bildung-ausbildung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-55e8c9566c",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "zu",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: zu + Dativ"
+    ]
   },
   {
     "w": "der Ausbildungsbetrieb, Ausbildungsbetriebe",
@@ -63,7 +92,12 @@
     "en": "training company",
     "tag": "B2 | Bildung & Berufsorientierung | Ausbildung & berufliche Qualifizierung | Wortfamilien",
     "l": "b2-bildung-ausbildung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1abdc1a40d",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Ausbildungsbetriebe"
   },
   {
     "w": "der Auszubildende / die Auszubildende, die Auszubildenden",
@@ -74,7 +108,11 @@
     "en": "apprentice",
     "tag": "B2 | Bildung & Berufsorientierung | Ausbildung & berufliche Qualifizierung | Wortfamilien",
     "l": "b2-bildung-ausbildung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3cb874029a",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "der Ausbilder, Ausbilder / die Ausbilderin, Ausbilderinnen",
@@ -85,7 +123,12 @@
     "en": "vocational trainer",
     "tag": "B2 | Bildung & Berufsorientierung | Ausbildung & berufliche Qualifizierung | Wortfamilien",
     "l": "b2-bildung-ausbildung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-72c4f0f7c1",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Ausbilder"
   },
   {
     "w": "jdn. zu + Dat. ausbilden",
@@ -96,7 +139,17 @@
     "en": "train someone as",
     "tag": "B2 | Bildung & Berufsorientierung | Ausbildung & berufliche Qualifizierung | Wortfamilien",
     "l": "b2-bildung-ausbildung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-7e2c29207e",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "zu",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: zu + Dativ"
+    ]
   },
   {
     "w": "Kenntnisse anwenden",
@@ -108,7 +161,10 @@
     "tag": "B2 | Bildung & Berufsorientierung | Ausbildung & berufliche Qualifizierung | Kollokationen",
     "l": "b2-bildung-ausbildung",
     "sourceType": "library",
-    "coll": "Kenntnisse|anwenden"
+    "coll": "Kenntnisse|anwenden",
+    "id": "wq-9b2adf0345",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Wissen erwerben",
@@ -120,7 +176,10 @@
     "tag": "B2 | Bildung & Berufsorientierung | Ausbildung & berufliche Qualifizierung | Kollokationen",
     "l": "b2-bildung-ausbildung",
     "sourceType": "library",
-    "coll": "Wissen|erwerben"
+    "coll": "Wissen|erwerben",
+    "id": "wq-d896d39eee",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "eine Ausbildung absolvieren",
@@ -132,7 +191,10 @@
     "tag": "B2 | Bildung & Berufsorientierung | Ausbildung & berufliche Qualifizierung | Kollokationen",
     "l": "b2-bildung-ausbildung",
     "sourceType": "library",
-    "coll": "eine Ausbildung|absolvieren"
+    "coll": "eine Ausbildung|absolvieren",
+    "id": "wq-470e65c74d",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "vergleichsweise",
@@ -143,7 +205,10 @@
     "en": "comparatively/relatively",
     "tag": "B2 | Bildung & Berufsorientierung | Ausbildung & berufliche Qualifizierung | Wortbildung",
     "l": "b2-bildung-ausbildung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-faa69e8ec4",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "während + Nebensatz",
@@ -154,7 +219,13 @@
     "en": "while",
     "tag": "B2 | Bildung & Berufsorientierung | Ausbildung & berufliche Qualifizierung | Grammatik im Kontext",
     "l": "b2-bildung-ausbildung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-db8a3f2daf",
+    "pos": "other",
+    "level": "B2",
+    "grammar": [
+      "Nebensatz"
+    ]
   },
   {
     "w": "bevor + Nebensatz",
@@ -165,6 +236,12 @@
     "en": "before",
     "tag": "B2 | Bildung & Berufsorientierung | Ausbildung & berufliche Qualifizierung | Grammatik im Kontext",
     "l": "b2-bildung-ausbildung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c8a2e52116",
+    "pos": "other",
+    "level": "B2",
+    "grammar": [
+      "Nebensatz"
+    ]
   }
 ]

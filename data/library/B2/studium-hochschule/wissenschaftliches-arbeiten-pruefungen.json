@@ -8,7 +8,12 @@
     "en": "final exam",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Grundwortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b55b50a536",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Examina"
   },
   {
     "w": "das Prüfungsamt, Prüfungsämter",
@@ -19,7 +24,12 @@
     "en": "examinations office",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Grundwortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a8f1de0591",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Prüfungsämter"
   },
   {
     "w": "der Aufsatz, Aufsätze",
@@ -30,7 +40,12 @@
     "en": "essay, article",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Grundwortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-64e3184af6",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Aufsätze"
   },
   {
     "w": "der Leistungspunkt, -e (ECTS)",
@@ -41,7 +56,11 @@
     "en": "ECTS credit",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Grundwortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-71a4739a17",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "die Abgabefrist, Abgabefristen",
@@ -52,7 +71,12 @@
     "en": "submission deadline",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Grundwortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-11e66ce072",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Abgabefristen"
   },
   {
     "w": "die Abschlussarbeit, -en",
@@ -63,7 +87,11 @@
     "en": "thesis",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Grundwortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5008411251",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Abschlussprüfung, -en",
@@ -74,7 +102,11 @@
     "en": "final examination",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Grundwortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-cd3fd8ed08",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Dissertation, -en",
@@ -85,7 +117,11 @@
     "en": "doctoral dissertation",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Grundwortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-27612139da",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Doktorarbeit, -en",
@@ -96,7 +132,11 @@
     "en": "doctoral thesis",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Grundwortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b42ed0fb67",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Facharbeit, -en",
@@ -107,7 +147,11 @@
     "en": "specialist paper, research paper",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Grundwortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6bf27e8d53",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Fachliteratur (Sg.)",
@@ -118,7 +162,11 @@
     "en": "specialist literature, academic literature",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Grundwortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2f37258213",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Forschungsfrage, -n",
@@ -129,7 +177,11 @@
     "en": "research question",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Grundwortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-cc7068e598",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Gliederung, -en",
@@ -140,7 +192,11 @@
     "en": "outline, structure",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Grundwortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2109d3d024",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Hausarbeit, -en",
@@ -151,7 +207,11 @@
     "en": "term paper",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Grundwortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e8d42550c6",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Klausur, -en",
@@ -162,7 +222,11 @@
     "en": "written exam",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Grundwortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-20a693bafe",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Prüfung, -en",
@@ -173,7 +237,11 @@
     "en": "examination",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Grundwortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-03b690c320",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Prüfungsordnung, -en",
@@ -184,7 +252,11 @@
     "en": "examination regulations",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Grundwortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6b8eaa051b",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Quellenangabe, -n",
@@ -195,7 +267,11 @@
     "en": "source reference",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Grundwortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-56e6f45e2a",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Seminararbeit, -en",
@@ -206,7 +282,11 @@
     "en": "seminar paper, term paper",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Grundwortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-69f9d1d54d",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Studienleistung, -en",
@@ -217,7 +297,11 @@
     "en": "academic achievement",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Grundwortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2a79a50178",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "wissenschaftlich",
@@ -228,7 +312,10 @@
     "en": "scientific, academic",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Grundwortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-4f95497c01",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "absolvieren",
@@ -239,7 +326,10 @@
     "en": "complete, undertake",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-8516ed433f",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "anerkennen",
@@ -250,7 +340,13 @@
     "en": "recognise",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-63d3f531d9",
+    "pos": "verb",
+    "level": "B2",
+    "grammar": [
+      "trennbares Verb"
+    ]
   },
   {
     "w": "das Literaturverzeichnis, -se",
@@ -261,7 +357,11 @@
     "en": "bibliography",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-cbe66550ae",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "das Plagiat, -e",
@@ -272,7 +372,11 @@
     "en": "plagiarised work",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d951b752dd",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "der Absatz, Absätze",
@@ -283,7 +387,12 @@
     "en": "paragraph",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b030ed86f6",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Absätze"
   },
   {
     "w": "der Fachaufsatz, Fachaufsätze",
@@ -294,7 +403,12 @@
     "en": "specialist article",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-cda00c23cd",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Fachaufsätze"
   },
   {
     "w": "der Prüfungsstress (Sg.)",
@@ -305,7 +419,11 @@
     "en": "exam stress",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a75531770c",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "der Zweitversuch, Zweitversuche",
@@ -316,7 +434,12 @@
     "en": "second attempt",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-fd1e305484",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Zweitversuche"
   },
   {
     "w": "die Anerkennung, -en",
@@ -327,7 +450,11 @@
     "en": "recognition",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-13060e6fb5",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Berechnung, -en",
@@ -338,7 +465,11 @@
     "en": "calculation",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-339eabd985",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Forschung (Sg.)",
@@ -349,7 +480,11 @@
     "en": "research",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-81077c489b",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Punktzahl, -en",
@@ -360,7 +495,11 @@
     "en": "score",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-0927b1c2ae",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Zwischenüberschrift, -en",
@@ -371,7 +510,11 @@
     "en": "subheading",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-26040ca2aa",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "etw. in eigenen Worten wiedergeben",
@@ -382,7 +525,10 @@
     "en": "restate in one’s own words",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b0fe2479c8",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "etw. paraphrasieren",
@@ -393,7 +539,10 @@
     "en": "paraphrase",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-06e9f69947",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "formulieren",
@@ -404,7 +553,10 @@
     "en": "formulate",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-8d100144c1",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "herausschreiben",
@@ -415,7 +567,10 @@
     "en": "extract in writing",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-414bd492b0",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "jdm. etw. auf + Akk. anrechnen",
@@ -426,7 +581,17 @@
     "en": "credit something towards a degree",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5d6668ee75",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: auf + Akkusativ"
+    ]
   },
   {
     "w": "recherchieren zu (+ Dat.)",
@@ -437,7 +602,10 @@
     "en": "research information",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3a760846c2",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "relevant für (+ Akk.)",
@@ -448,7 +616,10 @@
     "en": "relevant, significant",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-35783936fb",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "seriös",
@@ -459,7 +630,10 @@
     "en": "reputable",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-fa29c3417d",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "sich zu + Dat. anmelden",
@@ -470,7 +644,18 @@
     "en": "register for",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-cc856b4884",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "zu",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: zu + Dativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "verfassen",
@@ -481,7 +666,10 @@
     "en": "write, compose",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-fd205a35ac",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "von + Dat. zurücktreten",
@@ -492,7 +680,17 @@
     "en": "withdraw from",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a154d9a44f",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "von",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: von + Dativ"
+    ]
   },
   {
     "w": "zitieren",
@@ -503,7 +701,10 @@
     "en": "quote",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-26dafa4331",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "zusammenfassen",
@@ -514,7 +715,10 @@
     "en": "summarize",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Erweiterter Wortschatz",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6a2d5229c7",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "Daten auswerten",
@@ -526,7 +730,10 @@
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Kollokationen",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
     "sourceType": "library",
-    "coll": "Daten|auswerten"
+    "coll": "Daten|auswerten",
+    "id": "wq-fc0bb0cedc",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "die Bedeutung erschließen",
@@ -538,7 +745,11 @@
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Kollokationen",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
     "sourceType": "library",
-    "coll": "die Bedeutung|erschließen"
+    "coll": "die Bedeutung|erschließen",
+    "id": "wq-47e7fbe696",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "durch eine Prüfung fallen",
@@ -550,7 +761,10 @@
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Kollokationen",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
     "sourceType": "library",
-    "coll": "durch eine Prüfung|fallen"
+    "coll": "durch eine Prüfung|fallen",
+    "id": "wq-f2a98ccb42",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "ECTS-Punkte sammeln",
@@ -562,7 +776,10 @@
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Kollokationen",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
     "sourceType": "library",
-    "coll": "ECTS-Punkte|sammeln"
+    "coll": "ECTS-Punkte|sammeln",
+    "id": "wq-fe92531db4",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "eine Abschlussarbeit verfassen / schreiben",
@@ -573,7 +790,10 @@
     "en": "write a thesis",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Kollokationen",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-16272043ec",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "eine Forschungsfrage eingrenzen",
@@ -585,7 +805,10 @@
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Kollokationen",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
     "sourceType": "library",
-    "coll": "eine Forschungsfrage|eingrenzen"
+    "coll": "eine Forschungsfrage|eingrenzen",
+    "id": "wq-b192d34c66",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "eine Fristverlängerung beantragen",
@@ -597,7 +820,10 @@
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Kollokationen",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
     "sourceType": "library",
-    "coll": "eine Fristverlängerung|beantragen"
+    "coll": "eine Fristverlängerung|beantragen",
+    "id": "wq-63a8c1db91",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "eine Hausarbeit abgeben",
@@ -609,7 +835,10 @@
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Kollokationen",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
     "sourceType": "library",
-    "coll": "eine Hausarbeit|abgeben"
+    "coll": "eine Hausarbeit|abgeben",
+    "id": "wq-9122cc6779",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "eine Hausarbeit verfassen / schreiben",
@@ -620,7 +849,10 @@
     "en": "write a term paper",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Kollokationen",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-8aae73421d",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "eine Klausur schreiben",
@@ -632,7 +864,10 @@
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Kollokationen",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
     "sourceType": "library",
-    "coll": "eine Klausur|schreiben"
+    "coll": "eine Klausur|schreiben",
+    "id": "wq-6ee1abc083",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "eine Prüfung ablegen",
@@ -644,7 +879,10 @@
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Kollokationen",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
     "sourceType": "library",
-    "coll": "eine Prüfung|ablegen"
+    "coll": "eine Prüfung|ablegen",
+    "id": "wq-cf40d89b92",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "eine Prüfung bestehen",
@@ -656,7 +894,10 @@
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Kollokationen",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
     "sourceType": "library",
-    "coll": "eine Prüfung|bestehen"
+    "coll": "eine Prüfung|bestehen",
+    "id": "wq-195fb784ea",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "eine Seminararbeit verfassen / schreiben",
@@ -667,7 +908,10 @@
     "en": "write a seminar paper",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Kollokationen",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a2e6c1cbb2",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "eine These mit + Dat. belegen",
@@ -679,7 +923,17 @@
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Kollokationen",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
     "sourceType": "library",
-    "coll": "eine These mit + Dat.|belegen"
+    "coll": "eine These mit + Dat.|belegen",
+    "id": "wq-2fcf21fac9",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ"
+    ]
   },
   {
     "w": "einen Vortrag ausarbeiten",
@@ -691,7 +945,10 @@
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Kollokationen",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
     "sourceType": "library",
-    "coll": "einen Vortrag|ausarbeiten"
+    "coll": "einen Vortrag|ausarbeiten",
+    "id": "wq-e556d18466",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "Forschung betreiben",
@@ -703,7 +960,10 @@
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Kollokationen",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
     "sourceType": "library",
-    "coll": "Forschung|betreiben"
+    "coll": "Forschung|betreiben",
+    "id": "wq-5ee8a2984f",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Informationen aus + Dat. entnehmen",
@@ -715,7 +975,17 @@
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Kollokationen",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
     "sourceType": "library",
-    "coll": "Informationen aus + Dat.|entnehmen"
+    "coll": "Informationen aus + Dat.|entnehmen",
+    "id": "wq-0eacfd219f",
+    "pos": "expression",
+    "level": "B2",
+    "pattern": {
+      "preposition": "aus",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: aus + Dativ"
+    ]
   },
   {
     "w": "Korrektur lesen",
@@ -727,7 +997,10 @@
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Kollokationen",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
     "sourceType": "library",
-    "coll": "Korrektur|lesen"
+    "coll": "Korrektur|lesen",
+    "id": "wq-0624074ed3",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "sich (Dat.) Punkte anrechnen lassen",
@@ -739,7 +1012,13 @@
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Kollokationen",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
     "sourceType": "library",
-    "coll": "sich (Dat.) Punkte anrechnen|lassen"
+    "coll": "sich (Dat.) Punkte anrechnen|lassen",
+    "id": "wq-c49963df6c",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "reflexives Verb"
+    ]
   },
   {
     "w": "sich (Dat.) Studienleistungen anerkennen lassen",
@@ -751,7 +1030,13 @@
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Kollokationen",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
     "sourceType": "library",
-    "coll": "sich (Dat.) Studienleistungen anerkennen|lassen"
+    "coll": "sich (Dat.) Studienleistungen anerkennen|lassen",
+    "id": "wq-7ba364f40d",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "reflexives Verb"
+    ]
   },
   {
     "w": "eine Schlussfolgerung aus + Dat. ziehen",
@@ -763,7 +1048,18 @@
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Nomen-Verb-Verbindungen",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
     "sourceType": "library",
-    "nvv": "eine Schlussfolgerung aus + Dat.|ziehen"
+    "nvv": "eine Schlussfolgerung aus + Dat.|ziehen",
+    "id": "wq-c45d98c10e",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "aus",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: aus + Dativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "eine Untersuchung durchführen",
@@ -775,7 +1071,13 @@
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Nomen-Verb-Verbindungen",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
     "sourceType": "library",
-    "nvv": "eine Untersuchung|durchführen"
+    "nvv": "eine Untersuchung|durchführen",
+    "id": "wq-1d5f6d9b4a",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Einsicht in + Akk. nehmen",
@@ -787,7 +1089,18 @@
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Nomen-Verb-Verbindungen",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
     "sourceType": "library",
-    "nvv": "Einsicht in + Akk.|nehmen"
+    "nvv": "Einsicht in + Akk.|nehmen",
+    "id": "wq-cdfc39c0c9",
+    "pos": "expression",
+    "level": "B2",
+    "pattern": {
+      "preposition": "in",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: in + Akkusativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "im Mittelpunkt stehen",
@@ -799,7 +1112,13 @@
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Nomen-Verb-Verbindungen",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
     "sourceType": "library",
-    "nvv": "im Mittelpunkt|stehen"
+    "nvv": "im Mittelpunkt|stehen",
+    "id": "wq-328098d02d",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "sich (Dat.) einen Überblick über + Akk. verschaffen",
@@ -811,7 +1130,19 @@
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Nomen-Verb-Verbindungen",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
     "sourceType": "library",
-    "nvv": "sich (Dat.) einen Überblick über + Akk.|verschaffen"
+    "nvv": "sich (Dat.) einen Überblick über + Akk.|verschaffen",
+    "id": "wq-16ef580b4c",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "über",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: über + Akkusativ",
+      "reflexives Verb",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Widerspruch gegen + Akk. einlegen",
@@ -823,7 +1154,18 @@
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Nomen-Verb-Verbindungen",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
     "sourceType": "library",
-    "nvv": "Widerspruch gegen + Akk.|einlegen"
+    "nvv": "Widerspruch gegen + Akk.|einlegen",
+    "id": "wq-13fb5abfbd",
+    "pos": "expression",
+    "level": "B2",
+    "pattern": {
+      "preposition": "gegen",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: gegen + Akkusativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Die Ergebnisse deuten darauf hin, dass …",
@@ -834,7 +1176,10 @@
     "en": "the results suggest that …",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Redemittel",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-30dec1fcdd",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "missverständlich",
@@ -845,7 +1190,10 @@
     "en": "ambiguous, open to misunderstanding",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Wortbildung",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9b1cdb9889",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "anhand + Gen.",
@@ -856,7 +1204,10 @@
     "en": "by means of",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Grammatik im Kontext",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6c76cd81c6",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "folglich",
@@ -867,7 +1218,10 @@
     "en": "consequently",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Grammatik im Kontext",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6faa624502",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "im Rahmen + Gen.",
@@ -878,7 +1232,10 @@
     "en": "as part of",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Grammatik im Kontext",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-fce7aa8ffb",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "infolgedessen",
@@ -889,7 +1246,10 @@
     "en": "as a result",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Grammatik im Kontext",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a312d5aa3f",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "mithilfe + Gen. / mithilfe von + Dat.",
@@ -900,7 +1260,17 @@
     "en": "with the help of",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Grammatik im Kontext",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-dd197b7284",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "von",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: von + Dativ"
+    ]
   },
   {
     "w": "zusätzlich zu + Dat.",
@@ -911,6 +1281,16 @@
     "en": "in addition to",
     "tag": "B2 | Studium & Hochschule | Wissenschaftliches Arbeiten & Prüfungen | Grammatik im Kontext",
     "l": "b2-studium-hochschule-wissenschaftliches-arbeiten-pruefungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-103ca6ffe7",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "zu",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: zu + Dativ"
+    ]
   }
 ]

@@ -8,7 +8,12 @@
     "en": "film genre",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Grundwortschatz",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-39f94859da",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Filmgenres"
   },
   {
     "w": "die Komödie, Komödien",
@@ -19,7 +24,12 @@
     "en": "comedy",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Grundwortschatz",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9f6fba13d3",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Komödien"
   },
   {
     "w": "der Dokumentarfilm, Dokumentarfilme",
@@ -30,7 +40,12 @@
     "en": "documentary",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Grundwortschatz",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-cdf733eecb",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Dokumentarfilme"
   },
   {
     "w": "der Horrorfilm, Horrorfilme",
@@ -41,7 +56,12 @@
     "en": "horror film",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Grundwortschatz",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-24630200d0",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Horrorfilme"
   },
   {
     "w": "der Krimi, Krimis",
@@ -52,7 +72,12 @@
     "en": "crime story",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Grundwortschatz",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d78a0601c0",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Krimis"
   },
   {
     "w": "die Serie, Serien",
@@ -63,7 +88,12 @@
     "en": "series",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Grundwortschatz",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5d344d5f07",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Serien"
   },
   {
     "w": "die Folge, Folgen (Serie)",
@@ -74,7 +104,11 @@
     "en": "episode",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Grundwortschatz",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-048a62dc27",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Staffel, Staffeln",
@@ -85,7 +119,12 @@
     "en": "season",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Grundwortschatz",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-8f738b40c0",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Staffeln"
   },
   {
     "w": "die Sendung, Sendungen (Rundfunk)",
@@ -96,7 +135,11 @@
     "en": "programme",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Grundwortschatz",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a45a29f96b",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Handlung, Handlungen (Film)",
@@ -107,7 +150,11 @@
     "en": "plot",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Grundwortschatz",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-8a31434743",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "das Drehbuch, Drehbücher",
@@ -118,7 +165,12 @@
     "en": "screenplay",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Grundwortschatz",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-531776e79d",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Drehbücher"
   },
   {
     "w": "die Regie (hier Sg.)",
@@ -129,7 +181,11 @@
     "en": "direction",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Grundwortschatz",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-34c497ea09",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "der Untertitel, Untertitel (Film)",
@@ -140,7 +196,11 @@
     "en": "subtitle",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Grundwortschatz",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e3aa2951e4",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "jdn. / etw. imitieren",
@@ -151,7 +211,10 @@
     "en": "imitate",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Erweiterter Wortschatz",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f27dd399a4",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "die Literaturverfilmung, Literaturverfilmungen",
@@ -162,7 +225,12 @@
     "en": "screen adaptation",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Erweiterter Wortschatz",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3dc2441aaa",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Literaturverfilmungen"
   },
   {
     "w": "die Vorlage, Vorlagen (Film)",
@@ -173,7 +241,11 @@
     "en": "source material",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Erweiterter Wortschatz",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-975a33e78a",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "der Hintergrund, Hintergründe (Kontext)",
@@ -184,7 +256,11 @@
     "en": "context",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Erweiterter Wortschatz",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-808f0cf16a",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "die Filmkritik, Filmkritiken",
@@ -195,7 +271,12 @@
     "en": "film review",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Erweiterter Wortschatz",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-35c8e5e1fd",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Filmkritiken"
   },
   {
     "w": "die Großleinwand, Großleinwände",
@@ -206,7 +287,12 @@
     "en": "large screen",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Erweiterter Wortschatz",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-29cddc9f6f",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Großleinwände"
   },
   {
     "w": "authentisch",
@@ -217,7 +303,10 @@
     "en": "authentic",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Erweiterter Wortschatz",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-4f466bed4c",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "sich von + Dat. abheben",
@@ -228,7 +317,18 @@
     "en": "stand out from",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Erweiterter Wortschatz",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ef5dc28d8f",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "von",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: von + Dativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "jdn. anrühren",
@@ -239,7 +339,13 @@
     "en": "move someone",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Erweiterter Wortschatz",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9a7b25596b",
+    "pos": "verb",
+    "level": "B2",
+    "grammar": [
+      "trennbares Verb"
+    ]
   },
   {
     "w": "von + Dat. handeln",
@@ -250,7 +356,17 @@
     "en": "be about",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Erweiterter Wortschatz",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-87af47aaea",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "von",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: von + Dativ"
+    ]
   },
   {
     "w": "anspruchsvoll",
@@ -261,7 +377,10 @@
     "en": "demanding",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Erweiterter Wortschatz",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-40cba0e5cc",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "etw. aus + Dat. ableiten",
@@ -272,7 +391,17 @@
     "en": "infer from",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Erweiterter Wortschatz",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-769e6aabb1",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "aus",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: aus + Dativ"
+    ]
   },
   {
     "w": "hinter + Dat. stecken (Grund)",
@@ -283,7 +412,10 @@
     "en": "be behind",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Erweiterter Wortschatz",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d61886e3d5",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "eine Rolle verkörpern",
@@ -295,7 +427,10 @@
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Kollokationen",
     "l": "b2-medien-unterhaltung",
     "sourceType": "library",
-    "coll": "eine Rolle|verkörpern"
+    "coll": "eine Rolle|verkörpern",
+    "id": "wq-518a7544d9",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "sich (Dat.) einen Film im Original ansehen",
@@ -307,7 +442,13 @@
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Kollokationen",
     "l": "b2-medien-unterhaltung",
     "sourceType": "library",
-    "coll": "sich (Dat.) einen Film im Original|ansehen"
+    "coll": "sich (Dat.) einen Film im Original|ansehen",
+    "id": "wq-dc24441d80",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "reflexives Verb"
+    ]
   },
   {
     "w": "eine Sendung ausstrahlen",
@@ -319,7 +460,10 @@
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Kollokationen",
     "l": "b2-medien-unterhaltung",
     "sourceType": "library",
-    "coll": "eine Sendung|ausstrahlen"
+    "coll": "eine Sendung|ausstrahlen",
+    "id": "wq-d5f108c77d",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "Regie führen",
@@ -331,7 +475,13 @@
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Nomen-Verb-Verbindungen",
     "l": "b2-medien-unterhaltung",
     "sourceType": "library",
-    "nvv": "Regie|führen"
+    "nvv": "Regie|führen",
+    "id": "wq-aea14b6d12",
+    "pos": "expression",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "an der Tagesordnung sein",
@@ -343,7 +493,13 @@
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Nomen-Verb-Verbindungen",
     "l": "b2-medien-unterhaltung",
     "sourceType": "library",
-    "nvv": "an der Tagesordnung|sein"
+    "nvv": "an der Tagesordnung|sein",
+    "id": "wq-f3e8fa12f4",
+    "pos": "other",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "einen Eindruck von + Dat. vermitteln",
@@ -355,7 +511,18 @@
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Nomen-Verb-Verbindungen",
     "l": "b2-medien-unterhaltung",
     "sourceType": "library",
-    "nvv": "einen Eindruck von + Dat.|vermitteln"
+    "nvv": "einen Eindruck von + Dat.|vermitteln",
+    "id": "wq-1814a260fb",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "von",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: von + Dativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Besonders überzeugend fand ich …",
@@ -366,7 +533,10 @@
     "en": "I found … particularly convincing.",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Redemittel",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-df67ce971b",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Ohne zu viel zu verraten, …",
@@ -377,7 +547,10 @@
     "en": "Without giving too much away …",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Redemittel",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a5cb1e289d",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Was mir weniger gefallen hat, war …",
@@ -388,7 +561,10 @@
     "en": "What I liked less was …",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Redemittel",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e6188a14d0",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "handlungsarm (Handlung + -arm)",
@@ -399,7 +575,10 @@
     "en": "short on plot",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Wortbildung",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e6f7cb98a3",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "abwechslungsreich (Abwechslung + -reich)",
@@ -410,7 +589,10 @@
     "en": "varied",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Wortbildung",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-60cad8c013",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "humorvoll (Humor + -voll)",
@@ -421,7 +603,10 @@
     "en": "humorous",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Wortbildung",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-725c0639ae",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "unterhaltsam (unterhalten + -sam)",
@@ -432,7 +617,10 @@
     "en": "entertaining",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Wortbildung",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-00c3abae5a",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "gruselig (Grusel + -ig)",
@@ -443,7 +631,10 @@
     "en": "creepy",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Wortbildung",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-bd5a8b6b0e",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "lehrreich (Lehre + -reich)",
@@ -454,7 +645,10 @@
     "en": "educational",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Wortbildung",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-802b025f11",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "wirkungsvoll (Wirkung + -voll)",
@@ -465,7 +659,10 @@
     "en": "effective",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Wortbildung",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e991ce6d3a",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "die Unterhaltung (Zeitvertreib, Sg.)",
@@ -476,7 +673,11 @@
     "en": "entertainment",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Wortfamilien",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-99e153db2a",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "jdn. unterhalten",
@@ -487,7 +688,10 @@
     "en": "entertain",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Wortfamilien",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6a00bf3a0f",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "Verkürzter wenn-Satz",
@@ -498,6 +702,9 @@
     "en": "conditional without wenn",
     "tag": "B2 | Medien & Kommunikation | Film, Fernsehen & Unterhaltung | Grammatik im Kontext",
     "l": "b2-medien-unterhaltung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3c533328ff",
+    "pos": "expression",
+    "level": "B2"
   }
 ]

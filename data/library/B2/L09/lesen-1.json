@@ -8,7 +8,10 @@
     "en": "comprehensible",
     "l": "demo-b2-uni-lesen-1",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-32bbdcbd8d",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "stichhaltig",
@@ -19,7 +22,10 @@
     "en": "well-founded",
     "l": "demo-b2-uni-lesen-1",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6f5c1ec6a8",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "die Abweichung, -en",
@@ -30,7 +36,11 @@
     "en": "deviation",
     "l": "demo-b2-uni-lesen-1",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b6221fd4cd",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "vorläufig",
@@ -41,7 +51,10 @@
     "en": "preliminary",
     "l": "demo-b2-uni-lesen-1",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b3175dfc93",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "aussagekräftig",
@@ -52,7 +65,10 @@
     "en": "informative",
     "l": "demo-b2-uni-lesen-1",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9472bbcc3e",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "die Einschränkung, -en",
@@ -63,7 +79,11 @@
     "en": "limitation",
     "l": "demo-b2-uni-lesen-1",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6fc7881703",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "plausibel",
@@ -74,7 +94,10 @@
     "en": "plausible",
     "l": "demo-b2-uni-lesen-1",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1700472acd",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "die Rückschlüsse (Pl.)",
@@ -85,6 +108,10 @@
     "en": "inferences",
     "l": "demo-b2-uni-lesen-1",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-cf59c23197",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   }
 ]

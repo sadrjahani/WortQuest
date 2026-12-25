@@ -8,7 +8,12 @@
     "en": "infrastructure",
     "tag": "B2 | Stadtleben & Mobilität | Stadtentwicklung & Lebensqualität | Grundwortschatz",
     "l": "b2-stadtleben-stadtentwicklung-lebensqualitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-255c25012b",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Infrastrukturen"
   },
   {
     "w": "das Stadtgebiet, Stadtgebiete",
@@ -19,7 +24,12 @@
     "en": "urban area",
     "tag": "B2 | Stadtleben & Mobilität | Stadtentwicklung & Lebensqualität | Grundwortschatz",
     "l": "b2-stadtleben-stadtentwicklung-lebensqualitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-97ab12b21d",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Stadtgebiete"
   },
   {
     "w": "die Bedenken (Pl.)",
@@ -30,7 +40,11 @@
     "en": "doubts, concerns",
     "tag": "B2 | Stadtleben & Mobilität | Stadtentwicklung & Lebensqualität | Grundwortschatz",
     "l": "b2-stadtleben-stadtentwicklung-lebensqualitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-0d0ef427f3",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Lebensqualität (Sg.)",
@@ -41,7 +55,11 @@
     "en": "quality of life",
     "tag": "B2 | Stadtleben & Mobilität | Stadtentwicklung & Lebensqualität | Grundwortschatz",
     "l": "b2-stadtleben-stadtentwicklung-lebensqualitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f405e7da0e",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Stadtentwicklung (meist Sg.)",
@@ -52,7 +70,11 @@
     "en": "urban development",
     "tag": "B2 | Stadtleben & Mobilität | Stadtentwicklung & Lebensqualität | Grundwortschatz",
     "l": "b2-stadtleben-stadtentwicklung-lebensqualitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-90726f9737",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Grünfläche, Grünflächen",
@@ -63,7 +85,12 @@
     "en": "green space",
     "tag": "B2 | Stadtleben & Mobilität | Stadtentwicklung & Lebensqualität | Grundwortschatz",
     "l": "b2-stadtleben-stadtentwicklung-lebensqualitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-0f6485911d",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Grünflächen"
   },
   {
     "w": "die Lärmbelastung, Lärmbelastungen",
@@ -74,7 +101,12 @@
     "en": "noise exposure",
     "tag": "B2 | Stadtleben & Mobilität | Stadtentwicklung & Lebensqualität | Grundwortschatz",
     "l": "b2-stadtleben-stadtentwicklung-lebensqualitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6fd9dafbcb",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Lärmbelastungen"
   },
   {
     "w": "urban",
@@ -85,7 +117,10 @@
     "en": "urban",
     "tag": "B2 | Stadtleben & Mobilität | Stadtentwicklung & Lebensqualität | Erweiterter Wortschatz",
     "l": "b2-stadtleben-stadtentwicklung-lebensqualitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-baaa235993",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "die Zunahme, Zunahmen",
@@ -96,7 +131,12 @@
     "en": "increase",
     "tag": "B2 | Stadtleben & Mobilität | Stadtentwicklung & Lebensqualität | Erweiterter Wortschatz",
     "l": "b2-stadtleben-stadtentwicklung-lebensqualitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-20d59f44ce",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Zunahmen"
   },
   {
     "w": "sich mit + Dat. über + Akk. austauschen",
@@ -107,7 +147,18 @@
     "en": "exchange views with someone on",
     "tag": "B2 | Stadtleben & Mobilität | Stadtentwicklung & Lebensqualität | Erweiterter Wortschatz",
     "l": "b2-stadtleben-stadtentwicklung-lebensqualitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-4772ecf70b",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "etwas sanieren",
@@ -118,7 +169,10 @@
     "en": "to renovate, restore",
     "tag": "B2 | Stadtleben & Mobilität | Stadtentwicklung & Lebensqualität | Erweiterter Wortschatz",
     "l": "b2-stadtleben-stadtentwicklung-lebensqualitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-678af4a33d",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "sich wandeln",
@@ -129,7 +183,13 @@
     "en": "to change, transform",
     "tag": "B2 | Stadtleben & Mobilität | Stadtentwicklung & Lebensqualität | Erweiterter Wortschatz",
     "l": "b2-stadtleben-stadtentwicklung-lebensqualitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6e703e4723",
+    "pos": "verb",
+    "level": "B2",
+    "grammar": [
+      "reflexives Verb"
+    ]
   },
   {
     "w": "ein Gebiet erschließen",
@@ -140,7 +200,10 @@
     "en": "develop an area",
     "tag": "B2 | Stadtleben & Mobilität | Stadtentwicklung & Lebensqualität | Erweiterter Wortschatz",
     "l": "b2-stadtleben-stadtentwicklung-lebensqualitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e6ee628bf8",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "etwas voraussagen",
@@ -151,7 +214,10 @@
     "en": "to predict, forecast",
     "tag": "B2 | Stadtleben & Mobilität | Stadtentwicklung & Lebensqualität | Erweiterter Wortschatz",
     "l": "b2-stadtleben-stadtentwicklung-lebensqualitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b7350200a3",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "die Einstellung zu + Dat., Einstellungen",
@@ -162,7 +228,19 @@
     "en": "attitude",
     "tag": "B2 | Stadtleben & Mobilität | Stadtentwicklung & Lebensqualität | Erweiterter Wortschatz",
     "l": "b2-stadtleben-stadtentwicklung-lebensqualitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9f98cc399b",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Einstellungen",
+    "pattern": {
+      "preposition": "zu",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: zu + Dativ"
+    ]
   },
   {
     "w": "die Verkehrsberuhigung (Sg.)",
@@ -173,7 +251,11 @@
     "en": "traffic calming",
     "tag": "B2 | Stadtleben & Mobilität | Stadtentwicklung & Lebensqualität | Erweiterter Wortschatz",
     "l": "b2-stadtleben-stadtentwicklung-lebensqualitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-92cac25428",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "sich für + Akk. einsetzen",
@@ -184,7 +266,18 @@
     "en": "advocate for",
     "tag": "B2 | Stadtleben & Mobilität | Stadtentwicklung & Lebensqualität | Erweiterter Wortschatz",
     "l": "b2-stadtleben-stadtentwicklung-lebensqualitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d79749aa41",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "für",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: für + Akkusativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "Bedenken entkräften",
@@ -196,7 +289,10 @@
     "tag": "B2 | Stadtleben & Mobilität | Stadtentwicklung & Lebensqualität | Kollokationen",
     "l": "b2-stadtleben-stadtentwicklung-lebensqualitaet",
     "sourceType": "library",
-    "coll": "Bedenken|entkräften"
+    "coll": "Bedenken|entkräften",
+    "id": "wq-a18edeca91",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "bezahlbaren Wohnraum schaffen",
@@ -208,7 +304,10 @@
     "tag": "B2 | Stadtleben & Mobilität | Stadtentwicklung & Lebensqualität | Kollokationen",
     "l": "b2-stadtleben-stadtentwicklung-lebensqualitaet",
     "sourceType": "library",
-    "coll": "bezahlbaren Wohnraum|schaffen"
+    "coll": "bezahlbaren Wohnraum|schaffen",
+    "id": "wq-fa10842b09",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "Maßnahmen gegen + Akk. ergreifen",
@@ -220,7 +319,18 @@
     "tag": "B2 | Stadtleben & Mobilität | Stadtentwicklung & Lebensqualität | Nomen-Verb-Verbindungen",
     "l": "b2-stadtleben-stadtentwicklung-lebensqualitaet",
     "sourceType": "library",
-    "nvv": "Maßnahmen gegen + Akk.|ergreifen"
+    "nvv": "Maßnahmen gegen + Akk.|ergreifen",
+    "id": "wq-ef385eaff2",
+    "pos": "expression",
+    "level": "B2",
+    "pattern": {
+      "preposition": "gegen",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: gegen + Akkusativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "zur Verfügung stehen",
@@ -232,7 +342,13 @@
     "tag": "B2 | Stadtleben & Mobilität | Stadtentwicklung & Lebensqualität | Nomen-Verb-Verbindungen",
     "l": "b2-stadtleben-stadtentwicklung-lebensqualitaet",
     "sourceType": "library",
-    "nvv": "zur Verfügung|stehen"
+    "nvv": "zur Verfügung|stehen",
+    "id": "wq-8dad35de5c",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Dafür spricht …, dagegen spricht …",
@@ -243,7 +359,10 @@
     "en": "In favour …, against …",
     "tag": "B2 | Stadtleben & Mobilität | Stadtentwicklung & Lebensqualität | Redemittel",
     "l": "b2-stadtleben-stadtentwicklung-lebensqualitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-8d14f4e732",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "entsprechend + Dat.",
@@ -254,7 +373,10 @@
     "en": "in accordance with",
     "tag": "B2 | Stadtleben & Mobilität | Stadtentwicklung & Lebensqualität | Grammatik im Kontext",
     "l": "b2-stadtleben-stadtentwicklung-lebensqualitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-756a457b2a",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "Gäbe es doch …!",
@@ -265,7 +387,10 @@
     "en": "If only there were …!",
     "tag": "B2 | Stadtleben & Mobilität | Stadtentwicklung & Lebensqualität | Grammatik im Kontext",
     "l": "b2-stadtleben-stadtentwicklung-lebensqualitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-da61840ea8",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "das Verwaltungsgebiet, Verwaltungsgebiete",
@@ -276,7 +401,12 @@
     "en": "administrative area",
     "tag": "B2 | Stadtleben & Mobilität | Stadtentwicklung & Lebensqualität | Lesewortschatz",
     "l": "b2-stadtleben-stadtentwicklung-lebensqualitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-41cb848b2b",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Verwaltungsgebiete"
   },
   {
     "w": "schadhaft",
@@ -287,6 +417,9 @@
     "en": "damaged, defective",
     "tag": "B2 | Stadtleben & Mobilität | Stadtentwicklung & Lebensqualität | Lesewortschatz",
     "l": "b2-stadtleben-stadtentwicklung-lebensqualitaet",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a1cda5a93f",
+    "pos": "other",
+    "level": "B2"
   }
 ]

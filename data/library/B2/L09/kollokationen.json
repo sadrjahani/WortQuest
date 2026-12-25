@@ -9,7 +9,10 @@
     "coll": "Literatur|sichten",
     "l": "demo-b2-uni-kollokationen",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d0925b8296",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Daten bereinigen",
@@ -21,7 +24,10 @@
     "coll": "Daten|bereinigen",
     "l": "demo-b2-uni-kollokationen",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c9e1f67a09",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "eine These begründen",
@@ -33,7 +39,10 @@
     "coll": "eine These|begründen",
     "l": "demo-b2-uni-kollokationen",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ae455d2732",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "Quellen vergleichen",
@@ -45,7 +54,10 @@
     "coll": "Quellen|vergleichen",
     "l": "demo-b2-uni-kollokationen",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-8ba50f818b",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "eine Fragestellung präzisieren",
@@ -57,7 +69,10 @@
     "coll": "eine Fragestellung|präzisieren",
     "l": "demo-b2-uni-kollokationen",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c4c27e835e",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "Ergebnisse einordnen",
@@ -69,7 +84,10 @@
     "coll": "Ergebnisse|einordnen",
     "l": "demo-b2-uni-kollokationen",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-4fc060c604",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "einen Entwurf überarbeiten",
@@ -81,7 +99,10 @@
     "coll": "einen Entwurf|überarbeiten",
     "l": "demo-b2-uni-kollokationen",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6c751bcabb",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "Absprachen einhalten",
@@ -93,6 +114,9 @@
     "coll": "Absprachen|einhalten",
     "l": "demo-b2-uni-kollokationen",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-eafe86cda5",
+    "pos": "expression",
+    "level": "B2"
   }
 ]

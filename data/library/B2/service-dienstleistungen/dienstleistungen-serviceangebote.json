@@ -8,7 +8,11 @@
     "en": "service offering",
     "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Grundwortschatz",
     "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-20127ca8e5",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "das Sortiment, -e",
@@ -19,7 +23,11 @@
     "en": "product range",
     "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Grundwortschatz",
     "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ef2ae28624",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "der Anbieter, Anbieter",
@@ -30,7 +38,12 @@
     "en": "provider",
     "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Grundwortschatz",
     "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b68cd04617",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Anbieter"
   },
   {
     "w": "die Dienstleistung, -en",
@@ -41,7 +54,11 @@
     "en": "service",
     "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Grundwortschatz",
     "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-4108028045",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Selbstbedienung (Sg.)",
@@ -52,7 +69,11 @@
     "en": "self-service",
     "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Grundwortschatz",
     "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a88e471e9c",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Serviceleistung, -en",
@@ -63,7 +84,11 @@
     "en": "customer service offering",
     "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Grundwortschatz",
     "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-8ac0bc7681",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "erhältlich",
@@ -74,7 +99,10 @@
     "en": "available",
     "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Grundwortschatz",
     "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-16cdd146a9",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "der Dauerbrenner, -",
@@ -85,7 +113,11 @@
     "en": "perennial favourite",
     "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Erweiterter Wortschatz",
     "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-0d9c51fb89",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "der Kostenvoranschlag, Kostenvoranschläge",
@@ -96,7 +128,12 @@
     "en": "cost estimate",
     "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Erweiterter Wortschatz",
     "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-73a40eb709",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Kostenvoranschläge"
   },
   {
     "w": "der Leistungsumfang, Leistungsumfänge",
@@ -107,7 +144,12 @@
     "en": "scope of services",
     "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Erweiterter Wortschatz",
     "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-07e49d4b52",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Leistungsumfänge"
   },
   {
     "w": "der Werbespruch, Werbesprüche",
@@ -118,7 +160,12 @@
     "en": "advertising slogan",
     "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Erweiterter Wortschatz",
     "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-bb50a74d58",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Werbesprüche"
   },
   {
     "w": "die Begleitung, -en",
@@ -129,7 +176,11 @@
     "en": "accompaniment",
     "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Erweiterter Wortschatz",
     "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6a2cc248f3",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Investition, -en",
@@ -140,7 +191,11 @@
     "en": "investment",
     "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Erweiterter Wortschatz",
     "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-09d85111c1",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Pauschale, Pauschalen",
@@ -151,7 +206,12 @@
     "en": "flat fee",
     "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Erweiterter Wortschatz",
     "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-20fab6d3e6",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Pauschalen"
   },
   {
     "w": "die Umsetzung, -en",
@@ -162,7 +222,11 @@
     "en": "implementation",
     "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Erweiterter Wortschatz",
     "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c8ad1abb49",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Unterbringung, -en",
@@ -173,7 +237,11 @@
     "en": "accommodation",
     "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Erweiterter Wortschatz",
     "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e553443ed0",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "jdm. etw. (Akk.) vermitteln",
@@ -184,7 +252,10 @@
     "en": "arrange something for someone",
     "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Erweiterter Wortschatz",
     "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-449002715d",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "jdn. für + Akk. engagieren",
@@ -195,7 +266,17 @@
     "en": "hire",
     "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Erweiterter Wortschatz",
     "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e28d6af5ee",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "für",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: für + Akkusativ"
+    ]
   },
   {
     "w": "eine Tätigkeit / einen Beruf ausüben",
@@ -206,7 +287,10 @@
     "en": "carry out an activity or practise a profession",
     "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Kollokationen",
     "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e22f4ddf27",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "einen Service anbieten",
@@ -218,7 +302,10 @@
     "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Kollokationen",
     "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
     "sourceType": "library",
-    "coll": "einen Service|anbieten"
+    "coll": "einen Service|anbieten",
+    "id": "wq-c9046def8b",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "im Trend liegen",
@@ -230,7 +317,10 @@
     "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Kollokationen",
     "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
     "sourceType": "library",
-    "coll": "im Trend|liegen"
+    "coll": "im Trend|liegen",
+    "id": "wq-21607daccf",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "in + Dat. inbegriffen sein",
@@ -242,7 +332,17 @@
     "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Kollokationen",
     "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
     "sourceType": "library",
-    "coll": "in + Dat. inbegriffen|sein"
+    "coll": "in + Dat. inbegriffen|sein",
+    "id": "wq-f3e11087f4",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "in",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: in + Dativ"
+    ]
   },
   {
     "w": "nach dem Rechten sehen",
@@ -254,7 +354,10 @@
     "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Kollokationen",
     "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
     "sourceType": "library",
-    "coll": "nach dem Rechten|sehen"
+    "coll": "nach dem Rechten|sehen",
+    "id": "wq-204da9666c",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "etwas in Anspruch nehmen",
@@ -266,7 +369,13 @@
     "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Nomen-Verb-Verbindungen",
     "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
     "sourceType": "library",
-    "nvv": "etwas in Anspruch|nehmen"
+    "nvv": "etwas in Anspruch|nehmen",
+    "id": "wq-4ca1f2efa7",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Der Vorteil gegenüber … besteht darin, dass …",
@@ -277,7 +386,10 @@
     "en": "the advantage over … is that",
     "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Redemittel",
     "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9daa877c81",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "unersetzlich",
@@ -288,7 +400,10 @@
     "en": "irreplaceable",
     "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Wortbildung",
     "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5e17b1de2c",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "unschlagbar",
@@ -299,7 +414,10 @@
     "en": "unbeatable",
     "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Wortbildung",
     "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3e47a861a5",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "verschiebbar",
@@ -310,7 +428,10 @@
     "en": "reschedulable",
     "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Wortbildung",
     "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c2ba8e2d55",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "das Engagement (Sg.)",
@@ -321,7 +442,11 @@
     "en": "commitment",
     "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Wortfamilien",
     "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-8efe9eccda",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "ehrenamtlich",
@@ -332,7 +457,10 @@
     "en": "on a voluntary basis",
     "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Wortfamilien",
     "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1e87500c20",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "es wird … gearbeitet",
@@ -343,6 +471,9 @@
     "en": "work is being done",
     "tag": "B2 | Service & Dienstleistungen | Dienstleistungen & Serviceangebote | Grammatik im Kontext",
     "l": "b2-service-dienstleistungen-dienstleistungen-serviceangebote",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-032de80c8f",
+    "pos": "expression",
+    "level": "B2"
   }
 ]

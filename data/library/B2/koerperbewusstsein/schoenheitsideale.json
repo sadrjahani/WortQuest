@@ -8,7 +8,12 @@
     "en": "ideal of beauty",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Schönheitsideale & gesellschaftliche Erwartungen | Grundwortschatz",
     "l": "b2-koerperbewusstsein-schoenheitsideale",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-62c9e3e7c7",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Schönheitsideale"
   },
   {
     "w": "der Schönheitsdruck (Sg.)",
@@ -19,7 +24,11 @@
     "en": "pressure to meet beauty standards",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Schönheitsideale & gesellschaftliche Erwartungen | Grundwortschatz",
     "l": "b2-koerperbewusstsein-schoenheitsideale",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b5eb7c0cc1",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "der Beautyfilter, Beautyfilter",
@@ -30,7 +39,12 @@
     "en": "beauty filter",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Schönheitsideale & gesellschaftliche Erwartungen | Grundwortschatz",
     "l": "b2-koerperbewusstsein-schoenheitsideale",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-62b4a8e00d",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Beautyfilter"
   },
   {
     "w": "der Makel, Makel",
@@ -41,7 +55,12 @@
     "en": "perceived flaw",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Schönheitsideale & gesellschaftliche Erwartungen | Erweiterter Wortschatz",
     "l": "b2-koerperbewusstsein-schoenheitsideale",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-077c9d169d",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Makel"
   },
   {
     "w": "jdm. etwas vorschreiben",
@@ -52,7 +71,10 @@
     "en": "dictate",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Schönheitsideale & gesellschaftliche Erwartungen | Erweiterter Wortschatz",
     "l": "b2-koerperbewusstsein-schoenheitsideale",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b3836b3761",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "auf + Akk. verzichten",
@@ -63,7 +85,17 @@
     "en": "to do without, to give up",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Schönheitsideale & gesellschaftliche Erwartungen | Erweiterter Wortschatz",
     "l": "b2-koerperbewusstsein-schoenheitsideale",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5822527eea",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: auf + Akkusativ"
+    ]
   },
   {
     "w": "jdm. / einer Sache (Dat.) zustimmen",
@@ -74,7 +106,10 @@
     "en": "to agree",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Schönheitsideale & gesellschaftliche Erwartungen | Erweiterter Wortschatz",
     "l": "b2-koerperbewusstsein-schoenheitsideale",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-09596be9e7",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "jdn. / etwas prägen",
@@ -85,7 +120,10 @@
     "en": "to shape, to influence",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Schönheitsideale & gesellschaftliche Erwartungen | Erweiterter Wortschatz",
     "l": "b2-koerperbewusstsein-schoenheitsideale",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5d96eed2b5",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "jdn. / etwas betreffen",
@@ -96,7 +134,10 @@
     "en": "to concern, to affect",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Schönheitsideale & gesellschaftliche Erwartungen | Erweiterter Wortschatz",
     "l": "b2-koerperbewusstsein-schoenheitsideale",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ade6fb6a00",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "die Äußerlichkeit, Äußerlichkeiten",
@@ -107,7 +148,12 @@
     "en": "outward feature",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Schönheitsideale & gesellschaftliche Erwartungen | Erweiterter Wortschatz",
     "l": "b2-koerperbewusstsein-schoenheitsideale",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c9e8f35863",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Äußerlichkeiten"
   },
   {
     "w": "für + Akk. plädieren",
@@ -118,7 +164,17 @@
     "en": "to plead for, to advocate",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Schönheitsideale & gesellschaftliche Erwartungen | Erweiterter Wortschatz",
     "l": "b2-koerperbewusstsein-schoenheitsideale",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9d857553ba",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "für",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: für + Akkusativ"
+    ]
   },
   {
     "w": "die Haltung zu + Dat., Haltungen",
@@ -129,7 +185,19 @@
     "en": "stance on",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Schönheitsideale & gesellschaftliche Erwartungen | Erweiterter Wortschatz",
     "l": "b2-koerperbewusstsein-schoenheitsideale",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-58a3c490da",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Haltungen",
+    "pattern": {
+      "preposition": "zu",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: zu + Dativ"
+    ]
   },
   {
     "w": "jdn. vorführen (abwertend)",
@@ -140,7 +208,13 @@
     "en": "show someone up",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Schönheitsideale & gesellschaftliche Erwartungen | Erweiterter Wortschatz",
     "l": "b2-koerperbewusstsein-schoenheitsideale",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-98b7de0287",
+    "pos": "verb",
+    "level": "B2",
+    "grammar": [
+      "trennbares Verb"
+    ]
   },
   {
     "w": "auf + Akk. wirken (Einfluss)",
@@ -151,7 +225,17 @@
     "en": "affect",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Schönheitsideale & gesellschaftliche Erwartungen | Erweiterter Wortschatz",
     "l": "b2-koerperbewusstsein-schoenheitsideale",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-6a15c00ea4",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: auf + Akkusativ"
+    ]
   },
   {
     "w": "einem Ideal entsprechen",
@@ -163,7 +247,10 @@
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Schönheitsideale & gesellschaftliche Erwartungen | Kollokationen",
     "l": "b2-koerperbewusstsein-schoenheitsideale",
     "sourceType": "library",
-    "coll": "einem Ideal|entsprechen"
+    "coll": "einem Ideal|entsprechen",
+    "id": "wq-fa26c011ff",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "Druck auf + Akk. ausüben",
@@ -175,7 +262,18 @@
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Schönheitsideale & gesellschaftliche Erwartungen | Nomen-Verb-Verbindungen",
     "l": "b2-koerperbewusstsein-schoenheitsideale",
     "sourceType": "library",
-    "nvv": "Druck auf + Akk.|ausüben"
+    "nvv": "Druck auf + Akk.|ausüben",
+    "id": "wq-7c5e3d4972",
+    "pos": "expression",
+    "level": "B2",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: auf + Akkusativ",
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "jdm. die Augen öffnen",
@@ -186,7 +284,10 @@
     "en": "to open someone's eyes",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Schönheitsideale & gesellschaftliche Erwartungen | Redemittel",
     "l": "b2-koerperbewusstsein-schoenheitsideale",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-545d2d958e",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "etwas hängt jdm. zum Hals heraus",
@@ -197,7 +298,10 @@
     "en": "be sick of something",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Schönheitsideale & gesellschaftliche Erwartungen | Redemittel",
     "l": "b2-koerperbewusstsein-schoenheitsideale",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3772ac0b39",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "Ich sehe es kritisch, wenn …",
@@ -208,6 +312,9 @@
     "en": "I have reservations about …",
     "tag": "B2 | Körperbewusstsein & Wohlbefinden | Schönheitsideale & gesellschaftliche Erwartungen | Redemittel",
     "l": "b2-koerperbewusstsein-schoenheitsideale",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-fe5535c55d",
+    "pos": "expression",
+    "level": "B2"
   }
 ]

@@ -8,7 +8,11 @@
     "en": "subscription (short form)",
     "tag": "B2 | Service & Dienstleistungen | Bestellungen, Verträge & Bezahlung | Grundwortschatz",
     "l": "b2-service-dienstleistungen-bestellungen-vertraege-bezahlung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3709688dfa",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "das Angebot, Angebote (Preisvorschlag)",
@@ -19,7 +23,11 @@
     "en": "quotation",
     "tag": "B2 | Service & Dienstleistungen | Bestellungen, Verträge & Bezahlung | Grundwortschatz",
     "l": "b2-service-dienstleistungen-bestellungen-vertraege-bezahlung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e69cf0ab89",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "das Angebot, Angebote (Sonderpreis)",
@@ -30,7 +38,11 @@
     "en": "special offer",
     "tag": "B2 | Service & Dienstleistungen | Bestellungen, Verträge & Bezahlung | Grundwortschatz",
     "l": "b2-service-dienstleistungen-bestellungen-vertraege-bezahlung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b5e59daf11",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "der Gutschein, -e",
@@ -41,7 +53,11 @@
     "en": "voucher",
     "tag": "B2 | Service & Dienstleistungen | Bestellungen, Verträge & Bezahlung | Grundwortschatz",
     "l": "b2-service-dienstleistungen-bestellungen-vertraege-bezahlung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-67dafcf17c",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "der Vertrag, Verträge",
@@ -52,7 +68,12 @@
     "en": "contract",
     "tag": "B2 | Service & Dienstleistungen | Bestellungen, Verträge & Bezahlung | Grundwortschatz",
     "l": "b2-service-dienstleistungen-bestellungen-vertraege-bezahlung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-4b2a96855c",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Verträge"
   },
   {
     "w": "die Bestellung, Bestellungen",
@@ -63,7 +84,12 @@
     "en": "order",
     "tag": "B2 | Service & Dienstleistungen | Bestellungen, Verträge & Bezahlung | Grundwortschatz",
     "l": "b2-service-dienstleistungen-bestellungen-vertraege-bezahlung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c6bdc5cc94",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Bestellungen"
   },
   {
     "w": "die Quittung, Quittungen",
@@ -74,7 +100,12 @@
     "en": "receipt",
     "tag": "B2 | Service & Dienstleistungen | Bestellungen, Verträge & Bezahlung | Grundwortschatz",
     "l": "b2-service-dienstleistungen-bestellungen-vertraege-bezahlung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2e658b1f7a",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Quittungen"
   },
   {
     "w": "etw. (Akk.) bezahlen",
@@ -85,7 +116,10 @@
     "en": "pay for",
     "tag": "B2 | Service & Dienstleistungen | Bestellungen, Verträge & Bezahlung | Grundwortschatz",
     "l": "b2-service-dienstleistungen-bestellungen-vertraege-bezahlung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9ee4d0e3e3",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "etw. (Akk.) unterschreiben",
@@ -96,7 +130,10 @@
     "en": "sign",
     "tag": "B2 | Service & Dienstleistungen | Bestellungen, Verträge & Bezahlung | Grundwortschatz",
     "l": "b2-service-dienstleistungen-bestellungen-vertraege-bezahlung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-015b340564",
+    "pos": "verb",
+    "level": "B2"
   },
   {
     "w": "das Schnäppchen, -",
@@ -107,7 +144,11 @@
     "en": "bargain",
     "tag": "B2 | Service & Dienstleistungen | Bestellungen, Verträge & Bezahlung | Erweiterter Wortschatz",
     "l": "b2-service-dienstleistungen-bestellungen-vertraege-bezahlung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f46f7439a0",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das"
   },
   {
     "w": "der Zahlungsbeleg, Zahlungsbelege",
@@ -118,7 +159,12 @@
     "en": "proof of payment",
     "tag": "B2 | Service & Dienstleistungen | Bestellungen, Verträge & Bezahlung | Erweiterter Wortschatz",
     "l": "b2-service-dienstleistungen-bestellungen-vertraege-bezahlung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-0abe71cb8c",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Zahlungsbelege"
   },
   {
     "w": "der Zusatz, Zusätze",
@@ -129,7 +175,12 @@
     "en": "additional clause",
     "tag": "B2 | Service & Dienstleistungen | Bestellungen, Verträge & Bezahlung | Erweiterter Wortschatz",
     "l": "b2-service-dienstleistungen-bestellungen-vertraege-bezahlung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1837f3597d",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Zusätze"
   },
   {
     "w": "die Stornierung, Stornierungen",
@@ -140,7 +191,12 @@
     "en": "cancellation",
     "tag": "B2 | Service & Dienstleistungen | Bestellungen, Verträge & Bezahlung | Erweiterter Wortschatz",
     "l": "b2-service-dienstleistungen-bestellungen-vertraege-bezahlung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-00dd3603db",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Stornierungen"
   },
   {
     "w": "fällig",
@@ -151,7 +207,10 @@
     "en": "due",
     "tag": "B2 | Service & Dienstleistungen | Bestellungen, Verträge & Bezahlung | Erweiterter Wortschatz",
     "l": "b2-service-dienstleistungen-bestellungen-vertraege-bezahlung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-14ed779012",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "je nach + Dat. variieren",
@@ -162,7 +221,18 @@
     "en": "vary",
     "tag": "B2 | Service & Dienstleistungen | Bestellungen, Verträge & Bezahlung | Erweiterter Wortschatz",
     "l": "b2-service-dienstleistungen-bestellungen-vertraege-bezahlung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-e37054a03f",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "nach",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: nach + Dativ",
+      "zweiteiliger Konnektor"
+    ]
   },
   {
     "w": "limitiert",
@@ -173,7 +243,10 @@
     "en": "limited",
     "tag": "B2 | Service & Dienstleistungen | Bestellungen, Verträge & Bezahlung | Erweiterter Wortschatz",
     "l": "b2-service-dienstleistungen-bestellungen-vertraege-bezahlung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a48f98bbc4",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "sich gegenseitig ausschließen",
@@ -184,7 +257,13 @@
     "en": "be mutually exclusive",
     "tag": "B2 | Service & Dienstleistungen | Bestellungen, Verträge & Bezahlung | Erweiterter Wortschatz",
     "l": "b2-service-dienstleistungen-bestellungen-vertraege-bezahlung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-20e8937481",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "reflexives Verb"
+    ]
   },
   {
     "w": "verlockend",
@@ -195,7 +274,10 @@
     "en": "tempting",
     "tag": "B2 | Service & Dienstleistungen | Bestellungen, Verträge & Bezahlung | Erweiterter Wortschatz",
     "l": "b2-service-dienstleistungen-bestellungen-vertraege-bezahlung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-66ea7f8ac0",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "ausverkauft sein",
@@ -207,7 +289,10 @@
     "tag": "B2 | Service & Dienstleistungen | Bestellungen, Verträge & Bezahlung | Kollokationen",
     "l": "b2-service-dienstleistungen-bestellungen-vertraege-bezahlung",
     "sourceType": "library",
-    "coll": "ausverkauft|sein"
+    "coll": "ausverkauft|sein",
+    "id": "wq-f59ba558f3",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "eine Bestellung bestätigen",
@@ -219,7 +304,10 @@
     "tag": "B2 | Service & Dienstleistungen | Bestellungen, Verträge & Bezahlung | Kollokationen",
     "l": "b2-service-dienstleistungen-bestellungen-vertraege-bezahlung",
     "sourceType": "library",
-    "coll": "eine Bestellung|bestätigen"
+    "coll": "eine Bestellung|bestätigen",
+    "id": "wq-bc9490df5e",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "eine Rechnung begleichen",
@@ -231,7 +319,10 @@
     "tag": "B2 | Service & Dienstleistungen | Bestellungen, Verträge & Bezahlung | Kollokationen",
     "l": "b2-service-dienstleistungen-bestellungen-vertraege-bezahlung",
     "sourceType": "library",
-    "coll": "eine Rechnung|begleichen"
+    "coll": "eine Rechnung|begleichen",
+    "id": "wq-1b0a050f6a",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "einen Betrag auf ein Konto (Akk.) überweisen",
@@ -243,7 +334,10 @@
     "tag": "B2 | Service & Dienstleistungen | Bestellungen, Verträge & Bezahlung | Kollokationen",
     "l": "b2-service-dienstleistungen-bestellungen-vertraege-bezahlung",
     "sourceType": "library",
-    "coll": "einen Betrag auf ein Konto (Akk.)|überweisen"
+    "coll": "einen Betrag auf ein Konto (Akk.)|überweisen",
+    "id": "wq-fc157e22d0",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "einen Betrag von einem Konto abbuchen",
@@ -255,7 +349,10 @@
     "tag": "B2 | Service & Dienstleistungen | Bestellungen, Verträge & Bezahlung | Kollokationen",
     "l": "b2-service-dienstleistungen-bestellungen-vertraege-bezahlung",
     "sourceType": "library",
-    "coll": "einen Betrag von einem Konto|abbuchen"
+    "coll": "einen Betrag von einem Konto|abbuchen",
+    "id": "wq-e41e7bfdbb",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "einen Vertrag mit + Dat. abschließen",
@@ -267,7 +364,17 @@
     "tag": "B2 | Service & Dienstleistungen | Bestellungen, Verträge & Bezahlung | Kollokationen",
     "l": "b2-service-dienstleistungen-bestellungen-vertraege-bezahlung",
     "sourceType": "library",
-    "coll": "einen Vertrag mit + Dat.|abschließen"
+    "coll": "einen Vertrag mit + Dat.|abschließen",
+    "id": "wq-c3eba7f1ee",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ"
+    ]
   },
   {
     "w": "eine Zahlung leisten",
@@ -279,7 +386,13 @@
     "tag": "B2 | Service & Dienstleistungen | Bestellungen, Verträge & Bezahlung | Nomen-Verb-Verbindungen",
     "l": "b2-service-dienstleistungen-bestellungen-vertraege-bezahlung",
     "sourceType": "library",
-    "nvv": "eine Zahlung|leisten"
+    "nvv": "eine Zahlung|leisten",
+    "id": "wq-f121d740b9",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "jdm. etw. in Rechnung stellen",
@@ -291,7 +404,13 @@
     "tag": "B2 | Service & Dienstleistungen | Bestellungen, Verträge & Bezahlung | Nomen-Verb-Verbindungen",
     "l": "b2-service-dienstleistungen-bestellungen-vertraege-bezahlung",
     "sourceType": "library",
-    "nvv": "jdm. etw. in Rechnung|stellen"
+    "nvv": "jdm. etw. in Rechnung|stellen",
+    "id": "wq-84664dc6f6",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Wie setzt sich der Betrag zusammen?",
@@ -302,7 +421,10 @@
     "en": "how is the amount broken down?",
     "tag": "B2 | Service & Dienstleistungen | Bestellungen, Verträge & Bezahlung | Redemittel",
     "l": "b2-service-dienstleistungen-bestellungen-vertraege-bezahlung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-52c9640985",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "der Ausverkauf, Ausverkäufe",
@@ -313,7 +435,12 @@
     "en": "clearance sale",
     "tag": "B2 | Service & Dienstleistungen | Bestellungen, Verträge & Bezahlung | Wortbildung",
     "l": "b2-service-dienstleistungen-bestellungen-vertraege-bezahlung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ff4d0613fb",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Ausverkäufe"
   },
   {
     "w": "sein + zu + Infinitiv (Pflicht)",
@@ -324,6 +451,12 @@
     "en": "must be done",
     "tag": "B2 | Service & Dienstleistungen | Bestellungen, Verträge & Bezahlung | Grammatik im Kontext",
     "l": "b2-service-dienstleistungen-bestellungen-vertraege-bezahlung",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f0031f0bb6",
+    "pos": "other",
+    "level": "B2",
+    "grammar": [
+      "Infinitivkonstruktion"
+    ]
   }
 ]

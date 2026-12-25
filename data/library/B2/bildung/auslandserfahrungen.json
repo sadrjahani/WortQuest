@@ -8,7 +8,11 @@
     "en": "local resident",
     "tag": "B2 | Bildung & Berufsorientierung | Auslandserfahrungen & Reisen | Grundwortschatz",
     "l": "b2-bildung-auslandserfahrungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-be396a55dd",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "der Gelegenheitsjob, Gelegenheitsjobs",
@@ -19,7 +23,12 @@
     "en": "casual/odd job",
     "tag": "B2 | Bildung & Berufsorientierung | Auslandserfahrungen & Reisen | Grundwortschatz",
     "l": "b2-bildung-auslandserfahrungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f1f7867fc0",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Gelegenheitsjobs"
   },
   {
     "w": "der Auslandsaufenthalt, Auslandsaufenthalte",
@@ -30,7 +39,12 @@
     "en": "stay abroad",
     "tag": "B2 | Bildung & Berufsorientierung | Auslandserfahrungen & Reisen | Grundwortschatz",
     "l": "b2-bildung-auslandserfahrungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-d4e0a58b2a",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Auslandsaufenthalte"
   },
   {
     "w": "die Lebenshaltungskosten (Pl.)",
@@ -41,7 +55,11 @@
     "en": "living expenses",
     "tag": "B2 | Bildung & Berufsorientierung | Auslandserfahrungen & Reisen | Grundwortschatz",
     "l": "b2-bildung-auslandserfahrungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-311a4b5f9d",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "der Zuschuss, Zuschüsse",
@@ -52,7 +70,12 @@
     "en": "subsidy/grant",
     "tag": "B2 | Bildung & Berufsorientierung | Auslandserfahrungen & Reisen | Erweiterter Wortschatz",
     "l": "b2-bildung-auslandserfahrungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-79943bc36c",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Zuschüsse"
   },
   {
     "w": "etwas auf + Akk. begrenzen",
@@ -63,7 +86,17 @@
     "en": "limit something to",
     "tag": "B2 | Bildung & Berufsorientierung | Auslandserfahrungen & Reisen | Erweiterter Wortschatz",
     "l": "b2-bildung-auslandserfahrungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-89ee5c46a0",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "auf",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: auf + Akkusativ"
+    ]
   },
   {
     "w": "sich (Dat.) etwas (Akk.) leisten",
@@ -74,7 +107,13 @@
     "en": "to afford",
     "tag": "B2 | Bildung & Berufsorientierung | Auslandserfahrungen & Reisen | Erweiterter Wortschatz",
     "l": "b2-bildung-auslandserfahrungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-7b01995e8c",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "reflexives Verb"
+    ]
   },
   {
     "w": "etwas bewerten",
@@ -85,7 +124,10 @@
     "en": "evaluate",
     "tag": "B2 | Bildung & Berufsorientierung | Auslandserfahrungen & Reisen | Erweiterter Wortschatz",
     "l": "b2-bildung-auslandserfahrungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-4d8776d20f",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "lohnend",
@@ -96,7 +138,10 @@
     "en": "worthwhile/rewarding",
     "tag": "B2 | Bildung & Berufsorientierung | Auslandserfahrungen & Reisen | Erweiterter Wortschatz",
     "l": "b2-bildung-auslandserfahrungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-ca787acfee",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "etwas auf eigene Faust unternehmen",
@@ -108,7 +153,10 @@
     "tag": "B2 | Bildung & Berufsorientierung | Auslandserfahrungen & Reisen | Kollokationen",
     "l": "b2-bildung-auslandserfahrungen",
     "sourceType": "library",
-    "coll": "etwas auf eigene Faust|unternehmen"
+    "coll": "etwas auf eigene Faust|unternehmen",
+    "id": "wq-6e6023eb9e",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "sich erfüllen (Wunsch)",
@@ -119,7 +167,13 @@
     "en": "a wish comes true",
     "tag": "B2 | Bildung & Berufsorientierung | Auslandserfahrungen & Reisen | Kollokationen",
     "l": "b2-bildung-auslandserfahrungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-c7fcd7088b",
+    "pos": "verb",
+    "level": "B2",
+    "grammar": [
+      "reflexives Verb"
+    ]
   },
   {
     "w": "den Aufenthalt finanzieren",
@@ -131,7 +185,10 @@
     "tag": "B2 | Bildung & Berufsorientierung | Auslandserfahrungen & Reisen | Kollokationen",
     "l": "b2-bildung-auslandserfahrungen",
     "sourceType": "library",
-    "coll": "den Aufenthalt|finanzieren"
+    "coll": "den Aufenthalt|finanzieren",
+    "id": "wq-a3db11f0af",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "sich (Dat.) einen Wunsch erfüllen",
@@ -143,7 +200,13 @@
     "tag": "B2 | Bildung & Berufsorientierung | Auslandserfahrungen & Reisen | Kollokationen",
     "l": "b2-bildung-auslandserfahrungen",
     "sourceType": "library",
-    "coll": "sich (Dat.) einen Wunsch|erfüllen"
+    "coll": "sich (Dat.) einen Wunsch|erfüllen",
+    "id": "wq-d0ee3b0fea",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "reflexives Verb"
+    ]
   },
   {
     "w": "eine Erfahrung nicht missen wollen",
@@ -154,7 +217,10 @@
     "en": "be glad to have had an experience",
     "tag": "B2 | Bildung & Berufsorientierung | Auslandserfahrungen & Reisen | Redemittel",
     "l": "b2-bildung-auslandserfahrungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3d5149f664",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "rückblickend würde ich …",
@@ -165,7 +231,10 @@
     "en": "looking back, I would …",
     "tag": "B2 | Bildung & Berufsorientierung | Auslandserfahrungen & Reisen | Redemittel",
     "l": "b2-bildung-auslandserfahrungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-22f31eaac8",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "dummerweise",
@@ -176,7 +245,10 @@
     "en": "unfortunately",
     "tag": "B2 | Bildung & Berufsorientierung | Auslandserfahrungen & Reisen | Wortbildung",
     "l": "b2-bildung-auslandserfahrungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f658980c2f",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "überraschenderweise",
@@ -187,7 +259,10 @@
     "en": "surprisingly",
     "tag": "B2 | Bildung & Berufsorientierung | Auslandserfahrungen & Reisen | Wortbildung",
     "l": "b2-bildung-auslandserfahrungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2f7631044b",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "glücklicherweise",
@@ -198,7 +273,10 @@
     "en": "fortunately",
     "tag": "B2 | Bildung & Berufsorientierung | Auslandserfahrungen & Reisen | Wortbildung",
     "l": "b2-bildung-auslandserfahrungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-899e61da1e",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "solange + Nebensatz",
@@ -209,7 +287,13 @@
     "en": "as long as",
     "tag": "B2 | Bildung & Berufsorientierung | Auslandserfahrungen & Reisen | Grammatik im Kontext",
     "l": "b2-bildung-auslandserfahrungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2111bf1f46",
+    "pos": "other",
+    "level": "B2",
+    "grammar": [
+      "Nebensatz"
+    ]
   },
   {
     "w": "nach + Dat.",
@@ -220,7 +304,17 @@
     "en": "after",
     "tag": "B2 | Bildung & Berufsorientierung | Auslandserfahrungen & Reisen | Grammatik im Kontext",
     "l": "b2-bildung-auslandserfahrungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f595071280",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "nach",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: nach + Dativ"
+    ]
   },
   {
     "w": "die Aufenthaltserlaubnis, Aufenthaltserlaubnisse",
@@ -231,6 +325,11 @@
     "en": "residence permit",
     "tag": "B2 | Bildung & Berufsorientierung | Auslandserfahrungen & Reisen | Lesewortschatz",
     "l": "b2-bildung-auslandserfahrungen",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-22e9e115d7",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Aufenthaltserlaubnisse"
   }
 ]

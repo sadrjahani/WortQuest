@@ -8,7 +8,12 @@
     "en": "gallery",
     "tag": "B2 | Stadtleben & Mobilität | Kultur & Freizeit in der Stadt | Grundwortschatz",
     "l": "b2-stadtleben-kultur-freizeit",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-60f83823f6",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Galerien"
   },
   {
     "w": "das Meisterwerk, Meisterwerke",
@@ -19,7 +24,12 @@
     "en": "masterpiece",
     "tag": "B2 | Stadtleben & Mobilität | Kultur & Freizeit in der Stadt | Grundwortschatz",
     "l": "b2-stadtleben-kultur-freizeit",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-dc4c410be1",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Meisterwerke"
   },
   {
     "w": "das Freizeitangebot, Freizeitangebote",
@@ -30,7 +40,12 @@
     "en": "leisure activity on offer",
     "tag": "B2 | Stadtleben & Mobilität | Kultur & Freizeit in der Stadt | Grundwortschatz",
     "l": "b2-stadtleben-kultur-freizeit",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-04477abb1e",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Freizeitangebote"
   },
   {
     "w": "der Veranstaltungskalender, Veranstaltungskalender",
@@ -41,7 +56,12 @@
     "en": "events calendar",
     "tag": "B2 | Stadtleben & Mobilität | Kultur & Freizeit in der Stadt | Grundwortschatz",
     "l": "b2-stadtleben-kultur-freizeit",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-a7de968a50",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der",
+    "plural": "Veranstaltungskalender"
   },
   {
     "w": "der Liebhaber, Liebhaber (Interesse)",
@@ -52,7 +72,11 @@
     "en": "enthusiast",
     "tag": "B2 | Stadtleben & Mobilität | Kultur & Freizeit in der Stadt | Erweiterter Wortschatz",
     "l": "b2-stadtleben-kultur-freizeit",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-59762b16cc",
+    "pos": "noun",
+    "level": "B2",
+    "article": "der"
   },
   {
     "w": "das Spektakel, Spektakel",
@@ -63,7 +87,12 @@
     "en": "spectacle",
     "tag": "B2 | Stadtleben & Mobilität | Kultur & Freizeit in der Stadt | Erweiterter Wortschatz",
     "l": "b2-stadtleben-kultur-freizeit",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9b48c2487e",
+    "pos": "noun",
+    "level": "B2",
+    "article": "das",
+    "plural": "Spektakel"
   },
   {
     "w": "herausragend",
@@ -74,7 +103,10 @@
     "en": "outstanding",
     "tag": "B2 | Stadtleben & Mobilität | Kultur & Freizeit in der Stadt | Erweiterter Wortschatz",
     "l": "b2-stadtleben-kultur-freizeit",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-2c6795a9bf",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "die Leidenschaft für + Akk., Leidenschaften",
@@ -85,7 +117,19 @@
     "en": "passion",
     "tag": "B2 | Stadtleben & Mobilität | Kultur & Freizeit in der Stadt | Erweiterter Wortschatz",
     "l": "b2-stadtleben-kultur-freizeit",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-df628c0cf9",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Leidenschaften",
+    "pattern": {
+      "preposition": "für",
+      "case": "Akkusativ"
+    },
+    "grammar": [
+      "Präposition: für + Akkusativ"
+    ]
   },
   {
     "w": "die Einigung, Einigungen",
@@ -96,7 +140,12 @@
     "en": "agreement",
     "tag": "B2 | Stadtleben & Mobilität | Kultur & Freizeit in der Stadt | Wortfamilien",
     "l": "b2-stadtleben-kultur-freizeit",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-9e3ede6617",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die",
+    "plural": "Einigungen"
   },
   {
     "w": "sich mit + Dat. auf + Akk. einigen",
@@ -107,7 +156,18 @@
     "en": "to agree, reach agreement",
     "tag": "B2 | Stadtleben & Mobilität | Kultur & Freizeit in der Stadt | Wortfamilien",
     "l": "b2-stadtleben-kultur-freizeit",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5d5a373fc6",
+    "pos": "verb phrase",
+    "level": "B2",
+    "pattern": {
+      "preposition": "mit",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Verb mit Präposition: mit + Dativ",
+      "reflexives Verb"
+    ]
   },
   {
     "w": "eine Vielzahl von + Dat. (die Vielzahl, Sg.)",
@@ -118,7 +178,17 @@
     "en": "a large number of",
     "tag": "B2 | Stadtleben & Mobilität | Kultur & Freizeit in der Stadt | Kollokationen",
     "l": "b2-stadtleben-kultur-freizeit",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-041a338bf0",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "von",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: von + Dativ"
+    ]
   },
   {
     "w": "eine Ausstellung besuchen",
@@ -130,7 +200,10 @@
     "tag": "B2 | Stadtleben & Mobilität | Kultur & Freizeit in der Stadt | Kollokationen",
     "l": "b2-stadtleben-kultur-freizeit",
     "sourceType": "library",
-    "coll": "eine Ausstellung|besuchen"
+    "coll": "eine Ausstellung|besuchen",
+    "id": "wq-779fd1f6f0",
+    "pos": "verb phrase",
+    "level": "B2"
   },
   {
     "w": "zu einer Einigung kommen",
@@ -142,7 +215,13 @@
     "tag": "B2 | Stadtleben & Mobilität | Kultur & Freizeit in der Stadt | Nomen-Verb-Verbindungen",
     "l": "b2-stadtleben-kultur-freizeit",
     "sourceType": "library",
-    "nvv": "zu einer Einigung|kommen"
+    "nvv": "zu einer Einigung|kommen",
+    "id": "wq-05a3398880",
+    "pos": "verb phrase",
+    "level": "B2",
+    "grammar": [
+      "Nomen-Verb-Verbindung"
+    ]
   },
   {
     "w": "Wie wäre es, wenn wir …?",
@@ -153,7 +232,10 @@
     "en": "How about …?",
     "tag": "B2 | Stadtleben & Mobilität | Kultur & Freizeit in der Stadt | Redemittel",
     "l": "b2-stadtleben-kultur-freizeit",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-fdeff587c0",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Ich hätte einen Gegenvorschlag.",
@@ -164,7 +246,10 @@
     "en": "I have an alternative suggestion.",
     "tag": "B2 | Stadtleben & Mobilität | Kultur & Freizeit in der Stadt | Redemittel",
     "l": "b2-stadtleben-kultur-freizeit",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-40013dd406",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "Das käme für mich infrage.",
@@ -175,7 +260,10 @@
     "en": "That would be an option for me.",
     "tag": "B2 | Stadtleben & Mobilität | Kultur & Freizeit in der Stadt | Redemittel",
     "l": "b2-stadtleben-kultur-freizeit",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-0264e1353d",
+    "pos": "expression",
+    "level": "B2"
   },
   {
     "w": "von + Dat. begeistert sein",
@@ -186,7 +274,17 @@
     "en": "be enthusiastic about",
     "tag": "B2 | Stadtleben & Mobilität | Kultur & Freizeit in der Stadt | Grammatik im Kontext",
     "l": "b2-stadtleben-kultur-freizeit",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b3214a5bf9",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "von",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: von + Dativ"
+    ]
   },
   {
     "w": "bei + Dat. beliebt sein",
@@ -197,7 +295,17 @@
     "en": "to be popular with",
     "tag": "B2 | Stadtleben & Mobilität | Kultur & Freizeit in der Stadt | Grammatik im Kontext",
     "l": "b2-stadtleben-kultur-freizeit",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-424365c98a",
+    "pos": "other",
+    "level": "B2",
+    "pattern": {
+      "preposition": "bei",
+      "case": "Dativ"
+    },
+    "grammar": [
+      "Präposition: bei + Dativ"
+    ]
   },
   {
     "w": "gutbürgerlich (Küche)",
@@ -208,6 +316,9 @@
     "en": "traditional home-style",
     "tag": "B2 | Stadtleben & Mobilität | Kultur & Freizeit in der Stadt | Lesewortschatz",
     "l": "b2-stadtleben-kultur-freizeit",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1417c0a5f8",
+    "pos": "other",
+    "level": "B2"
   }
 ]

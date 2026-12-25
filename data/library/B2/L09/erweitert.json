@@ -8,7 +8,11 @@
     "en": "initiative",
     "l": "demo-b2-uni-erweitert",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-5b7756dfbe",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "sich einarbeiten",
@@ -19,7 +23,14 @@
     "en": "get familiar with a subject",
     "l": "demo-b2-uni-erweitert",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-3783f90ca3",
+    "pos": "verb",
+    "level": "B2",
+    "grammar": [
+      "reflexives Verb",
+      "trennbares Verb"
+    ]
   },
   {
     "w": "die Gewichtung, -en",
@@ -30,7 +41,11 @@
     "en": "weighting",
     "l": "demo-b2-uni-erweitert",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-b1a5c14545",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "die Überschneidung, -en",
@@ -41,7 +56,11 @@
     "en": "overlap",
     "l": "demo-b2-uni-erweitert",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-aa62eb7f8b",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   },
   {
     "w": "belastbar",
@@ -52,7 +71,10 @@
     "en": "robust; reliable",
     "l": "demo-b2-uni-erweitert",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-1f837af491",
+    "pos": "other",
+    "level": "B2"
   },
   {
     "w": "abwägen",
@@ -63,7 +85,13 @@
     "en": "weigh up",
     "l": "demo-b2-uni-erweitert",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-f22c030156",
+    "pos": "verb",
+    "level": "B2",
+    "grammar": [
+      "trennbares Verb"
+    ]
   },
   {
     "w": "die Nachbereitung, -en",
@@ -74,6 +102,10 @@
     "en": "follow-up work",
     "l": "demo-b2-uni-erweitert",
     "tag": "B2 · An der Uni · Original demo",
-    "sourceType": "library"
+    "sourceType": "library",
+    "id": "wq-0e9c459e6a",
+    "pos": "noun",
+    "level": "B2",
+    "article": "die"
   }
 ]

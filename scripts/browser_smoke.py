@@ -7,6 +7,7 @@ Set CHROMIUM_EXECUTABLE for an existing browser.
 """
 from functools import partial
 from http.server import SimpleHTTPRequestHandler, ThreadingHTTPServer
+import json
 import os
 from pathlib import Path
 from threading import Thread
@@ -25,6 +26,73 @@ WORDS = [
 for word in WORDS:
     word['def'] = word.pop('def_')
 WORDS.append(dict(w='die Brücke',en='bridge',fa='',l=EN_ONLY,sourceType='personal'))
+
+MANIFEST = json.loads((ROOT/'data/library/manifest.json').read_text(encoding='utf-8'))
+
+
+def total(order, without_first=False):
+    # Catalogue counts come from the manifest, so data edits do not break this test.
+    packs = [pack for pack in MANIFEST['lessons'] if pack['topicOrder'] == order]
+    return sum(pack['count'] for pack in packs) - (packs[0]['count'] if without_first else 0)
+
+
+def open_settings(page):
+    page.locator('#settings').evaluate('(el) => el.open = true')
+
+
+def set_language(page, value):
+    open_settings(page)
+    page.locator('#language').select_option(value)
+    page.locator('#settings').evaluate('(el) => el.open = false')
+
+
+def toggle_theme(page):
+    open_settings(page)
+    page.locator('#theme').click()
+    page.locator('#settings').evaluate('(el) => el.open = false')
+
+
+def stored(page, key, fallback):
+    return page.evaluate('([k, f]) => JSON.parse(localStorage.getItem(k) || f)', [key, fallback])
+
+
+def daily_practice(page):
+    # First session introduces words and checks them by choice.
+    page.locator('#homeQuick').click()
+    expect(page.locator('#today')).to_be_visible()
+    for _ in range(80):
+        buttons = page.locator('#todayCard button:enabled')
+        if not buttons.count():
+            break
+        buttons.first.click()
+    assert page.locator('#todayCard button').count() == 0
+    # A later day: recall is typed, or blanked out in the example after two recalls.
+    page.evaluate("""() => {
+        const memory = JSON.parse(localStorage.getItem('wq_memory_v1'));
+        for (const [id, r] of Object.entries(memory)) {
+            r.due = Date.now() + 9 * 864e5; r.last = Date.now() - 2 * 864e5; r.state = 2;
+            const [target, direction, term, context] = JSON.parse(id);
+            memory[JSON.stringify([target, 'reverse', term, context])] = {...r, reps: 2, due: Date.now() - 1000};
+        }
+        localStorage.setItem('wq_memory_v1', JSON.stringify(memory));
+    }""")
+    page.reload()
+    page.locator('#homeQuick').click()
+    blanks = 0
+    for _ in range(80):
+        field = page.locator('#todayCard input:enabled')
+        if field.count():
+            blanks += page.locator('#todayCard .term', has_text='_____').count()
+            field.fill(page.evaluate('today.queue[today.index].word.w'))
+            field.press('Enter')
+            page.wait_for_timeout(300)
+            expect(page.locator('#todayCard')).to_contain_text('✓')
+        buttons = page.locator('#todayCard button:enabled')
+        if not buttons.count():
+            break
+        buttons.first.click()
+    assert blanks > 0, 'no cloze exercise appeared'
+    page.locator('#todayExit').click()
 
 
 def main():
@@ -54,15 +122,15 @@ def main():
                 page.locator('#downloadVocabularyTemplate').click()
             assert template_download.value.suggested_filename == 'WortQuest-Vocabulary-Template.xlsx'
             assert Path(template_download.value.path()).read_bytes() == (ROOT/'examples/WortQuest-Vocabulary-Template.xlsx').read_bytes()
-            page.locator('#language').select_option('fa')
+            set_language(page, 'fa')
             expect(page.locator('#importPrompt')).to_have_attribute('dir','rtl')
             assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth + 1')
-            page.locator('#language').select_option('de')
+            set_language(page, 'de')
             expect(page.locator('#importGuideTitle')).to_have_text('Eigene Wortschatzdatei erstellen')
             with page.expect_download() as prompt_download:
                 page.locator('#downloadImportPrompt').click()
             assert prompt_download.value.suggested_filename == 'WortQuest-Excel-Prompt-de.txt'
-            page.locator('#language').select_option('en')
+            set_language(page, 'en')
             page.locator('#importGuideTitle').click()
             expect(page.locator('#importGuideBody')).to_be_hidden()
             topics = page.locator('#lessonList .lessonTopic')
@@ -84,14 +152,14 @@ def main():
             assert whole.evaluate('(el) => el.indeterminate')
             whole.click()
             expect(whole).to_be_checked()
-            expect(topic.locator('.topicMeta')).to_contain_text('492 / 492')
+            expect(topic.locator('.topicMeta')).to_contain_text(f'{total(9)} / {total(9)}')
             topic.locator('.topicToggle').click()
             expect(topic.locator('.topicChildren')).to_be_visible()
             expect(topic.locator('.lessonRow')).to_have_count(12)
             topic.locator('.lessonRow input').first.uncheck()
             assert whole.evaluate('(el) => el.indeterminate')
-            expect(topic.locator('.topicMeta')).to_contain_text('484 / 492')
-            expect(page.locator('#selection')).to_contain_text('484')
+            expect(topic.locator('.topicMeta')).to_contain_text(f'{total(9, True)} / {total(9)}')
+            expect(page.locator('#selection')).to_contain_text(str(total(9, True)))
             topic.locator('.topicToggle').click()
             expect(topic.locator('.topicChildren')).to_be_hidden()
             whole.click()
@@ -101,48 +169,49 @@ def main():
             friend_select = friendship.locator('.topicSelect input')
             expect(friend_select).not_to_be_checked()
             friend_select.check()
-            expect(friendship.locator('.topicMeta')).to_contain_text('189 / 189')
+            expect(friendship.locator('.topicMeta')).to_contain_text(f'{total(1)} / {total(1)}')
             friendship.locator('.topicToggle').click()
             expect(friendship.locator('.lessonRow')).to_have_count(5)
             friendship.locator('.lessonRow input').first.uncheck()
             assert friend_select.evaluate('(el) => el.indeterminate')
-            expect(friendship.locator('.topicMeta')).to_contain_text('153 / 189')
-            expect(topic.locator('.topicMeta')).to_contain_text('492 / 492')
+            expect(friendship.locator('.topicMeta')).to_contain_text(f'{total(1, True)} / {total(1)}')
+            expect(topic.locator('.topicMeta')).to_contain_text(f'{total(9)} / {total(9)}')
             friendship.locator('.topicToggle').click()
             friend_select.check()
-            expect(page.locator('#selection')).to_contain_text('681')
+            expect(page.locator('#selection')).to_contain_text(str(total(1) + total(9)))
             work = topics.nth(1)
             work_select = work.locator('.topicSelect input')
             expect(work_select).not_to_be_checked()
             work_select.check()
-            expect(work.locator('.topicMeta')).to_contain_text('209 / 209')
+            expect(work.locator('.topicMeta')).to_contain_text(f'{total(2)} / {total(2)}')
             work.locator('.topicToggle').click()
             expect(work.locator('.lessonRow')).to_have_count(5)
             work.locator('.lessonRow input').first.uncheck()
             assert work_select.evaluate('(el) => el.indeterminate')
-            expect(work.locator('.topicMeta')).to_contain_text('159 / 209')
-            expect(friendship.locator('.topicMeta')).to_contain_text('189 / 189')
+            expect(work.locator('.topicMeta')).to_contain_text(f'{total(2, True)} / {total(2)}')
+            expect(friendship.locator('.topicMeta')).to_contain_text(f'{total(1)} / {total(1)}')
             work.locator('.topicToggle').click()
             work_select.check()
-            expect(page.locator('#selection')).to_contain_text('890')
-            for index,total,remaining in [(2,212,179),(3,95,76),(4,113,96),(5,125,98),(6,127,100),(7,144,121),(9,141,105)]:
+            expect(page.locator('#selection')).to_contain_text(str(total(1) + total(2) + total(9)))
+            for index in (2, 3, 4, 5, 6, 7, 9):
+                count, remaining = total(index + 1), total(index + 1, True)
                 new_topic = topics.nth(index)
                 new_select = new_topic.locator('.topicSelect input')
                 expect(new_select).not_to_be_checked()
                 new_select.check()
-                expect(new_topic.locator('.topicMeta')).to_contain_text(f'{total} / {total}')
+                expect(new_topic.locator('.topicMeta')).to_contain_text(f'{count} / {count}')
                 new_topic.locator('.topicToggle').click()
                 expect(new_topic.locator('.lessonRow')).to_have_count(5)
                 new_topic.locator('.lessonRow input').first.uncheck()
                 assert new_select.evaluate('(el) => el.indeterminate')
-                expect(new_topic.locator('.topicMeta')).to_contain_text(f'{remaining} / {total}')
+                expect(new_topic.locator('.topicMeta')).to_contain_text(f'{remaining} / {count}')
                 new_topic.locator('.topicToggle').click()
                 new_select.check()
-            expect(page.locator('#selection')).to_contain_text('1710')
-            page.locator('#language').select_option('fa')
+            expect(page.locator('#selection')).to_contain_text(str(sum(p['count'] for p in MANIFEST['lessons'])))
+            set_language(page, 'fa')
             expect(topic.locator('.topicSelect')).to_contain_text('کل مبحث')
             expect(page.locator('html')).to_have_attribute('dir','rtl')
-            page.locator('#theme').click()
+            toggle_theme(page)
             assert page.evaluate('document.documentElement.scrollWidth <= window.innerWidth + 1')
             page.evaluate("""({words,lesson})=>{
                 localStorage.clear();
@@ -151,24 +220,18 @@ def main():
                 localStorage.setItem('wq_selected', JSON.stringify([lesson]));
                 localStorage.setItem('wq_guide_seen','true');
             }""", {'words': WORDS, 'lesson': LESSON})
+            page.goto(url + '#home')
             page.reload()
             expect(page.locator('html')).to_have_attribute('lang','en')
             expect(page.locator('#homeView')).to_be_visible()
             expect(page.locator('#setup')).to_be_hidden()
             expect(page.locator('#welcomeGuide')).to_be_hidden()
-            page.locator('#homeQuick').click()
-            expect(page.locator('#learnPanel')).to_be_visible()
-            expect(page.locator('#learnMeta')).to_contain_text('1 / 10')
-            expect(page.locator('#studyRating')).to_be_hidden()
-            page.locator('#studyFlip').click()
-            expect(page.locator('#studyRating')).to_be_visible()
-            page.locator('#rateGood').click()
-            expect(page.locator('#learnMeta')).to_contain_text('2 / 10')
-            assert page.evaluate("Object.keys(JSON.parse(localStorage.getItem('wq_study_reviews_v1')||'{}')).length") == 1
-            assert page.evaluate("JSON.parse(localStorage.getItem('wq_hist')||'{}')") == {}
-            page.locator('#studyClose').click()
-            page.locator('#navHome').click()
-            page.locator('#homeChoose').click()
+            daily_practice(page)
+            assert not errors, errors
+            # Restart from clean data for the flashcard and game checks.
+            page.evaluate("() => ['wq_memory_v1','wq_hist','wq_today','wq_activity'].forEach(k => localStorage.removeItem(k))")
+            page.reload()
+            page.locator('#navLibrary').click()
             expect(page.locator('#setup')).to_be_visible()
             expect(page.locator('#gamePicker')).to_be_hidden()
             expect(page.locator('#lessonList')).to_contain_text('B1+ · Vocabulary 1')
@@ -196,12 +259,12 @@ def main():
             expect(page.locator('#studyFields')).to_be_hidden()
             page.locator('#studyPrev').click()
             expect(page.locator('#studyMark')).to_have_attribute('aria-pressed','true')
-            page.locator('#language').select_option('fa')
+            set_language(page, 'fa')
             expect(page.locator('html')).to_have_attribute('dir','rtl')
             expect(page.locator('#studyMark')).to_have_attribute('aria-pressed','true')
-            page.locator('#theme').click()
+            toggle_theme(page)
             expect(page.locator('body')).to_have_class('dark')
-            page.locator('#language').select_option('en')
+            set_language(page, 'en')
             for _ in range(5):
                 page.locator('#studyNext').click()
             expect(page.locator('#studyDone')).to_be_visible()
@@ -314,12 +377,12 @@ def main():
             expect(page.locator('#studyDone')).to_be_visible()
             expect(page.locator('#studyRetry')).to_be_visible()
             page.locator('#studyResultBack').click()
-            page.locator('#language').select_option('de')
+            set_language(page, 'de')
             expect(page.locator('#translationLanguage')).to_have_value('en')
             page.reload()
             expect(page.locator('#translationLanguage')).to_have_value('en')
             expect(page.locator('#studyDirection')).to_have_value('reverse')
-            assert page.evaluate("Object.keys(JSON.parse(localStorage.getItem('wq_study_reviews_v1')||'{}')).length") >= 2
+            assert page.evaluate("Object.keys(JSON.parse(localStorage.getItem('wq_memory_v1')||'{}')).length") >= 2
             # Data-only import: no history replacement, reserved demo IDs untouched.
             page.locator('#navLibrary').click()
             previous_hist = page.evaluate("localStorage.getItem('wq_hist')")

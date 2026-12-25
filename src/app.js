@@ -747,7 +747,7 @@ function renderToday(){
   const input=document.createElement('input');input.lang='de';input.dir='ltr';input.autocomplete='off';input.spellcheck=false;
   input.setAttribute('aria-label',say('به آلمانی بنویس','Type it in German','Auf Deutsch eingeben'));input.placeholder=input.getAttribute('aria-label');add(input);
   const check=()=>done(isCorrectTyped(input.value,[word.w,word.w.replace(/^(der|die|das)\s+/i,'').split(/[,(]/)[0].trim()]));
-  input.onkeydown=e=>{if(e.key==='Enter'&&input.value.trim())check()};
+  input.onkeydown=e=>{if(e.key==='Enter'&&input.value.trim()){e.preventDefault();check()}};
   button(say('بررسی','Check','Prüfen'),check);input.focus();
 }
 function onboardingView(){

@@ -180,3 +180,7 @@ Executed:
 - axe-core 4.10.3 (WCAG 2 A/AA rules) reported no violations on the main screens in light and dark at 390 px in Chromium.
 - Offline reload through the service worker worked on a local server.
 - Screen-reader, 200% zoom, real-device install, Docker and deployment checks were not performed. `scripts/browser_smoke.py` still does not pass.
+
+## 1.9.3 — Daily practice fix and browser test
+- Public release check (55 Node tests), build up-to-date check and `scripts/browser_smoke.py` passed in Chromium at 390 px.
+- Real-device, screen-reader, Docker and deployment checks were not performed.

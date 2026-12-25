@@ -180,3 +180,8 @@ Dark category colors; expanded local curated verb bank. No external dataset impo
 - Stronger control borders, system colour scheme by default, Vazirmatn (OFL 1.1) for Persian, optional gender colours and an untimed speed game.
 - Sources moved to `src/`; review, answer and daily-plan logic are TypeScript; `index.html` is built from them and from `data/library`.
 - Web app manifest, icons and a service worker for install and offline use on the hosted site.
+
+## 1.9.3 — Daily practice fix and browser test
+- Fixed: pressing Enter to check an answer in Today's practice also pressed Next, so the feedback was skipped.
+- The browser smoke test matches the current navigation, reads catalogue counts from the manifest and covers daily practice including cloze.
+- The library guide shows current counts. Vocabulary is unchanged.

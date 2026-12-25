@@ -1,7 +1,7 @@
 {
   "name": "wortquest",
   "private": true,
-  "version": "1.9.2",
+  "version": "1.9.3",
   "scripts": {
     "build": "node scripts/build.mjs",
     "check": "node scripts/build.mjs --check && python scripts/check.py --require-public"

@@ -1,5 +1,27 @@
 # Vocabulary library and content provenance
 
+## Current catalogue (1.9.3)
+
+| Topic | Sections | Records |
+|---|---:|---:|
+| Freundschaft & soziale Kontakte | 5 | 189 |
+| Beruf & Arbeitswelt | 5 | 202 |
+| Medien & Kommunikation | 5 | 201 |
+| Bildung & Berufsorientierung | 5 | 92 |
+| Körperbewusstsein & Wohlbefinden | 5 | 103 |
+| Stadtleben & Mobilität | 5 | 123 |
+| Partnerschaft & Familie | 5 | 110 |
+| Ernährung & Lebensstil | 5 | 136 |
+| Studium & Hochschule | 12 | 436 |
+| Service & Dienstleistungen | 5 | 118 |
+| **Total** | **57** | **1710** |
+
+Since the sections below were written, duplicate records were removed, some entries corrected and structured fields added. The data licence is in [data/LICENSE.md](../data/LICENSE.md).
+
+## History by version
+
+Counts and statements below describe the release named in each section, not the current data.
+
 ## Public library
 
 Version 1.7.7 uses the original-demo catalogue from 1.7.5: 56 independently composed records in seven B2 university-themed sets (eight per topic). The public pack identifiers and existing JSON paths are retained for compatible selections and overwrites. The offline HTML contains exactly the same vocabulary. The separately authored five-row Excel import template is the only workbook allowed in this repository.

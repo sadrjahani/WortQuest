@@ -274,3 +274,6 @@ Pending: full npm run check after installing TypeScript, actual responsive/RTL/t
 
 ## 1.10.12
 - Release check, build check and browser smoke test passed. No real-device check.
+
+## 1.10.13
+- Release check, build check and browser smoke test run with 216 records. Noun genders compared with german-nouns where listed; no editorial review.

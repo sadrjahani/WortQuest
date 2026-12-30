@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.10.13 — More everyday vocabulary
+- Added 84 independently composed entries (216 records): opinions, linking words, housing, offices, work, health and study.
+
 ## 1.10.12 — Clearer error task and calmer accent
 - Error detective asks for the whole corrected sentence, can copy it into the box and ignores the final punctuation mark.
 - Charcoal replaces blue for buttons, logo and progress.

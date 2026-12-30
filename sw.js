@@ -1,5 +1,5 @@
 // Offline support. Network first, so a new release is picked up as soon as the device is online.
-const CACHE = 'wortquest-1.10.12';
+const CACHE = 'wortquest-1.10.13';
 const SHELL = ['./', 'index.html', 'manifest.webmanifest', 'icons/icon-192.png', 'icons/icon-512.png'];
 
 self.addEventListener('install', event => event.waitUntil((async () => {

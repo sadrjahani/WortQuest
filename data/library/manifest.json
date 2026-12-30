@@ -4,12 +4,12 @@
     {
       "id": "wq-sprechen-gespraech",
       "path": "B2/sprechen/gespraech.json",
-      "count": 12,
+      "count": 20,
       "lessonKey": "wq-sprechen-gespraech",
       "level": "B2",
       "title": "Sprechen & Schreiben · Meinung & Gespräch",
       "rightsStatus": "original-demo",
-      "provenance": "New, independently composed entries, explanations, translations and examples prepared for WortQuest v1.10.3; no prior vocabulary pack or textbook list used as input. AI-assisted; independent editorial and legal review not conducted.",
+      "provenance": "New, independently composed entries, explanations, translations and examples prepared for WortQuest v1.10.3; no prior vocabulary pack or textbook list used as input. AI-assisted; independent editorial and legal review not conducted. Extended with independently composed entries in v1.10.13.",
       "topicOrder": 1,
       "contentOrigin": "wortquest-independent-1.10.3",
       "license": "CC-BY-SA-4.0"
@@ -17,12 +17,12 @@
     {
       "id": "wq-sprechen-struktur",
       "path": "B2/sprechen/struktur.json",
-      "count": 12,
+      "count": 19,
       "lessonKey": "wq-sprechen-struktur",
       "level": "B2",
       "title": "Sprechen & Schreiben · Sätze verbinden",
       "rightsStatus": "original-demo",
-      "provenance": "New, independently composed entries, explanations, translations and examples prepared for WortQuest v1.10.3; no prior vocabulary pack or textbook list used as input. AI-assisted; independent editorial and legal review not conducted.",
+      "provenance": "New, independently composed entries, explanations, translations and examples prepared for WortQuest v1.10.3; no prior vocabulary pack or textbook list used as input. AI-assisted; independent editorial and legal review not conducted. Extended with independently composed entries in v1.10.13.",
       "topicOrder": 1,
       "contentOrigin": "wortquest-independent-1.10.3",
       "license": "CC-BY-SA-4.0"
@@ -30,12 +30,12 @@
     {
       "id": "wq-grammatik-praeposition",
       "path": "B2/grammatik/praeposition.json",
-      "count": 12,
+      "count": 20,
       "lessonKey": "wq-grammatik-praeposition",
       "level": "B2",
       "title": "Grammatik im Wortschatz · Verben mit Präposition",
       "rightsStatus": "original-demo",
-      "provenance": "New, independently composed entries, explanations, translations and examples prepared for WortQuest v1.10.3; no prior vocabulary pack or textbook list used as input. AI-assisted; independent editorial and legal review not conducted.",
+      "provenance": "New, independently composed entries, explanations, translations and examples prepared for WortQuest v1.10.3; no prior vocabulary pack or textbook list used as input. AI-assisted; independent editorial and legal review not conducted. Extended with independently composed entries in v1.10.13.",
       "topicOrder": 2,
       "contentOrigin": "wortquest-independent-1.10.3",
       "license": "CC-BY-SA-4.0"
@@ -43,12 +43,12 @@
     {
       "id": "wq-grammatik-nvv",
       "path": "B2/grammatik/nvv.json",
-      "count": 12,
+      "count": 19,
       "lessonKey": "wq-grammatik-nvv",
       "level": "B2",
       "title": "Grammatik im Wortschatz · Nomen-Verb-Verbindungen",
       "rightsStatus": "original-demo",
-      "provenance": "New, independently composed entries, explanations, translations and examples prepared for WortQuest v1.10.3; no prior vocabulary pack or textbook list used as input. AI-assisted; independent editorial and legal review not conducted.",
+      "provenance": "New, independently composed entries, explanations, translations and examples prepared for WortQuest v1.10.3; no prior vocabulary pack or textbook list used as input. AI-assisted; independent editorial and legal review not conducted. Extended with independently composed entries in v1.10.13.",
       "topicOrder": 2,
       "contentOrigin": "wortquest-independent-1.10.3",
       "license": "CC-BY-SA-4.0"
@@ -56,12 +56,12 @@
     {
       "id": "wq-verbraucher-beratung",
       "path": "B2/verbraucher/beratung.json",
-      "count": 12,
+      "count": 20,
       "lessonKey": "wq-verbraucher-beratung",
       "level": "B2",
       "title": "Einkaufen & Dienstleistungen · Beratung & Reklamation",
       "rightsStatus": "original-demo",
-      "provenance": "New, independently composed entries, explanations, translations and examples prepared for WortQuest v1.10.3; no prior vocabulary pack or textbook list used as input. AI-assisted; independent editorial and legal review not conducted.",
+      "provenance": "New, independently composed entries, explanations, translations and examples prepared for WortQuest v1.10.3; no prior vocabulary pack or textbook list used as input. AI-assisted; independent editorial and legal review not conducted. Extended with independently composed entries in v1.10.13.",
       "topicOrder": 3,
       "contentOrigin": "wortquest-independent-1.10.3",
       "license": "CC-BY-SA-4.0"
@@ -69,12 +69,12 @@
     {
       "id": "wq-unterwegs-verkehr",
       "path": "B2/unterwegs/verkehr.json",
-      "count": 12,
+      "count": 20,
       "lessonKey": "wq-unterwegs-verkehr",
       "level": "B2",
       "title": "Stadt, Reisen & Umwelt · Verkehr & Wohnumfeld",
       "rightsStatus": "original-demo",
-      "provenance": "New, independently composed entries, explanations, translations and examples prepared for WortQuest v1.10.3; no prior vocabulary pack or textbook list used as input. AI-assisted; independent editorial and legal review not conducted.",
+      "provenance": "New, independently composed entries, explanations, translations and examples prepared for WortQuest v1.10.3; no prior vocabulary pack or textbook list used as input. AI-assisted; independent editorial and legal review not conducted. Extended with independently composed entries in v1.10.13.",
       "topicOrder": 4,
       "contentOrigin": "wortquest-independent-1.10.3",
       "license": "CC-BY-SA-4.0"
@@ -82,12 +82,12 @@
     {
       "id": "wq-beruf-alltag",
       "path": "B2/beruf/alltag.json",
-      "count": 12,
+      "count": 20,
       "lessonKey": "wq-beruf-alltag",
       "level": "B2",
       "title": "Arbeit & Karriere · Arbeitsalltag & Teamarbeit",
       "rightsStatus": "original-demo",
-      "provenance": "New, independently composed entries, explanations, translations and examples prepared for WortQuest v1.10.3; no prior vocabulary pack or textbook list used as input. AI-assisted; independent editorial and legal review not conducted.",
+      "provenance": "New, independently composed entries, explanations, translations and examples prepared for WortQuest v1.10.3; no prior vocabulary pack or textbook list used as input. AI-assisted; independent editorial and legal review not conducted. Extended with independently composed entries in v1.10.13.",
       "topicOrder": 5,
       "contentOrigin": "wortquest-independent-1.10.3",
       "license": "CC-BY-SA-4.0"
@@ -95,12 +95,12 @@
     {
       "id": "wq-menschen-konflikte",
       "path": "B2/menschen/konflikte.json",
-      "count": 12,
+      "count": 20,
       "lessonKey": "wq-menschen-konflikte",
       "level": "B2",
       "title": "Menschen & Zusammenleben · Gefühle & Konflikte",
       "rightsStatus": "original-demo",
-      "provenance": "New, independently composed entries, explanations, translations and examples prepared for WortQuest v1.10.3; no prior vocabulary pack or textbook list used as input. AI-assisted; independent editorial and legal review not conducted.",
+      "provenance": "New, independently composed entries, explanations, translations and examples prepared for WortQuest v1.10.3; no prior vocabulary pack or textbook list used as input. AI-assisted; independent editorial and legal review not conducted. Extended with independently composed entries in v1.10.13.",
       "topicOrder": 6,
       "contentOrigin": "wortquest-independent-1.10.3",
       "license": "CC-BY-SA-4.0"
@@ -108,12 +108,12 @@
     {
       "id": "wq-medien-digital",
       "path": "B2/medien/digital.json",
-      "count": 12,
+      "count": 20,
       "lessonKey": "wq-medien-digital",
       "level": "B2",
       "title": "Medien & Digitales · Digitale Welt",
       "rightsStatus": "original-demo",
-      "provenance": "New, independently composed entries, explanations, translations and examples prepared for WortQuest v1.10.3; no prior vocabulary pack or textbook list used as input. AI-assisted; independent editorial and legal review not conducted.",
+      "provenance": "New, independently composed entries, explanations, translations and examples prepared for WortQuest v1.10.3; no prior vocabulary pack or textbook list used as input. AI-assisted; independent editorial and legal review not conducted. Extended with independently composed entries in v1.10.13.",
       "topicOrder": 7,
       "contentOrigin": "wortquest-independent-1.10.3",
       "license": "CC-BY-SA-4.0"
@@ -121,12 +121,12 @@
     {
       "id": "wq-gesundheit-bewegung",
       "path": "B2/gesundheit/bewegung.json",
-      "count": 12,
+      "count": 19,
       "lessonKey": "wq-gesundheit-bewegung",
       "level": "B2",
       "title": "Gesundheit & Selbstbild · Bewegung & Ernährung",
       "rightsStatus": "original-demo",
-      "provenance": "New, independently composed entries, explanations, translations and examples prepared for WortQuest v1.10.3; no prior vocabulary pack or textbook list used as input. AI-assisted; independent editorial and legal review not conducted.",
+      "provenance": "New, independently composed entries, explanations, translations and examples prepared for WortQuest v1.10.3; no prior vocabulary pack or textbook list used as input. AI-assisted; independent editorial and legal review not conducted. Extended with independently composed entries in v1.10.13.",
       "topicOrder": 8,
       "contentOrigin": "wortquest-independent-1.10.3",
       "license": "CC-BY-SA-4.0"
@@ -134,12 +134,12 @@
     {
       "id": "wq-lernen-lehre",
       "path": "B2/lernen/lehre.json",
-      "count": 12,
+      "count": 19,
       "lessonKey": "wq-lernen-lehre",
       "level": "B2",
       "title": "Lernen & Wissenschaft · Lehre & Prüfungen",
       "rightsStatus": "original-demo",
-      "provenance": "New, independently composed entries, explanations, translations and examples prepared for WortQuest v1.10.3; no prior vocabulary pack or textbook list used as input. AI-assisted; independent editorial and legal review not conducted.",
+      "provenance": "New, independently composed entries, explanations, translations and examples prepared for WortQuest v1.10.3; no prior vocabulary pack or textbook list used as input. AI-assisted; independent editorial and legal review not conducted. Extended with independently composed entries in v1.10.13.",
       "topicOrder": 9,
       "contentOrigin": "wortquest-independent-1.10.3",
       "license": "CC-BY-SA-4.0"
